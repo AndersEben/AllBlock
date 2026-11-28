@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Native Tracker – LG webOS
 # Description: Tracking & Telemetrie – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.lgwebos.txt
-# Last modified: 2026-11-27 19:14 UTC
-# Entries: 461
+# Last modified: 2026-11-28 17:41 UTC
+# Entries: 462
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.lgwebos.txt
@@ -274,6 +274,7 @@ lu-ad-lgsmartad-com.aws-prd.net
 lu-rdx2-lgtvsdp-com.aws-prd.net
 lv-ad-lgsmartad-com.aws-prd.net
 lv-info-lgsmartad-com.aws-prd.net
+lv-rdx2-lgtvsdp-com.aws-prd.net
 ly-ad-lgsmartad-com.aws-prd.net
 ly-info-lgsmartad-com.aws-prd.net
 ly-rdx2-lgtvsdp-com.aws-prd.net

@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Native Tracker – Huawei
 # Description: Tracking & Telemetrie – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.huawei.txt
-# Last modified: 2026-11-27 19:14 UTC
-# Entries: 148
+# Last modified: 2026-11-28 17:41 UTC
+# Entries: 147
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.huawei.txt
@@ -108,7 +108,6 @@ log-drcn.platform.hihonorcloud.com
 log-dre.platform.hihonorcloud.com
 log-drru.platform.hihonorcloud.com
 logbak.hicloud.com
-logserver.nzxcloud.cn
 logservice-dra.platform.hicloud.com
 logservice-dre.platform.dbankcloud.cn
 logservice-dre.platform.hicloud.com
