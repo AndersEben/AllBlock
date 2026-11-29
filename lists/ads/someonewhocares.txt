@@ -1,7 +1,7 @@
 # Title: AllBlock – Dan Pollock's hosts (someonewhocares)
 # Description: Werbung – normalisierte Kopie von https://someonewhocares.org/hosts/zero/hosts
-# Last modified: 2026-11-28 17:41 UTC
-# Entries: 13117
+# Last modified: 2026-11-29 09:06 UTC
+# Entries: 13116
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://someonewhocares.org/hosts/zero/hosts
@@ -4009,6 +4009,7 @@ downloadcdn.com
 downloadplayer.xyz
 downloads.larivieracasino.com
 downloads.mytvandmovies.com
+doxbin.com
 dp-sync.dotomi.com
 dp1.33across.com
 dpbolvw.net
@@ -10354,7 +10355,6 @@ viamtvcom.112.2o7.net
 viasyndimedia.112.2o7.net
 viavh1com.112.2o7.net
 viay2m.112.2o7.net
-vibrantmedia.com
 vice-ads-cdn.vice.com
 vicodin-store.shengen.ru
 vicodin.t-amo.net
@@ -12685,7 +12685,6 @@ www.ventilationdirec.com
 www.venturead.com
 www.veritaspartners.co.jp
 www.vetmanevi.com
-www.vibrantmedia.com
 www.victorlutte.cl
 www.victory1999.com
 www.videoconverterhd.com

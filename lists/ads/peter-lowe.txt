@@ -1,7 +1,7 @@
 # Title: AllBlock – Peter Lowe's Ad and tracking server list
 # Description: Werbung – normalisierte Kopie von https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext
-# Last modified: 2026-11-28 17:41 UTC
-# Entries: 3565
+# Last modified: 2026-11-29 09:06 UTC
+# Entries: 3568
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext
@@ -39,6 +39,7 @@
 7bpeople.com
 7cnq.net
 82o9v830.com
+914trk.com
 a-ads.com
 a.bestcontentfood.top
 a.mktw.net
@@ -2853,6 +2854,7 @@ seadform.net
 searchmarketing.com
 searchramp.com
 secre.jp
+secretnot.com
 secretspiders.com
 secure.webconnect.net
 securedopen-bp.com
@@ -3356,6 +3358,7 @@ twyn.com
 tynt.com
 typicalteeth.com
 tyroo.com
+uads.cc
 uarating.com
 ucfunnel.com
 udkcrj.com
