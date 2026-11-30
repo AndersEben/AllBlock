@@ -1,7 +1,7 @@
 ! Title: AllBlock – Scam & Betrug
 ! Description: Fake-Shops, Betrugsseiten, Spam, Redirect-Fallen
-! Last modified: 2026-11-29 09:06 UTC
-! Entries: 889275
+! Last modified: 2026-11-30 15:53 UTC
+! Entries: 889249
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - HaGeZi Fake (Fake-Shops, Scam) (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt)
@@ -2574,7 +2574,6 @@
 ||1-q.asia^
 ||1-qhelicopter.tk^
 ||1-reorder.com^
-||1-rx-shop.com^
 ||1-sdvd.online^
 ||1-search-engine-marketing.net^
 ||1-taobao.vip^
@@ -4508,6 +4507,7 @@
 ||123usvisa.com^
 ||123vip-bitget.com^
 ||123webproxies.info^
+||123woning.com^
 ||123www.com.cn^
 ||123www11w.top^
 ||123www123.store^
@@ -22298,6 +22298,7 @@
 ||5fb7ce41a660a5.lhr.life^
 ||5fba83f4ab0e5.site123.me^
 ||5fc8jb62.top^
+||5fdb2331d9d15.site123.me^
 ||5fdtegiveajingl.tk^
 ||5fdumgjqsz.com^
 ||5fdyxdxm.top^
@@ -39320,8 +39321,6 @@
 ||aboard-sunrise-macaroon.glitch.me^
 ||abobustsb-31029.portmap.host^
 ||abode-abolish.stream^
-||abodeare.com^
-||abodeena.com^
 ||abodeenergysolutions.co.uk^
 ||abodeenergysolutions.com^
 ||abodespot.com^
@@ -47449,6 +47448,7 @@
 ||aiafashion.store^
 ||aiagaw4.com^
 ||aiaicoinbase.com^
+||aiakku.de^
 ||aialgorithmstrade.org^
 ||aiandmarketing.online^
 ||aiandmarketingblog.com^
@@ -84751,6 +84751,7 @@
 ||autohash.tr^
 ||autohaus-ferkl.de^
 ||autohaus-keilhauer.de^
+||autohaus-wustenberg.de^
 ||autohauselsdorf.de^
 ||autohausfuerst.de^
 ||autohausmeister.com^
@@ -84767,7 +84768,6 @@
 ||autoincanfoisontex.firebaseapp.com^
 ||autoincanfoisontex.web.app^
 ||autoinfos.tk^
-||autoingenieurbereich.com^
 ||autoinnendesign.com^
 ||autoinstagram.site^
 ||autoinstagramonline.com^
@@ -85031,7 +85031,6 @@
 ||autoryzowanyogrod.com^
 ||autosalon-kl.de^
 ||autosbios.com^
-||autoscentral.eu^
 ||autosciscount.com^
 ||autoscolor.club^
 ||autoscoopgroup.net^
@@ -86034,7 +86033,6 @@
 ||avitech.site^
 ||avito-help.ru^
 ||avito.avito.avito.youla.pay.sberbank.sfdcid7g2sersxary1y3c.x1200.ru^
-||avito.pay.avito.avito.avito.sber.booking.com-id90123.info^
 ||avito.pay.sber.pay.comup.selliod1dars.185-224-83-37.208-115-224-138.cprapid.com^
 ||avito.sbermegamarket.yandex.blablacar.avito.www.blablacar.3dld2.480012.cc^
 ||aviva-frontend-test-mirror.azurewebsites.net^
@@ -109675,6 +109673,7 @@
 ||bitproxy.faith^
 ||bitproxy.info^
 ||bitproxyj.tk^
+||bitpsolution.com^
 ||bitpulsefx.net^
 ||bitqap.com^
 ||bitqcoinwallet.webflow.io^
@@ -116390,7 +116389,6 @@
 ||boxinsights.co^
 ||boxinvesting.com^
 ||boxklimade.com^
-||boxloadpallet.com^
 ||boxlockerway.tk^
 ||boxlunchhotsale.com^
 ||boxmagicroad.tk^
@@ -119136,6 +119134,7 @@
 ||brennholz-konig.de^
 ||brennholz-pellets.com^
 ||brennholz-quelle.de^
+||brennholz-sale.com^
 ||brennholz-wieslohn.de^
 ||brennholz-world.at^
 ||brennholz-ws.de^
@@ -125841,6 +125840,7 @@
 ||buy-bitcoin.help^
 ||buy-bitcoin.ink^
 ||buy-bitcoin.online^
+||buy-bitcoin.pagedemo.co^
 ||buy-bitcoin.tech^
 ||buy-bitcoin.wiki^
 ||buy-bonds.tk^
@@ -136637,6 +136637,7 @@
 ||catview.tk^
 ||catwalks.tk^
 ||catwebshop.cc^
+||catwebshop.com^
 ||catx.bar^
 ||catyproxy.tk^
 ||catyproxys.tk^
@@ -154872,7 +154873,6 @@
 ||coinelia.com^
 ||coinenergytrade.com^
 ||coinentrust.org^
-||coinentvklp.top^
 ||coinepal.com^
 ||coiner.site^
 ||coinerix.com^
@@ -171939,6 +171939,7 @@
 ||crypto1.fr^
 ||crypto1.top^
 ||crypto137.com^
+||crypto2.bnd-group.com^
 ||crypto2.foundation^
 ||crypto2.site^
 ||crypto24.co^
@@ -187228,7 +187229,6 @@
 ||dewccf.com^
 ||dewclawed.us^
 ||dewdrophoax.host^
-||deweins.com^
 ||deweltenbike.com^
 ||dewenwilshome.shop^
 ||deweshlnet.shop^
@@ -204159,6 +204159,7 @@
 ||easycomeprxy.tk^
 ||easyconceal.com^
 ||easyconnect.tk^
+||easycontainer-gmbh.de^
 ||easyconvenient.com^
 ||easycookie.tk^
 ||easycopeprox.info^
@@ -207746,6 +207747,7 @@
 ||einfachknorke.de^
 ||einfachkrest.com^
 ||einfachlagerverwaltung.de^
+||einfachmobel.com^
 ||einfahbacken.de^
 ||einfopost.com^
 ||einhelloutil.com^
@@ -208151,7 +208153,6 @@
 ||ekzah-eiaaa-aaaak-qavka-cai.raw.icp0.io^
 ||ekzao.net^
 ||ekzi.com^
-||ekzsale.shop^
 ||ekzstfriawl.bid^
 ||el-afkar.eu^
 ||el-bosque-ad026.firebaseapp.com^
@@ -212035,6 +212036,7 @@
 ||enginer.pages.dev^
 ||engineracing.net^
 ||enginermodapk.org^
+||enginflux.at^
 ||enginstar.shop^
 ||engirdtaboret.online^
 ||england-0posurfs.tk^
@@ -217197,7 +217199,6 @@
 ||esfascinantestore.com^
 ||esfbhz-eergr.com^
 ||esfiles.com^
-||esfimeqss.cfd^
 ||esfluh.qodms.xyz^
 ||esfofficial.com^
 ||esfootjoy.com^
@@ -246469,7 +246470,6 @@
 ||fortiinformatica.com.br^
 ||fortioreloge.host^
 ||fortiorholdings.com^
-||fortis-heizoel.de^
 ||fortis-prime.com^
 ||fortisfurniturestore.com^
 ||fortishealthds.tk^
@@ -257646,6 +257646,7 @@
 ||gala-xy.ru^
 ||galabaft.com^
 ||galabaft.online^
+||galabau-brennholz.com^
 ||galabet1933.com^
 ||galabet444.com^
 ||galabet688.com^
@@ -259205,7 +259206,6 @@
 ||gartenatmen.com^
 ||gartenbarriere.com^
 ||gartenbau-service.de^
-||gartenbaukunster.de^
 ||gartenbaurheinruhr.de^
 ||gartenbedarf-online.com^
 ||gartenbest.com^
@@ -261487,6 +261487,7 @@
 ||geiotry.com^
 ||geiph.ru^
 ||geishadate.com^
+||geisleranhanger.de^
 ||geissele.usa.com^
 ||geisseleautomaticsstore.com^
 ||geisseletrigger.net^
@@ -287604,7 +287605,6 @@
 ||habitatdoux.zarachlmy.shop^
 ||habitatdoux.zasehubmy.shop^
 ||habitatdoux.zawefracommerce.shop^
-||habitatero.com^
 ||habitatfortool.com^
 ||habitatfr.dabermalls.fit^
 ||habitathomestyle.com^
@@ -316681,7 +316681,6 @@
 ||icmarketexchange.pro^
 ||icmdkqjdzr.shop^
 ||icmg.kgnjp.com^
-||icmswisscs.com^
 ||icmtrading.com^
 ||icmw.mailaugust.club^
 ||icmwcxhfdk.xyz^
@@ -319788,7 +319787,6 @@
 ||immediate-choice-app.com^
 ||immediate-choice.net^
 ||immediate-connect.com^
-||immediate-coraldex.com^
 ||immediate-core.pro^
 ||immediate-cypher-app.com^
 ||immediate-dash.eu^
@@ -327021,6 +327019,8 @@
 ||investire-su-crypto-connect-96581.info^
 ||investisafe.com^
 ||investissement-en-cryptomonnaies.online^
+||investissement.strategie-business.com^
+||investissement.svbs-ltd.com^
 ||investissements-surs-tech.com^
 ||investixcrypto.com^
 ||investkaya88.pages.dev^
@@ -328447,7 +328447,6 @@
 ||iphonecasehub.com^
 ||iphonechaogg.workers.dev^
 ||iphonedeals.tk^
-||iphonedefender.com^
 ||iphonedevice-support.com^
 ||iphonefreeoffers.com^
 ||iphonefunk.com^
@@ -332553,7 +332552,6 @@
 ||itpvcgmx.wiki^
 ||itpvcgmx.world^
 ||itpwa.ialnot.top^
-||itq.cuteclub.org^
 ||itqh1vx8.top^
 ||itqisupport.com^
 ||itqnmxkjlugacn.shop^
@@ -345968,7 +345966,6 @@
 ||kamagraobchod.com^
 ||kamagraobchod.cz^
 ||kamagraonline.com^
-||kamagraonline.sk^
 ||kamagraoriginal.to^
 ||kamagrapatika.com^
 ||kamagrapreis.de^
@@ -346031,7 +346028,6 @@
 ||kaminerabatts.com^
 ||kaminexpertstore.com^
 ||kamingmbh.de^
-||kaminholz-deppes.com^
 ||kaminholz-premium.de^
 ||kaminholz-wohnort.com^
 ||kaminholzbeumer.de^
@@ -346643,6 +346639,7 @@
 ||kartenabrechnunglogin.web.app^
 ||kartenabsicherungamericanexpress.com^
 ||kartenluchs.com^
+||kartensammlungen.com^
 ||karthikakrishna123.github.io^
 ||kartikborude.github.io^
 ||kartikchaudhari306.wixstudio.io^
@@ -353644,7 +353641,6 @@
 ||kosciuszko.co.cc^
 ||kosdikadikdidoadadi.site^
 ||kosearch.com^
-||kosecikva.com^
 ||koseleayakkabi.com^
 ||koselforex.co.cc^
 ||kosewfavajuikaiioidiad.site^
@@ -387127,7 +387123,6 @@
 ||marketbitcoin.mom^
 ||marketboots.com^
 ||marketcap.cc^
-||marketct.com^
 ||marketdaytrading.live^
 ||marketdealmax.shop^
 ||marketdealtoday.info^
@@ -389573,6 +389568,7 @@
 ||maverickoys.shop^
 ||mavericksfavorite.com^
 ||maverickwebhosting.co.uk^
+||maveroflipatm.com^
 ||mavetamirslogin.webflow.io^
 ||mavetamskxlogin.webflow.io^
 ||mavetamslogin.webflow.io^
@@ -389606,6 +389602,7 @@
 ||mavlovision.com^
 ||mavocossycloud.com^
 ||mavolistic.show^
+||mavordenoatm.com^
 ||mavoz.net^
 ||mavqrqyrmumam.shop^
 ||mavr8fastt.tk^
@@ -414634,6 +414631,7 @@
 ||msvgmziu.bid^
 ||msvj.svjcyuim.top^
 ||msvovqjbsasrmsnbdye.shop^
+||msw-handel.de^
 ||mswair.com^
 ||mswarrantynl.webs.com^
 ||mswindows247.com^
@@ -436203,6 +436201,7 @@
 ||nordpostapp.tempurl.host^
 ||nordpts.top^
 ||nordrack.shop^
+||nordroestkaffee.shop^
 ||nordsales.site^
 ||nordsee-agrar.com^
 ||nordsee-bilder.com^
@@ -442874,7 +442873,6 @@
 ||offerssalesofficial.com^
 ||offersshoes.com^
 ||offerstore.digital^
-||offerstylehome.com^
 ||offersuperhub.com^
 ||offertaprime.com^
 ||offertarapida.com^
@@ -443517,7 +443515,6 @@
 ||officialdoge20.com^
 ||officialdom.sbs^
 ||officialdtspharmacy.shop^
-||officialdubaichocolate.shop^
 ||officialdyna.sbs^
 ||officialeager-start.webflow.io^
 ||officialedger-com-start.webflow.io^
@@ -462095,12 +462092,10 @@
 ||pay-update.com^
 ||pay-usps.shop^
 ||pay-wot.com^
-||pay.avito.avito.avito.avito.com-id23901.info^
-||pay.avito.avito.avito.booking.com-id23901.info^
 ||pay.osoobe.com^
 ||pay.pal.daten.91-92-109-123.cprapid.com^
-||pay.pay.avito.booking.com-id23901.info^
 ||pay.quicktechies.com^
+||pay.www.pay.com-id15421.info^
 ||pay.wwwj7.com^
 ||pay2949.com^
 ||pay2bitcoin.com^
@@ -471674,6 +471669,7 @@
 ||petsecure.info^
 ||petsedn.shop^
 ||petseeder.com^
+||petsend.execturm.shop^
 ||petsenshop.shop^
 ||petsentialshub.shop^
 ||petsfoodx.com^
@@ -506391,6 +506387,7 @@
 ||quantum-wallet-review.blogspot.be^
 ||quantum-wallet-review.blogspot.com^
 ||quantum.capital.me^
+||quantum.groupe.com^
 ||quantum.serverpower.net^
 ||quantum.support^
 ||quantum06alrex.net^
@@ -506725,6 +506722,7 @@
 ||quelsite.com^
 ||queltex-ai-engine.com^
 ||quendora.com^
+||quendronal.com^
 ||queng.ru^
 ||quenhiorali.xyz^
 ||quenlgine.gitbook.io^
@@ -510968,7 +510966,6 @@
 ||raportyzosiedla.pro^
 ||raportzmiejsc.top^
 ||raportzpodworza.info^
-||rapp-brennholz.com^
 ||rappafragi.cyou^
 ||rappaliofi.cyou^
 ||rappel-du-soldedisponible-glady-cci.glitch.me^
@@ -511358,7 +511355,6 @@
 ||raumdeko-supply.com^
 ||raumduftpflegebedarf.com^
 ||raumemobel.com^
-||raumgartenwerk.de^
 ||raunebioli.cyou^
 ||raushan12122002.github.io^
 ||raushankumarmahto.github.io^
@@ -523837,6 +523833,7 @@
 ||robuxhilelirobloxapk.blogspot.lt^
 ||robuxikikd.blogspot.be^
 ||robuxikikd.blogspot.com^
+||robuxmenu.vip^
 ||robuxnwwww.blogspot.co.at^
 ||robuxnwwww.blogspot.com^
 ||robuxnwwww.blogspot.com.co^
@@ -532197,6 +532194,7 @@
 ||salomonoutlet.com.tr^
 ||salomonoutletbarcelona.com^
 ||salomonoutletgermany.de^
+||salomonoutletireland.com^
 ||salomonoutletmx.com.mx^
 ||salomonoutletnederland.com^
 ||salomonoutletnl.com^
@@ -535561,24 +535559,22 @@
 ||sber.avito.ozon.youla.sberbank.selliod1dars.185-224-83-37.208-115-223-138.cprapid.com^
 ||sber.avito.sber.pay.comup.selliod1dars.185-224-83-37.208-115-225-141.cprapid.com^
 ||sber.avito.sberbank.avito.avito.avito.avito.avito.blablacar.sber.sber.g86bcoid5q842urjz.137-184-130-18.cprapid.com^
-||sber.sberbank.avito.avito.avito.avito.booking.com-id20341.info^
 ||sber.www.ozon.yandex.xw8old81vkr6.live.kidaxi.ru^
 ||sber.yandex.avito.avito.avito.avito.covid19.audateam.com^
 ||sberbank-online-gid.ru^
-||sberbank.avito.com-id20341.info^
-||sberbank.avito.com-id23901.info^
 ||sberbank.avito.pay.avito.avito.avito.covid19.audateam.com^
 ||sberbank.avito.sber.avito.avito.avito.sber.avito.blablacar.blablacar.g86bcoid5q842urjz.137-184-130-18.cprapid.com^
 ||sberbank.blablacar.sberbank.shod1dars.185-224-83-37.mail.208-115-225-136.cprapid.com^
+||sberbank.booking.com-id2435141.info^
+||sberbank.com-id16313.info^
 ||sberbank.nalozhka.pay.cdek.shod1dars.185-224-83-37.mail.208-115-226-138.cprapid.com^
 ||sberbank.ord-491197.sbs^
 ||sberbank.pay.avito.avito.avito.avito.avito.avito.avito.avito.avito.avito.avito.avito.avito.avito.avito.avito.blablacar.blablacar.g86bcoid5q842urjz.137-184-130-18.cprapid.com^
-||sberbank.pay.avito.avito.com-id90123.info^
-||sberbank.sber.www.booklng.com-id334112.com^
 ||sberbank.sber.yandex.shod1dars.185-224-83-37.mail.205-115-225-138.cprapid.com^
 ||sberbank.sberbank.blablacar.amdv.dyie.shod1dars.185-224-83-37.208-115-223-138.cprapid.com^
 ||sberbank.sbermegamarket.sber.cdek.sberbank.selliod1dars.185-224-83-37.208-115-225-140.cprapid.com^
 ||sberbank.selliod1dars.185-224-83-37.208-112-225-138.cprapid.com^
+||sberbank.www42.com-id23901.info^
 ||sberbank.youla.nalozhka.sberbank.selliod1dars.185-224-83-37.211-115-225-140.cprapid.com^
 ||sberboom.plp7.ru^
 ||sberex.com^
@@ -535641,6 +535637,7 @@
 ||sbgrv.blogspot.sn^
 ||sbgztvgy.xyz^
 ||sbhais.site.tb-hosting.com^
+||sbhbrennholzhandelug.de^
 ||sbhdvkbksvbfbjk.cyou^
 ||sbhfth.mywire.org^
 ||sbhjt.shop^
@@ -537126,7 +537123,6 @@
 ||scifipredatorty.win^
 ||scigove.com^
 ||scimmparod.cyou^
-||scimonge.com^
 ||scintillating-alert-fighter.glitch.me^
 ||scintillating-bienenstitch-123fec.netlify.app^
 ||scintillating-haupia-f6b1cdszavc543.netlify.app^
@@ -545747,7 +545743,6 @@
 ||sevabit.com^
 ||sevadvent.shop^
 ||sevalleytimes.com^
-||sevatrix.com^
 ||sevawe.com^
 ||sevbf.blogspot.is^
 ||sevbj.blogspot.md^
@@ -546440,6 +546435,7 @@
 ||sfr6060connect.weebly.com^
 ||sfragdraft.cyou^
 ||sfragsminu.cyou^
+||sfraldruko.at^
 ||sfrbvrfgv.weebly.com^
 ||sfrconnect.weebly.com^
 ||sfree-proxy-serverl.tk^
@@ -553664,6 +553660,7 @@
 ||sispop.site^
 ||sissiestelegram.com^
 ||sissimply.tk^
+||sissoko-keita.com^
 ||sissure.shop^
 ||sissy-boy.top^
 ||sissylusboutique.com^
@@ -565472,6 +565469,7 @@
 ||spittingten.us^
 ||spittlefour.us^
 ||spitzes.stream^
+||spitzhunde.de^
 ||spitztwo.us^
 ||spivvysix.us^
 ||spizarnianatury.weebly.com^
@@ -573092,7 +573090,6 @@
 ||steamcommmunlty.com^
 ||steamcommnnity.com^
 ||steamcommnunity.com^
-||steamcommnunjity.com^
 ||steamcommnunmity.com^
 ||steamcommnunty.com^
 ||steamcommonunety.com^
@@ -575087,14 +575084,12 @@
 ||store.atoins.com^
 ||store.atrendsz.com^
 ||store.avarik.web.app^
-||store.avito.avito.avito.avito.www.booking.com-id01251.info^
 ||store.backend.store.eset.co.il^
 ||store.bajeczki.org.pl^
 ||store.baltic-pipe-finansowy.blogspot.com^
 ||store.baltic79.wordpress.com^
 ||store.balticpipe.wordpress.com^
 ||store.benecharm.com^
-||store.benxi.info^
 ||store.best-torrents.com^
 ||store.bestvod.pl^
 ||store.bigappboi.com^
@@ -575152,7 +575147,6 @@
 ||store.crossfiterada.com^
 ||store.cryptot.net^
 ||store.customizerbox.com^
-||store.cutty.app^
 ||store.czwcvfbc.page.link^
 ||store.d.slowmitter.top^
 ||store.debridlink.com^
@@ -575176,7 +575170,6 @@
 ||store.enchantestore.myshopify.com^
 ||store.envisiongear.com^
 ||store.eset.co.il^
-||store.et-reliefgc-ca.info^
 ||store.evisaindia.com^
 ||store.evisaindia.org^
 ||store.facebook-google-15oqyxwtkremqyujsm.vercel.app^
@@ -575247,7 +575240,6 @@
 ||store.injustice.site^
 ||store.instant-e-app-for-campaign.github.io^
 ||store.iphone.quiztionnaire.biz^
-||store.iphonedefender.com^
 ||store.iqcreditcheck.com^
 ||store.jaimerico.net^
 ||store.jasper-lilac-van.glitch.me^
@@ -575369,7 +575361,6 @@
 ||store.pantacusa.com^
 ||store.parajumpersnettbutikk.com^
 ||store.parajumpersnorway.com^
-||store.pay.pay.avito.avito.avito.avito.com-id02349.info^
 ||store.payproglobal.com^
 ||store.penguinnow.com^
 ||store.pharaohstore.com^
@@ -575381,7 +575372,6 @@
 ||store.popeurope.com^
 ||store.porkbunrr.web.app^
 ||store.pridesocial.net^
-||store.produkttester-werden.org^
 ||store.promomesh.com^
 ||store.pslcpdfhjmxpldvfrhttxxdqzgr2.godaddysites.com^
 ||store.pumb.easypayment.me^
@@ -575403,12 +575393,8 @@
 ||store.rustdesk.secure-box.de^
 ||store.ryanleacn.workers.dev^
 ||store.saveeeee.myshopify.com^
-||store.sber.avito.sber.booking.com-id90123.info^
-||store.sberbank.avito.avito.booking.com-id90123.info^
-||store.sberbank.avito.sber.www.booking.com-id15421.info^
-||store.sberbank.com-id123251.info^
-||store.sberbank.pay.com-id20341.info^
-||store.sberbank.www.pay.www.booking.com-id15421.info^
+||store.sberbank.avito.avito.booking.com-id3212341.info^
+||store.sberbank.avito.avito.com-id15421.info^
 ||store.seasonsofficial.com^
 ||store.securevault.top^
 ||store.security-meta.pages.app.br^
@@ -575418,7 +575404,6 @@
 ||store.shy-boat-90ce.jiko728928922.workers.dev^
 ||store.signpify.com^
 ||store.skincheap.com^
-||store.skipped.vip^
 ||store.smartuniswap.xyz^
 ||store.sneakermart.us^
 ||store.sodipi.com^
@@ -575429,7 +575414,6 @@
 ||store.southernutahlive.com^
 ||store.stableuniswap.xyz^
 ||store.startuplatte.com^
-||store.steamcommnunjity.com^
 ||store.steamgateways.com^
 ||store.steampowered.beta-elden-ring-nightreign.com^
 ||store.stellara.de^
@@ -575504,7 +575488,6 @@
 ||store.ureashi.com^
 ||store.us99.pro^
 ||store.uschse04.my03.com^
-||store.uydrnhsb.info^
 ||store.v-power.sm^
 ||store.vanced-official.com^
 ||store.vessisdeutschland.com^
@@ -575540,7 +575523,7 @@
 ||store.xvid.social-previews.top^
 ||store.yahhhoo.com^
 ||store.yandex.avito.avito.avito.avito.avito.com-id23901.info^
-||store.yandex.avito.com-id20341.info^
+||store.yandex.avito.pay.www.booking.com-id15421.info^
 ||store.ygtube.xyz^
 ||store.youtubee.com^
 ||store.youtunbe.com^
@@ -589643,7 +589626,6 @@
 ||swather.stream^
 ||swathes.stream^
 ||swatihotels.com^
-||swatpants.com^
 ||swatti.com.ua^
 ||swattlucre.cyou^
 ||swattmasto.cyou^
@@ -591621,6 +591603,7 @@
 ||sysbenefit.tk^
 ||sysbrand.hu^
 ||sysbreach-he0cs8.pw^
+||syselforst.cz^
 ||syserrorfix.com^
 ||sysfixmaster.triplequadturbo.com^
 ||syshelpalert.xyz^
@@ -612797,6 +612780,7 @@
 ||tertv.com^
 ||terusv.com^
 ||teruten-cmc.com^
+||tervandoka.com^
 ||tervane.online^
 ||tervanridge.live^
 ||tervanridgeai.live^
@@ -630614,7 +630598,6 @@
 ||topprivacy.co.cc^
 ||topprivacy.info^
 ||topprodutosoficial.shop.safepurchaseproducts.shop^
-||topproizvodi.eu^
 ||topproksy.info^
 ||topproly.top^
 ||toppromot.tk^
@@ -664090,7 +664073,6 @@
 ||velhoster.com^
 ||velibilgilendirme.com^
 ||velineue.com^
-||velionpartner.net^
 ||velivyne.com^
 ||velkunoce.hosted.phplist.com^
 ||vell.hbys.win^
@@ -664233,6 +664215,7 @@
 ||veltragroup.co.za^
 ||veltranox.info^
 ||veltraxis.shop^
+||veltriscapital.com^
 ||veltrixbank.com^
 ||veltrixbank.com.escosbakery.com^
 ||veltron-axis.live^
@@ -668986,7 +668969,6 @@
 ||vionic--shoes.com^
 ||vionic.com.ru^
 ||vionicmagyarorszag.com^
-||vionicmexico.com^
 ||vionico.shop^
 ||vionicofficial.shop^
 ||vionicosterreich.at^
@@ -669444,6 +669426,7 @@
 ||vircomtechnik.de^
 ||virdpool.com^
 ||vire-elvonfull-system.com^
+||virelagentatm.com^
 ||virellaa.shop^
 ||virellaconnectionnetwork.site^
 ||virellaconnectionzone.site^
@@ -670691,7 +670674,6 @@
 ||vitalconnection.info^
 ||vitalconnection.tk^
 ||vitaldebt.info^
-||vitaldelikatesse.com^
 ||vitaldetox.com^
 ||vitaldocumentscenter.com^
 ||vitale-espace.info^
@@ -670761,6 +670743,7 @@
 ||vitamike.tk^
 ||vitaminac.store^
 ||vitamindiscount.tk^
+||vitaminedirekt.com^
 ||vitaminer.com^
 ||vitaminnatural.com^
 ||vitaminsonline.tk^
@@ -688363,6 +688346,7 @@
 ||westfieldshihtzus.com^
 ||westfiieldbengals.com^
 ||westfileforex.co.cc^
+||westflethpassage.shop^
 ||westflnews.com^
 ||westfore.cf^
 ||westfore.ga^
@@ -703731,7 +703715,6 @@
 ||www.5ehj74ue.skin^
 ||www.5ey3t3.hair^
 ||www.5f0o5hu.skin^
-||www.5fdb2331d9d15.site123.me^
 ||www.5figureday.com^
 ||www.5fthire.com^
 ||www.5gmale.com^
@@ -704015,7 +703998,6 @@
 ||www.7jfdzu.lostudio.org^
 ||www.7kgold.com^
 ||www.7kp5zrw.hair^
-||www.7laced.com^
 ||www.7lkyugivearing.tk^
 ||www.7mv.ru^
 ||www.7poercallnow.tk^
@@ -718950,7 +718932,6 @@
 ||www.benvenutishoes.store^
 ||www.benwalkley.shop^
 ||www.benx828nwbq.shop^
-||www.benxi.info^
 ||www.benzkartel.duckdns.org^
 ||www.beooshadowed.info^
 ||www.beosdirwekaiweorlfd.com^
@@ -722386,7 +722367,6 @@
 ||www.buy-anti-virus.com^
 ||www.buy-antivirus-online.com^
 ||www.buy-bestantivirus.com^
-||www.buy-bitcoin.pagedemo.co^
 ||www.buy-cheap-social.com^
 ||www.buy-cheap-windows-keys.com^
 ||www.buy-cigs.com^
@@ -733202,7 +733182,6 @@
 ||www.crypto-trust.net^
 ||www.crypto-update.com^
 ||www.crypto.wisla.capital^
-||www.crypto2.bnd-group.com^
 ||www.crypto24.co^
 ||www.crypto2paypal.com^
 ||www.crypto4you.download^
@@ -733793,7 +733772,6 @@
 ||www.cutguru.com^
 ||www.cuttforcongress.com^
 ||www.cuttlefishandcorals.com^
-||www.cutty.app^
 ||www.cuvera-group.com^
 ||www.cuwixae.com^
 ||www.cuztomerssupports.info^
@@ -756811,7 +756789,6 @@
 ||www.investingops.com^
 ||www.investingtrends.co.uk^
 ||www.investipro.live^
-||www.investissement.strategie-business.com^
 ||www.investissements-surs-tech.com^
 ||www.investlegend.ru^
 ||www.investline.biz^
@@ -756991,7 +756968,6 @@
 ||www.iphone6forsubs.com^
 ||www.iphoneapplewatch.com^
 ||www.iphonecase.me.uk^
-||www.iphonedefender.com^
 ||www.iphonegewinnen.de^
 ||www.iphoneinc.com^
 ||www.iphoneoncamdegisimi.com^
@@ -759026,7 +759002,6 @@
 ||www.itpesthetique.pl^
 ||www.itphonenumber.com^
 ||www.itprosupport.online^
-||www.itq.cuteclub.org^
 ||www.itqisupport.com^
 ||www.itracktech.com^
 ||www.itrmc.tk^
@@ -780351,7 +780326,7 @@
 ||www.pay-pall.support^
 ||www.pay-someone-to-write-my-paper.com^
 ||www.pay-update.com^
-||www.pay.avito.sber.booking.com-id02349.info^
+||www.pay.com-id20341.info^
 ||www.pay.osoobe.com^
 ||www.pay2me.pl^
 ||www.pay2x.ru^
@@ -788480,7 +788455,6 @@
 ||www.quantum-platform-au.com^
 ||www.quantum-stash.com^
 ||www.quantum-trading-software.com^
-||www.quantum.groupe.com^
 ||www.quantum.support^
 ||www.quantumai-fr.live^
 ||www.quantumai-it.com^
@@ -793388,7 +793362,7 @@
 ||www.sbcglobaltechsupportphonenumber.blogspot.com^
 ||www.sbendpeci.cyou^
 ||www.sberbank-online-gid.ru^
-||www.sberbank.pay.avito.avito.booking.com-id90123.info^
+||www.sberbank.avito.avito.booking.com-id20341.info^
 ||www.sberboom.plp7.ru^
 ||www.sberrdisse.cyou^
 ||www.sberrtaroke.cyou^
@@ -798772,7 +798746,6 @@
 ||www.steamcodes4free.com^
 ||www.steamcoinapp.com^
 ||www.steamcoinme.com^
-||www.steamcommnunjity.com^
 ||www.steamcommnunmity.com^
 ||www.steamcommunityid.com^
 ||www.steamcomunnmity.com^
@@ -813229,7 +813202,6 @@
 ||www.uniswapapp.xyz^
 ||www.uniswapbot.xyz^
 ||www.uniswapcapital.xyz^
-||www.uniswapcriteria.org^
 ||www.uniswapdao.xyz^
 ||www.uniswapdefi.xyz^
 ||www.uniswapetf.xyz^
@@ -825653,16 +825625,17 @@
 ||www.yandex-windows-7.ru^
 ||www.yandex-windows-8.ru^
 ||www.yandex-yan.ru^
-||www.yandex.avito.avito.booking.com-id20341.info^
-||www.yandex.avito.pay.www.booking.com-id02349.info^
+||www.yandex.avito.avito.com-id90123.info^
+||www.yandex.avito.sber.booking.com-id01251.info^
 ||www.yandex.blue^
-||www.yandex.booking.com-id02349.info^
 ||www.yandex.feedback^
 ||www.yandex.gift^
 ||www.yandex.help^
 ||www.yandex.link^
 ||www.yandex.love^
+||www.yandex.pay.avito.avito.avito.avito.avito.com-id20341.info^
 ||www.yandex.pay.avito.avito.avito.com-id02349.info^
+||www.yandex.pay.avito.avito.booking.com-id3212341.info^
 ||www.yandex.ru.com^
 ||www.yandex123.ru^
 ||www.yandex174.ru^
@@ -837094,6 +837067,7 @@
 ||xmasprintables.com^
 ||xmasproxy1.tk^
 ||xmasproxy2.tk^
+||xmasschmuck.com^
 ||xmast-blast.co.cc^
 ||xmastamp.shop^
 ||xmaswooonfortnite-60116.portmap.host^
@@ -872879,8 +872853,7 @@
 ||yandex-xxx.com^
 ||yandex-yan.ru^
 ||yandex-yeam.ru^
-||yandex.avito.avito.avito.com-id23901.info^
-||yandex.avito.avito.sberbank.avito.booking.com-id23901.info^
+||yandex.avito.sber.booking.com-id20341.info^
 ||yandex.avito.sber.selliod1dars.185-224-83-37.208-115-223-138.cprapid.com^
 ||yandex.bar^
 ||yandex.blue^
@@ -883131,6 +883104,7 @@
 ||zaluknij.pl^
 ||zalurex.com^
 ||zaluxurycigarclub.shop^
+||zalvori.com^
 ||zalx.prizebin.shop^
 ||zalyon.info^
 ||zam2109roblox.shop^
@@ -888204,6 +888178,7 @@
 ||zulushopping.com^
 ||zulustig.de^
 ||zulutrade.com^
+||zulveninvestatm.com^
 ||zulvoriax-fr.live^
 ||zulvoriaxhub-ai.com^
 ||zulyz.com^
@@ -889081,7 +889056,6 @@
 ||zypero.shop^
 ||zypherhy.shop^
 ||zypheryx.info^
-||zyphorbit-at.com^
 ||zypmlpjqkgxabhb.shop^
 ||zypto-crypto.org^
 ||zypty.ziheshop.com^

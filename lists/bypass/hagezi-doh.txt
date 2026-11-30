@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Encrypted DNS Servers
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh.txt
-# Last modified: 2026-11-29 09:06 UTC
-# Entries: 3575
+# Last modified: 2026-11-30 15:53 UTC
+# Entries: 3566
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh.txt
@@ -306,7 +306,6 @@ adguard.shutgaming.net
 adguard.shuting.idv.tw
 adguard.sixxi.de
 adguard.spaceindex.net
-adguard.spankula.xyz
 adguard.sre.ovh
 adguard.stealbit.com
 adguard.stoian.top
@@ -1603,7 +1602,6 @@ dns.sinhrofazotron.de
 dns.skous.dedyn.io
 dns.skrep.eu
 dns.skrep.in
-dns.sktr.com.tr
 dns.skuy.co.id
 dns.sky-plex.com
 dns.sledge.cc
@@ -2215,7 +2213,6 @@ f4ckdns.dl4mt.dev
 f4f.es
 facomunit.ddns.net
 family.adguarddns.com
-family.dns.doubleangels.com
 family.dns.dremaxx.com
 family.dns.teknoholistik.com
 family.dot.dns.yandex.net
@@ -2539,7 +2536,6 @@ jp193.flyzhouyc.win
 jp2.ooroot.com
 jpdns.cola16.app
 jpdns.hker.me
-jpser.ra3.us
 juicysalmon.ru
 jujuba.cafuringa.org
 jurre-home.duckdns.org
@@ -2753,7 +2749,6 @@ n.3363.net
 n.5201344.xyz
 n0.eu
 n5.lsasss.com
-naganohara-yoimiya.momokko.moe
 najiakeji.top
 namdn.duckdns.org
 nanopi.cybergroove.net
@@ -2910,7 +2905,6 @@ outiejr.8ws.net
 pablo-smartdns.duckdns.org
 pad3w.pp.ua
 padermail.net
-pan.yuhui.eu.org
 panel.abolisub.ir
 panel.joosh.ru
 panser.web.id
@@ -2926,7 +2920,6 @@ paulo.nom.za
 paydns.wechatpay.cn
 paydns.weixin.qq.com
 pccoach.ddns.net
-pcgo.fun
 pcornet.freeboxos.fr
 pdns.elecura.net
 pdns.faelix.net
@@ -3259,7 +3252,6 @@ syd02.dnscry.pt
 sync.rokian.net
 sysdev4.duckdns.org
 szyrzyk.pl
-t.yuhui.eu.org
 t2c.240130034.xyz
 takhtakh.domyah.net
 tartanbahn.eu.org
@@ -3401,7 +3393,6 @@ uw-dns.rubyfish.cn
 v.dnscrypt.uk
 v.qdev.cc
 v.recipes
-v.yuhui.eu.org
 v0dka.ru
 v1552270.hosted-by-vdsina.ru
 v2-1.huwenqiang.xyz
@@ -3440,6 +3431,7 @@ vovale.vpn.i81.ru
 voyage-s01.cloudku.technology
 voyage-s02.cloudku.technology
 voyagerz.hopto.org
+vpn.stroialliance.com
 vpn.technicule.info
 vps-1a.rokian.net
 vps-1b.rokian.net
@@ -3501,8 +3493,6 @@ woalongit.synology.me
 workcavestl.duckdns.org
 wp-test.fvds.ru
 wwqbsihvkxn.duckdns.org
-www.vpn.stroialliance.com
-www.yuhui.eu.org
 wyx.cloud
 x-o-x.duckdns.org
 x.laoban.fun
@@ -3546,6 +3536,7 @@ your-dns.run
 yovbak.com
 ys4.de
 ytta.localhostaddr.biz.id
+yuhui.eu.org
 yukito.duanzx.top
 yul01.dnscry.pt
 yundun.icu

@@ -1,7 +1,7 @@
 # Title: AllBlock – durablenapkin Scam Blocklist
 # Description: Scam & Betrug – normalisierte Kopie von https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
-# Last modified: 2026-11-29 09:06 UTC
-# Entries: 2194
+# Last modified: 2026-11-30 15:53 UTC
+# Entries: 2165
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
@@ -55,7 +55,6 @@ arnoldgloverruss58.myshopify.com
 arthoodie.com
 arvetellefsen.no
 assassinfitness.com
-asvbaen.info
 atlaspvs.com
 atoins.com
 atrendsz.com
@@ -63,7 +62,6 @@ audiosg.com.sg
 augusthenri.be
 aussiesportfashion.com
 avarik.web.app
-avito.pay.avito.avito.avito.sber.booking.com-id90123.info
 azfancy.com
 azsolver.com
 babybeddingdesign.com
@@ -388,10 +386,8 @@ infosystemsllc.com
 injustice.site
 instant-e-app-for-campaign.github.io
 iphone.quiztionnaire.biz
-iphonedefender.com
 iqcreditcheck.com
 italyworldbaseballclassic.com
-itq.cuteclub.org
 itseasy.com
 ivisa.com
 j-natural.com
@@ -614,9 +610,7 @@ padsims.com
 pages.tempisite.com
 paradisevs.com
 path2zillion.com
-pay.avito.avito.avito.avito.com-id23901.info
-pay.avito.avito.avito.booking.com-id23901.info
-pay.pay.avito.booking.com-id23901.info
+pay.www.pay.com-id15421.info
 peekpok.com
 penguinnow.com
 peppatees.com
@@ -660,6 +654,7 @@ rewardsgiantca.com
 ringtoperfection.com
 rjgriffith.com
 robinmooreband.com
+robuxmenu.vip
 rockchief.com
 rosateeshop.com
 royaldecorhome.store
@@ -671,11 +666,9 @@ rustdesk.pl
 rustdesk.secure-box.de
 sakuradate.com
 saveeeee.myshopify.com
-sber.sberbank.avito.avito.avito.avito.booking.com-id20341.info
-sberbank.avito.com-id20341.info
-sberbank.avito.com-id23901.info
-sberbank.pay.avito.avito.com-id90123.info
-sberbank.sber.www.booklng.com-id334112.com
+sberbank.booking.com-id2435141.info
+sberbank.com-id16313.info
+sberbank.www42.com-id23901.info
 seagulltee.com
 seans24.com.pl
 seasonsofficial.com
@@ -728,7 +721,6 @@ stableuniswap.xyz
 staging.zendrop.com
 stallioncredit.com
 startuplatte.com
-steamcommnunjity.com
 steamgateways.com
 steamunlock.com
 stellara.de
@@ -761,14 +753,12 @@ store.arnoldgloverruss58.myshopify.com
 store.atoins.com
 store.atrendsz.com
 store.avarik.web.app
-store.avito.avito.avito.avito.www.booking.com-id01251.info
 store.backend.store.eset.co.il
 store.bajeczki.org.pl
 store.baltic-pipe-finansowy.blogspot.com
 store.baltic79.wordpress.com
 store.balticpipe.wordpress.com
 store.benecharm.com
-store.benxi.info
 store.best-torrents.com
 store.bestvod.pl
 store.bigappboi.com
@@ -807,7 +797,6 @@ store.couponxoo.com
 store.crackedpc.org
 store.cryptot.net
 store.customizerbox.com
-store.cutty.app
 store.czwcvfbc.page.link
 store.d.slowmitter.top
 store.debridlink.com
@@ -824,7 +813,6 @@ store.emberio.com
 store.enchantestore.myshopify.com
 store.envisiongear.com
 store.eset.co.il
-store.et-reliefgc-ca.info
 store.evisaindia.com
 store.evisaindia.org
 store.facebook-google-15oqyxwtkremqyujsm.vercel.app
@@ -879,7 +867,6 @@ store.indiavisa.org
 store.injustice.site
 store.instant-e-app-for-campaign.github.io
 store.iphone.quiztionnaire.biz
-store.iphonedefender.com
 store.iqcreditcheck.com
 store.jasper-lilac-van.glitch.me
 store.jellystores.com
@@ -977,7 +964,6 @@ store.oschad.easypayment.me
 store.outel.abmarketworks.com
 store.padsims.com
 store.pages.tempisite.com
-store.pay.pay.avito.avito.avito.avito.com-id02349.info
 store.penguinnow.com
 store.phirussacmush.net
 store.pinjamanrupiah.xyz
@@ -986,7 +972,6 @@ store.pjs.outlet.com
 store.polish-money-matters.blogspot.com
 store.popeurope.com
 store.porkbunrr.web.app
-store.produkttester-werden.org
 store.pslcpdfhjmxpldvfrhttxxdqzgr2.godaddysites.com
 store.pumb.easypayment.me
 store.q3i5q2r6.stackpathcdn.com
@@ -1003,12 +988,8 @@ store.rozomii.info
 store.rsaonlinenow.com.au
 store.rustdesk.secure-box.de
 store.saveeeee.myshopify.com
-store.sber.avito.sber.booking.com-id90123.info
-store.sberbank.avito.avito.booking.com-id90123.info
-store.sberbank.avito.sber.www.booking.com-id15421.info
-store.sberbank.com-id123251.info
-store.sberbank.pay.com-id20341.info
-store.sberbank.www.pay.www.booking.com-id15421.info
+store.sberbank.avito.avito.booking.com-id3212341.info
+store.sberbank.avito.avito.com-id15421.info
 store.seasonsofficial.com
 store.securevault.top
 store.security-meta.pages.app.br
@@ -1017,14 +998,12 @@ store.showapparels.com
 store.shy-boat-90ce.jiko728928922.workers.dev
 store.signpify.com
 store.skincheap.com
-store.skipped.vip
 store.smartuniswap.xyz
 store.softgetpc.com
 store.software19797.blogspot.com
 store.souhoney.com
 store.southernlife.net
 store.stableuniswap.xyz
-store.steamcommnunjity.com
 store.steamgateways.com
 store.stellara.de
 store.stingcool-com.myshopify.com
@@ -1086,7 +1065,6 @@ store.uniswaptrading.xyz
 store.universityofqatarrectorate.godaddysites.com
 store.us99.pro
 store.uschse04.my03.com
-store.uydrnhsb.info
 store.vanced-official.com
 store.vessisdeutschland.com
 store.vider-pl.pl
@@ -1116,7 +1094,7 @@ store.xcartpro.com
 store.xvid.social-previews.top
 store.yahhhoo.com
 store.yandex.avito.avito.avito.avito.avito.com-id23901.info
-store.yandex.avito.com-id20341.info
+store.yandex.avito.pay.www.booking.com-id15421.info
 store.ygtube.xyz
 store.youtubee.com
 store.youtunbe.com
@@ -1300,7 +1278,6 @@ www.4556.de
 www.47n78xprrvp1.top
 www.555sq.com.cn
 www.65spy7rgcu.com
-www.7laced.com
 www.93mobiles.com
 www.accbing.com
 www.adflowtube.com
@@ -1354,7 +1331,6 @@ www.beautysolution24.com
 www.beeaar.com
 www.beecrave.com
 www.benecharm.com
-www.benxi.info
 www.best-torrents.com
 www.bestpriceonline.store
 www.bestvod.pl
@@ -1438,7 +1414,6 @@ www.crackedpc.org
 www.cracksway.com
 www.cryptot.net
 www.customizerbox.com
-www.cutty.app
 www.cycle100percent.com
 www.czasnakino.pl
 www.czwcvfbc.page.link
@@ -1645,10 +1620,8 @@ www.infosystemsllc.com
 www.injustice.site
 www.instant-e-app-for-campaign.github.io
 www.iphone.quiztionnaire.biz
-www.iphonedefender.com
 www.iqcreditcheck.com
 www.italyworldbaseballclassic.com
-www.itq.cuteclub.org
 www.itseasy.com
 www.ivisa.com
 www.j-natural.com
@@ -1858,7 +1831,7 @@ www.padsims.com
 www.pages.tempisite.com
 www.pandzee.com
 www.paradisevs.com
-www.pay.avito.sber.booking.com-id02349.info
+www.pay.com-id20341.info
 www.peekpok.com
 www.penguinnow.com
 www.peppatees.com
@@ -1913,7 +1886,7 @@ www.rustdesk.pl
 www.rustdesk.secure-box.de
 www.sakuradate.com
 www.saveeeee.myshopify.com
-www.sberbank.pay.avito.avito.booking.com-id90123.info
+www.sberbank.avito.avito.booking.com-id20341.info
 www.seagulltee.com
 www.seans24.com.pl
 www.seasonsofficial.com
@@ -1964,7 +1937,6 @@ www.spotgee.com
 www.stableuniswap.xyz
 www.stallioncredit.com
 www.startuplatte.com
-www.steamcommnunjity.com
 www.steamgateways.com
 www.steamunlock.com
 www.stellara.de
@@ -2044,7 +2016,6 @@ www.uniswapai.xyz
 www.uniswapapp.xyz
 www.uniswapbot.xyz
 www.uniswapcapital.xyz
-www.uniswapcriteria.org
 www.uniswapdao.xyz
 www.uniswapdefi.xyz
 www.uniswapetf.xyz
@@ -2119,10 +2090,11 @@ www.xcartpro.com
 www.xunlei.it
 www.xvid.social-previews.top
 www.yahhhoo.com
-www.yandex.avito.avito.booking.com-id20341.info
-www.yandex.avito.pay.www.booking.com-id02349.info
-www.yandex.booking.com-id02349.info
+www.yandex.avito.avito.com-id90123.info
+www.yandex.avito.sber.booking.com-id01251.info
+www.yandex.pay.avito.avito.avito.avito.avito.com-id20341.info
 www.yandex.pay.avito.avito.avito.com-id02349.info
+www.yandex.pay.avito.avito.booking.com-id3212341.info
 www.yasir252.com
 www.yeswevibe.com
 www.yeyvibe.com
@@ -2163,8 +2135,7 @@ xcartpro.com
 xunlei.it
 xvid.social-previews.top
 yahhhoo.com
-yandex.avito.avito.avito.com-id23901.info
-yandex.avito.avito.sberbank.avito.booking.com-id23901.info
+yandex.avito.sber.booking.com-id20341.info
 yasir252.com
 yeswevibe.com
 yeyvibe.com

@@ -1,7 +1,7 @@
 # Title: AllBlock – ShadowWhisperer Ads
 # Description: Werbung – normalisierte Kopie von https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Ads
-# Last modified: 2026-11-29 09:06 UTC
-# Entries: 30157
+# Last modified: 2026-11-30 15:53 UTC
+# Entries: 30171
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Ads
@@ -162,6 +162,8 @@
 1cctcm1gq.de
 1ckbfk08k.de
 1clickcdn.com
+1clicklabs.io
+1clickpopup.com
 1cv9wms6.xyz
 1db821qt0.de
 1di66itt.de
@@ -1454,6 +1456,7 @@ accountgram.com
 accountinsight.ai
 accountsdoor.com
 accoyblee.com
+accredible.com
 accretiveads.com
 accretivemedia.go2cloud.org
 accuracymangosixtyfold.com
@@ -9037,6 +9040,7 @@ ayzvd.com
 azadify.com
 azadv.co.il
 azameo.com
+azerion.com
 aznadvertising.com
 azskk.com
 azthnyvdneftekb.info
@@ -10311,6 +10315,7 @@ brunchforher.com
 brutishlylifevoicing.com
 brutus.clicknplay.to
 bryzr.com
+brzchecagem.com
 bs-adserver.b-cdn.net
 bs-advertising.com
 bsa1.grandcoulee.com
@@ -10336,6 +10341,7 @@ btpnative.com
 btrll.com
 btserve.com
 btsst.online
+btstores.com
 bttrack.com
 btz.4wank.com
 bubbleads.com.au
@@ -11541,6 +11547,7 @@ common-professional.pro
 common-smile.pro
 commonevent.pro
 commoninja.com
+commswap.com
 communicationcrafts.in
 compassionate-dependent.pro
 compassionatereach.pro
@@ -11825,8 +11832,6 @@ copyrightregistrationservice.com
 copytweaks.com
 copyvibes.com
 coralwatches.com
-cordial.com
-cordial.io
 cordlessmedia.com
 core5.net
 coremotives.com
@@ -12154,6 +12159,7 @@ crakrevenue.com
 craktraffic.com
 crashbamboo.com
 craterbox.com
+crazyeggcdn.com
 crazyrocket.io
 crbbgate.com
 crcdn.org
@@ -14232,6 +14238,7 @@ ewwhk.com
 ex.instanttvchannel.com
 exactdrive.com
 exad.jp
+exad.smi2.ru
 exads.com
 exalted-funny.com
 exaltedstay.pro
@@ -20638,6 +20645,7 @@ omgthink.com
 omlover.de
 ommadvertising.com
 omni-dex.io
+omni-dex.io.com
 omni-sync.io
 omnijay.com
 omnisnippet1.com
@@ -25931,6 +25939,7 @@ spotx.tv
 spotxcdn.com
 spotxchange.com
 spoutable.com
+spoutroserve.com
 spread.company
 springballet.com
 springolive.com
@@ -27678,6 +27687,7 @@ tryamped.com
 trybrick.com
 trycourier.com
 trydigilant.com
+tryedesign.com
 tryexogenous.click
 trygalaxy.click
 trygravity.ai
@@ -28340,6 +28350,7 @@ verwh.com
 verwvy.com
 verybark.com
 verybinary.com
+verybouncy.com
 vespymedia.com
 vesx.jesjes.xyz
 veve.com
@@ -28675,6 +28686,7 @@ vivodemisrentas.net
 vivusmfo.ru
 viwlg.click
 vixnixxer.com
+vizbee.tv
 vizury.com
 vjdciu.com
 vjqvcl.com
@@ -28686,6 +28698,7 @@ vkwaeo.com
 vlcosa.online
 vlexokrako.com
 vlion.cn
+vliplatform.com
 vlvl.online
 vlyby.com
 vmads.eu
@@ -28763,6 +28776,7 @@ vsn.si
 vstserv.com
 vtaos.xyz
 vtekvway.com
+vtex.com
 vtgwo.com
 vubihowhe.com
 vuekvgiam.com
