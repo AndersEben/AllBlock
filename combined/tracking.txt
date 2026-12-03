@@ -1,7 +1,7 @@
 # Title: AllBlock – Tracking & Telemetrie
 # Description: Tracker, Analytics, Session-Replay, Geräte-/Betriebssystem-Telemetrie
-# Last modified: 2026-11-30 15:53 UTC
-# Entries: 379116
+# Last modified: 2026-12-03 17:56 UTC
+# Entries: 379121
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - EasyPrivacy (Firebog) (https://v.firebog.net/hosts/Easyprivacy.txt)
@@ -140720,6 +140720,7 @@ icnsolutions.polldaddy.com
 icocxmimmo.duckdns.org
 icodashop-freemlbb.duckdns.org
 icoktb.onygo.com
+icon.eu.avdomnd.com
 icon.mse.360.cn
 iconfig.exacttarget.com
 iconfreekonami.duckdns.org
@@ -173632,6 +173633,7 @@ lvs.duckdns.org
 lvs8tga4-android.mobile-sdk-api.intercom.io
 lvsats.gardner-white.com
 lvsha.duckdns.org
+lvsptrack.com
 lvstr.duckdns.org
 lvt.qualtrics.com
 lvula.4joypaddles.com
@@ -191624,6 +191626,7 @@ metrics-api.librato.com
 metrics-appdistribute-drcn.dt.hihonorcloud.com
 metrics-basecloud-drcn.dt.hihonorcloud.com
 metrics-broker.prod.p.tf1.fr
+metrics-bunny.net
 metrics-cbslocal-com.cdn.ampproject.org
 metrics-cns.panasonic.com
 metrics-collector.tidio.co
@@ -324805,6 +324808,7 @@ tj.img4399.com
 tj.makeding.com
 tj.misew.top
 tj.moe.sale
+tj.ncmamah.top
 tj.nextlgsdp.com
 tj.xn4.net
 tj.zhanqi.tv
@@ -331223,6 +331227,7 @@ tracking.etidning.vastgotabladet.se
 tracking.etidning.vetlandaposten.se
 tracking.etidning.vlt.se
 tracking.etidning.vn.se
+tracking.eu.erdwas.com
 tracking.eu.miui.com
 tracking.euroads.se
 tracking.eurocorporation.it

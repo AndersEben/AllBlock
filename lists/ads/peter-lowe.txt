@@ -1,7 +1,7 @@
 # Title: AllBlock – Peter Lowe's Ad and tracking server list
 # Description: Werbung – normalisierte Kopie von https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext
-# Last modified: 2026-11-30 15:53 UTC
-# Entries: 3569
+# Last modified: 2026-12-03 17:56 UTC
+# Entries: 3578
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext
@@ -830,6 +830,7 @@ afftracking.justanswer.com
 afraidlanguage.com
 agencysignals.com
 agkn.com
+agt.p.360.cn
 ah-ha.com
 ahalogy.com
 aheadday.com
@@ -1792,6 +1793,7 @@ gostats.com
 gothamads.com
 gotraffic.net
 gp.dejanews.com
+grammarbaby.com
 grandfatherguitar.com
 granlite.com
 grapeshot.co.uk
@@ -2462,6 +2464,7 @@ orientedargument.com
 orionember.com
 ota.cartrawler.com
 otheve.beacon.qq.com
+otidapi.com
 otto-images.developershed.com
 ourdreamstaticpages.pages.dev
 outbrain.com
@@ -2485,6 +2488,7 @@ pagerank-ranking.de
 pageranktop.com
 painstakingpickle.com
 paleleaf.com
+pangle.io
 panickypancake.com
 panoramicplane.com
 parachutehome.sjv.io
@@ -2878,6 +2882,7 @@ servedbyadbutler.com
 servedbyopenx.com
 servethis.com
 services.hearstmags.com
+session-replay.browser-intake-datadoghq.com
 session.bugsnag.kindle.amazon.dev
 sessioncam.com
 sexcounter.com
@@ -3096,6 +3101,7 @@ sw88.espn.com
 swankysquare.com
 swingslip.com
 swordgoose.com
+synctrack.io
 synonymoussticks.com
 systemssummit.com
 t.appsflyer.com
@@ -3267,12 +3273,14 @@ tracker.bannerflow.com
 tracker.cdnbye.com
 tracker.colatv88xb.cc
 tracker.icerocket.com
+tracker.metricool.com
 tracker.mmdlv.it
 tracker.optin-lead.com
 tracker.samplicio.us
 tracking.adstrategysites.com
 tracking.casheddy.com
 tracking.cybertips.uk
+tracking.effinity.fr
 tracking.epicgames.com
 tracking.gauchosurf.com
 tracking.hostgator.com
@@ -3375,6 +3383,7 @@ unbecominglamp.com
 understoodocean.com
 undertone.com
 unidentifiedanalytics.web.app
+unifybots.com
 unloadyourself.com
 unruly.co
 unrulymedia.com

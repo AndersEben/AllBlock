@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Encrypted DNS Servers
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh.txt
-# Last modified: 2026-11-30 15:53 UTC
-# Entries: 3566
+# Last modified: 2026-12-03 17:56 UTC
+# Entries: 3595
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh.txt
@@ -37,7 +37,6 @@
 2.dnscrypt-cert.quad9.net
 2.dnscrypt-cert.shield-2.dnsbycomodo.com
 20010114.xyz
-2024.laijy.top
 220913.xyz
 23.106.141.137.16clouds.com
 233py.com
@@ -45,6 +44,7 @@
 2wired.hopto.org
 3.11i.eu
 3.local-dns.noridev.moe
+315201.xyz
 388024.vm.spacecore.network
 3dns.eu
 3jjxxl.tech
@@ -281,6 +281,7 @@ adguard.ota.moe
 adguard.pangerl.it
 adguard.peterge.de
 adguard.pggns.de
+adguard.phil74.fr
 adguard.piekacz.pl
 adguard.pmoebi.xyz
 adguard.poster.place
@@ -320,7 +321,6 @@ adguard.theil.dev
 adguard.tiags.fr
 adguard.timoz.fr
 adguard.titov.es
-adguard.tmdproject.nl
 adguard.treexhd.me
 adguard.trevorpease.me
 adguard.tver-tech.ru
@@ -334,6 +334,7 @@ adguard.wallura.eu
 adguard.where.tf
 adguard.wifri.space
 adguard.willhotard.com
+adguard.workx.dev
 adguard.x88x.xyz
 adguard.xandersalarie.com
 adguard.yare.hk
@@ -342,6 +343,7 @@ adguard.ygd.lol
 adguard.youler.com
 adguard.yuki2th.xyz
 adguard.zachitect.com
+adguard.zesi.org
 adguard01.apexhost.net
 adguard01.colocity.host
 adguard01.dns.infrapod.nl
@@ -404,7 +406,6 @@ ads.hunga1k47.com
 ads.hunga1k47.win
 ads.therman.eu
 ads.wordlez.com
-ads.x88.in
 adsl.viettel.vn
 aduhai.caksono.com
 adult-filter-dot.dnswarden.com
@@ -477,7 +478,9 @@ ajlxwk4kedu5.absq.ch
 akari.anime.com.my
 akhilkalwakurthy.dyndns.org
 akl01.dnscry.pt
+aks-doh.duckdns.org
 akylah.zapto.org
+aldai.link
 alex-dns-87.duckdns.org
 alidns.51top.info
 alidns.cb1999.top
@@ -504,6 +507,7 @@ ams03.dnscry.pt
 an.loliconapp.top
 an81.ddns.net
 an81dns.ru
+ananas-ns2.duckdns.org
 ancv.sytes.net
 andrewnw.xyz
 andryk111.duckdns.org
@@ -515,6 +519,7 @@ angrysky.ru
 anixlab.com
 ant.dns.qwer.pw
 antivirus.bebasid.com
+antrekot.name
 anycast.censurfridns.dk
 anycast.censurfridns.nu
 anycast.nextdns.io
@@ -647,6 +652,7 @@ ccyykk.top
 cdn.refined.pro
 cdzopi.duckdns.org
 cfdjb.org
+ch.shop-wiki.com
 chandr1000.net
 changesmart2024.top
 chaos-system.de
@@ -786,6 +792,7 @@ dns-02.computerservices.co.nz
 dns-1.wil.cloud
 dns-2.wil.cloud
 dns-4f92fba5f9.area2.com
+dns-ams.workx.dev
 dns-blr.daryllswer.net
 dns-br.leonardo.tec.br
 dns-cache.switch.ch
@@ -827,6 +834,7 @@ dns.141664.xyz
 dns.1543364.xyz
 dns.23-4.cn
 dns.233py.com.cdn.cloudflare.net
+dns.24ping.ru
 dns.2poi.com
 dns.2t9.de
 dns.320888.xyz
@@ -900,10 +908,10 @@ dns.api.test.globuscs.info
 dns.apigw.online
 dns.applewebkit.dev
 dns.aquilenet.fr
-dns.arapurayil.com
 dns.area2.com
 dns.ares-taiwan.com
 dns.arkbotech.com
+dns.arsys.varag.es
 dns.articrevised.cc
 dns.artikel10.org
 dns.arvilx.store
@@ -914,6 +922,8 @@ dns.asysec.com
 dns.auapi.fun
 dns.audet.cloud
 dns.auffray.org
+dns.aura-shield.app
+dns.avtomatika35.ru
 dns.azcom.dev
 dns.azfar.my
 dns.b.ttlme.org
@@ -1068,6 +1078,7 @@ dns.druta.me
 dns.dualhosting.eu
 dns.dugi.io.vn
 dns.dumk.in
+dns.duvy.me
 dns.dyn1.de
 dns.dynx.pro
 dns.dzkji.cn
@@ -1159,6 +1170,7 @@ dns.goertz.digital
 dns.goldplate.org
 dns.google
 dns.google.com
+dns.gord1402.xyz
 dns.goshawk22.uk
 dns.graybox-dev.ru
 dns.griffioen.me
@@ -1175,6 +1187,7 @@ dns.h0meassistantrometlaura.ovh
 dns.h0schi.cloud
 dns.ha-dvin.pp.ua
 dns.hahnjo.de
+dns.haihost.net
 dns.haka.se
 dns.hakim.one
 dns.hanahira.dev
@@ -1222,6 +1235,7 @@ dns.immanuelschaffer.de
 dns.indybanipal.com
 dns.inforlogia.com
 dns.infosec.xyz
+dns.int0x80.xyz
 dns.internal.espresso-tasse.de
 dns.internal.hosmatic.com
 dns.invent.hr
@@ -1248,6 +1262,7 @@ dns.jeroenvanoploo.nl
 dns.jerry-lee.uk
 dns.jerrylee.uk
 dns.jerryw.cn
+dns.jeserga.es
 dns.jhangy.us
 dns.jichi.io
 dns.jimirobaer.be
@@ -1265,7 +1280,6 @@ dns.juancamos.com
 dns.jucker.engineering
 dns.jundev.org
 dns.jungle-im.ir
-dns.jupitrdns.com
 dns.justinnetworkingsolutions.com
 dns.k3nny.fr
 dns.kamilszczepanski.com
@@ -1314,6 +1328,7 @@ dns.labnekotest.site
 dns.lars-lehmann.net
 dns.lauraeguido.com
 dns.lavir.com
+dns.lcsystems.com.br
 dns.lepilleur.com
 dns.lermer.nl
 dns.lethanh.mom
@@ -1378,8 +1393,6 @@ dns.mikeliu.org
 dns.mikopono.nl
 dns.mikrotikrumahan.my.id
 dns.millernetwork.uk
-dns.mipauns.com
-dns.miyun1.com
 dns.mnet-online.de
 dns.mni.li
 dns.mochalka.com
@@ -1428,7 +1441,6 @@ dns.netraptor.com.au
 dns.netrve.net
 dns.netvpn.net
 dns.neubsi.at
-dns.neutopia.org
 dns.nextdns.io
 dns.nguyendn.com
 dns.nhtsky.com
@@ -1441,6 +1453,7 @@ dns.niffelen.com
 dns.ningkelle.id
 dns.njal.la
 dns.nodoa.me
+dns.noidea.xin
 dns.nominal.network
 dns.nonomi.cc
 dns.novali.date
@@ -1486,7 +1499,6 @@ dns.paxavemedia.com
 dns.pccoach.nl
 dns.peb-schmidt.de
 dns.periactes.com
-dns.pernika.net
 dns.pesaventofilippo.com
 dns.petqa.ru
 dns.pgnhatrang.com
@@ -1527,6 +1539,7 @@ dns.quickline.ch
 dns.quiet.rocks
 dns.rabbitdns.org
 dns.radiofisik.ru
+dns.rajwebhost.com
 dns.ramansarda.com
 dns.ramsky.my.id
 dns.rawalker.co.nz
@@ -1557,6 +1570,7 @@ dns.romain.tech
 dns.ronc.ru
 dns.rotunneling.net
 dns.rubyfish.cn
+dns.rusmila.top
 dns.safesurfer.co.nz
 dns.safko.eu
 dns.sainternet.xyz
@@ -1620,7 +1634,6 @@ dns.startupstack.tech
 dns.stevenz.net
 dns.stirringphoto.com
 dns.stormycloud.org
-dns.streamsmoke.com
 dns.streamvine.app
 dns.struchkov.dev
 dns.stud.cloud
@@ -1736,6 +1749,7 @@ dns.wibenson.cloud
 dns.wincservices.com
 dns.wns.watch
 dns.woodyli.dev
+dns.workx.dev
 dns.wryhf.com
 dns.xcapenet.ru
 dns.xdefense.in
@@ -1756,6 +1770,7 @@ dns.xyz.ddnss.eu
 dns.y2f.xyz
 dns.yameenassotally.com
 dns.yandex.ru
+dns.yassinserv.qzz.io
 dns.yatima.tv
 dns.ycode.top
 dns.yingroad.top
@@ -1798,6 +1813,7 @@ dns1.gms.net.id
 dns1.in-berlin.de
 dns1.irumatech.com
 dns1.it-sbs.ru
+dns1.jeserga.es
 dns1.kla44.de
 dns1.klcd.eu
 dns1.kostydenis.me
@@ -1863,6 +1879,7 @@ dns2.srv-home.fr
 dns2.st4rs.net
 dns2.thylacine.co.nz
 dns2.vinc.me
+dns2.workx.dev
 dns2.ytpom.ru
 dns3.von-ah.com
 dns3.wistarip.com
@@ -2007,7 +2024,6 @@ doh.funil.de
 doh.funtopia.tv
 doh.futa.app
 doh.futa.gg
-doh.gcp.pathofgrace.com
 doh.greenwood.eu.org
 doh.hosterra.tech
 doh.hshkf.com
@@ -2023,6 +2039,7 @@ doh.kidzonet.io
 doh.killtw.im
 doh.koduarve.ee
 doh.kooman.org
+doh.kosein.dev
 doh.lacontrevoie.fr
 doh.li
 doh.libredns.gr
@@ -2225,6 +2242,7 @@ faradns2.net
 fargos2.dns.army
 fdns1.dismail.de
 fdns2.dismail.de
+fee4alpha.win
 feellike.mooo.com
 fennec.blackyfox.net
 fet02.dnscry.pt
@@ -2245,7 +2263,6 @@ fr37c1.ovh
 fra-dns.bitdefender.net
 fra01.dnscry.pt
 fra02.dnscry.pt
-fra1.eyecay.xyz
 frank-web.dedyn.io
 fredic.us
 free.shecan.ir
@@ -2263,10 +2280,10 @@ funti.cc
 funtikspb.ru
 furrytech.io
 futurearts.cc
-futuredns.eu.org
 fvpn.jarvishome.ru
 fwgw.orangepipc.mywire.org
 gaia.plonknet.com
+gailhermes.duckdns.org
 galileo.math.unipd.it
 gamdns.duckdns.org
 gammesfeld.eu
@@ -2340,6 +2357,7 @@ hanniel.tech
 hashemis1.duckdns.org
 hdns.ksyun.com
 hdnsvn.duckdns.org
+headsdns.yurigamma.org
 heavenorhell.ru
 hebe.freedynamicdns.org
 hel01.dnscry.pt
@@ -2373,7 +2391,6 @@ hkg01.dnscry.pt
 hkg02.dnscry.pt
 hkg03.dnscry.pt
 hkg2.edge.access.zznet.fun
-hkname.freecdn.one
 hknat.ooguy.com
 hkns.gzelvis.com
 hkt.kozow.com
@@ -2408,12 +2425,14 @@ homejerem.duckdns.org
 homelab.terabit.net.id
 homenet.telecomitalia.it
 homita.id.vn
+hope.wozcom.ru
 horus-team.com
 host.jerry-lee.uk
 host8.248.cloudhost.in.th
 host94.rheingold.com.ua
 hr.i81.ru
 hrsm12181.duckdns.org
+hs.aldea.do
 hshh.org
 hsu.plus
 http-dns.imoim.net
@@ -2560,6 +2579,7 @@ keithdns.indevs.in
 kellerbier-home.com
 kennethhuang.com
 kevinss-us-1.kevinss886.de5.net
+khimki.cloudns.be
 khome.site
 kids.vietdns.vn
 kihn.org
@@ -2598,6 +2618,7 @@ kx-97795-tr.xyz
 kz-pav-w-p-1.nashkan.net
 la-doh.stuptech.com
 lamdtl.giize.com
+lanshiqiang.duckdns.org
 laptopdns.dr3ff1c13nt.com
 larkin.wang
 las-vegas.privacy-dns.pw
@@ -2638,7 +2659,6 @@ los02.dnscry.pt
 lothuscorp.com.br
 lslnyjq.uk
 luba.vpn.i81.ru
-lukscasino-479-tr.xyz
 lukscasino-542-tr.xyz
 lukscasino-929-tr.xyz
 lunar-dns.de
@@ -2676,6 +2696,7 @@ mavalleenumerique.hopto.org
 maxfong.cc
 maximroot.duckdns.org
 maxlichuan.top
+mccants.link
 mci01.dnscry.pt
 mcore.us.to
 mcttechs.com
@@ -2739,6 +2760,7 @@ myfreedns.dogsmedia.de
 mynikdns.duckdns.org
 mypihole.hopto.org
 myplanet22.duckdns.org
+myprivityddns.softether.net
 myprivityvpn.softether.net
 myrdlo.ignorelist.com
 mysolod.xyz
@@ -2747,7 +2769,6 @@ myvps69hrw.duckdns.org
 mzs1.ddns.net
 n.3363.net
 n.5201344.xyz
-n0.eu
 n5.lsasss.com
 najiakeji.top
 namdn.duckdns.org
@@ -2782,6 +2803,7 @@ nickthedick666.duckdns.org
 nicktruehome.ddns.net
 nicsezcheckfbi.gov
 nidns.tehnopron.org
+nikita-dns.duckdns.org
 nilfheim.asguardian.de
 ningyan.top
 nitter.ujwie.co
@@ -2914,6 +2936,7 @@ paranoia.mydns.network
 pashagame456.com
 paskam.xyz
 pates.services.sfr.fr.casepp.sfr.fr
+path.sg24.info
 path1.28bafa6d.top
 patrique.duckdns.org
 paulo.nom.za
@@ -2959,6 +2982,7 @@ pingbi.xyz
 pips.kpsn.org
 pitchforkwaydns.duckdns.org
 pl-waw-w-p-2.nashkan.net
+playjp2.texaslaptoprepair.com
 plex.skin57.de
 plichaa12.ddns.net
 pluton.plan9-dns.com
@@ -2972,8 +2996,10 @@ polisitogel.living
 polisitogel.webcam
 pooblet.co.za
 positif4.cross.net.id
+potapov.host
 pqh.ddns.net
 prdot.cldsrv.es
+prg.miskos.eu
 prg01.dnscry.pt
 privacy.plumedns.com
 privatebard.com
@@ -3090,7 +3116,6 @@ roadesdyn.go.ro
 rockstars.netphoenix.ru
 rockwell.website
 roelgianotten.ddnsfree.com
-roma.vpn.geshido.ru
 romania.privacy-dns.pw
 ronaldvkrueger.ddns.net
 rootdns.anir0y.in
@@ -3100,6 +3125,7 @@ router.ahzol.com
 router.sapib.ca
 roycom.win
 rpz-public-resolver1.rrdns.pch.net
+rsanchez88.duckdns.org
 rudolphdesigns.com
 rumpelsepp.org
 russia5992.duckdns.org
@@ -3154,6 +3180,7 @@ server01.karl.one
 server01.vboekel.nl
 service.broe.ru
 servis4u.top
+setayou.home.kg
 sg-119.cattery.work
 sg-w-f-1.nashkan.net
 sg-w-p-1.nashkan.net
@@ -3421,6 +3448,7 @@ virga.pp.ua
 virmamp33.sytes.net
 vladpro.ru
 vm.delfini.online
+vmrack.lexiaoyao.party
 vn.dns.abpvn.com
 vno01.dnscry.pt
 void.mcfly.lol
@@ -3511,9 +3539,9 @@ xie.ke
 xins.live
 xjpdns.354688.xyz
 xkariak.asuscomm.com
+xkit.eu.org
 xlmhzs.com
 xm.ln7371.top
-xn--80aeak3akfgk.xn--p1acf
 xn--80aecoigf4aatn.xn--p1ai
 xn--durhre-yxa.de
 xpen.ns01.info
@@ -3561,6 +3589,7 @@ zdn.ro
 zetland.rm-ni.uk
 zeusvps.cloudns.nz
 zhang.wenru.xyz
+zhazhadao.xyz
 zhengkaiyun.top
 zhk.13142233.xyz
 zougloub.eu
