@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Native Tracker – Samsung
 # Description: Tracking & Telemetrie – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.samsung.txt
-# Last modified: 2026-12-03 17:56 UTC
-# Entries: 200
+# Last modified: 2026-12-05 17:37 UTC
+# Entries: 199
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.samsung.txt
@@ -197,7 +197,6 @@ tracking.mkt-email.samsungsds.com
 tracking.smartbusiness.samsung.com
 upu.samsungelectronics.com
 ureca.samsungapps.com
-us-report.gras.samsungdm.com
 xpu.samsungelectronics.com
 ypu.samsungelectronics.com
 zn8qwjgdslpyjq5n3-samsungcustomerboard.siteintercept.qualtrics.com

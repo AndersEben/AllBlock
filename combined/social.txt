@@ -1,7 +1,7 @@
 # Title: AllBlock – Social Media
 # Description: Soziale Netzwerke (Facebook, Instagram, TikTok, X, …)
-# Last modified: 2026-12-03 17:56 UTC
-# Entries: 35890
+# Last modified: 2026-12-05 17:37 UTC
+# Entries: 35692
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - HaGeZi Social Networks (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/social.txt)
@@ -35,7 +35,6 @@
 0pbxmo.xzcs3zlph.com
 0pbxmo.xzcs3zlph.com.edgesuite.net
 0rutzab.qfyf1toi.com
-0w0.kr
 0x15lab.net
 0x3c.pl
 0xdd.org.ru
@@ -181,6 +180,7 @@
 2fwww.fb.me
 2fwww.intern.facebook.com
 2fwww.messenger.com
+2nd.uchiskey.com
 2o-9s1id.zh-hk.vi-vn.lite.facebook.com
 3-act.channel.facebook.com
 3-edge-chat-latest.facebook.com
@@ -209,19 +209,20 @@
 3dokby.toutiao50.com
 3dp.chat
 3rdwall.net
+3zi.ru
 4-act.channel.facebook.com
 4-edge-chat-latest.facebook.com
 4-edge-chat-latest.messenger.com
 4-edge-chat.facebook.com
 4-edge-chat.messenger.com
 40.media.tumblr.com
-41020.social
 419199551805025.apps.fbsbx.com
 433.world
 444625725899824.apps.fbsbx.com
 455676461606571.apps.fbsbx.com
 45sukey.com
 472064670264-p830d2k61ivgab1ihaq1oe5u50jf54q9.apps.googleusercontent.com
+4bear.com
 4cdn.org
 4chan.org
 4channel.org
@@ -456,7 +457,6 @@ adeo.facebook.com
 adforward.org
 adipregister.new.facebook.com
 adistance.messenger.com
-adlsolarpunk.net
 admin-staging.joinclubhouse.com
 admin.bytedance.com
 admin.datememe.com
@@ -822,7 +822,6 @@ agora-eu.com
 agora-thinktanks.social
 agora.energieincomune.com
 agray-box.net
-ahsocial.ar
 ai.facebook.com
 ai.fb.com
 aicekey.net
@@ -837,6 +836,7 @@ airhorn.solutions
 airhornbot.com
 aisky.no-name.click
 aisler.social
+aisocial.au
 aistudio.facebook.com
 aistudio.instagram.com
 aisweb.facebookbrand-2018-dev.fb.com
@@ -859,12 +859,10 @@ akasa.red
 akcqacex.qfyf1toi.com
 akcxnpq7.dns.facebook.com
 akiba.party
-akikomo.xsns.jp
 akk.novalug.org
 akko.chir.rs
 akko.lightnovel-dungeon.de
 akkoma.ascyltos.social
-akkoma.flyerdonut.net
 akkoma.moemoekyun.top
 akkoma.noellabo.jp
 akkoma.tomkrizan.com
@@ -875,6 +873,7 @@ alabama.m.beta.facebook.com
 alaskan.social
 alb.reddit.com
 albopop.it
+alcatir.com
 alentours.cc
 aleph.land
 alerts.shilohnewark.org
@@ -885,7 +884,6 @@ algufr.com
 alicia.dpdns.org
 alico.nexus
 alicorn.space
-alien.insurrection.tech
 alien.top
 alisg-normal-lb.byteoversea.net
 alisg-websocket-all-lb.byteoversea.net
@@ -935,6 +933,7 @@ alpha.messenger.com
 alpha.vvv.facebook.com
 alpha.whatsapp.com
 alquimidia.cc
+alt-f4.sk
 altavia.facebook.com
 alteholz.social
 altgag.net
@@ -998,7 +997,6 @@ analytics16-normal-alisg.tiktok.com
 anarchism.space
 anarchist.nexus
 anarchy.tube
-anarkey.xennippon.net
 anarres.family
 anarshy.social
 anchor.facebook.com
@@ -1032,7 +1030,6 @@ anti-social.online
 anti-virus-rants.messenger.com
 anticapitalist.party
 anticapitalista.it
-antifat32.org
 antimatter.im
 antisocial.science
 anubeloredelana.art
@@ -1048,6 +1045,7 @@ aoir.social
 ap.fruity.website
 ap.ketsuben.red
 ap.linkedin.com
+ap.sadboi.xyz
 apache.mirror.facebook.net
 apacpolicy.fb.com
 aperi.tube
@@ -2252,6 +2250,7 @@ archiv.oculusvr.com
 ard.social
 argentinasinvacunas.beta.facebook.com
 argus.byted.org
+arjenwiersma.nl
 arkm.social
 armpit.space
 arram.senta-la.cloud
@@ -2273,7 +2272,6 @@ artsandculture.social
 artsio.com
 artsocial.boston
 arvr.social
-arxkey.xyz
 as-in.az-az.ro-ro.fbjs.facebook.com
 as-in.es-la.zh-cn.fbjs.facebook.com
 as-in.facebook.com
@@ -2408,6 +2406,7 @@ autonomous.zone
 autonomy.tube
 auxx.oculusvr.com
 avalatte.kr
+avali.social
 avatar2.13.oculusvr.com
 avatar2.z.oculusvr.com
 avg-anti-virus-free.cinyourrc.facebook.com
@@ -2594,7 +2593,6 @@ ba.m.beta.facebook.com
 babblebox.net
 babka.social
 babyfurs.social
-babyhollywood.social
 backend.newsmast.org
 backendm.fbjs.facebook.com
 baconworks.social
@@ -2633,7 +2631,6 @@ base.lc
 basilisk.gallery
 bastodon.bida.im
 batchats.net
-bath.social
 batsense.net
 batyrbloc.org
 bauphysik.social
@@ -2729,6 +2726,7 @@ betanet-shv-03-lla1.facebook.com
 betanet-shv-04-prn2.facebook.com
 betanet-shv-09-frc1.facebook.com
 better.boston
+bettercities.top
 bewegung.social
 beyermatthias.de
 beyondgender.social
@@ -2838,7 +2836,6 @@ bgp.ttgw.webcast-lb-lf.l.bytedns.net
 bhns1.toutiao.com
 bhns2.toutiao.com
 bianjixing.snssdk.com
-bibleforlife.uk
 bibliodiversidade.club
 bic.snssdk.com
 bidder-shv-05-frc3.facebook.com
@@ -2874,7 +2871,6 @@ birdon.social
 birds.town
 biscuit.town
 bitbang.social
-bitcointv.com
 bitlyfool.us
 bitmoji.api.snapchat.com
 bits.social
@@ -2886,6 +2882,7 @@ bkbd-awsjp16-up.muscdn.com
 bkbd-maliva16-up-va.tiktokcdn.com
 bkbd-maliva16-up-va.tiktokcdn.com.edgesuite.net
 bkbd-maliva16-up.muscdn.com
+bla.calut.fr
 black-mask.beta.facebook.com
 black-mask.facebookbrand-preprod.fb.com
 black-mask.facebookbrand-release.fb.com
@@ -2901,7 +2898,6 @@ blackmask.fb.me
 blackmask1.fb.me
 blackmask1.messenger.com
 blackqueer.life
-blackrock.city
 blackshuck.net
 blacktwitter.io
 blackvirus.alpha.facebook.com
@@ -2929,6 +2925,7 @@ blog.andreabont.it
 blog.anghenfil.de
 blog.artificial-ryan.us
 blog.avner.us
+blog.bastii.nohost.me
 blog.bendaplomb.ca
 blog.bitcast.info
 blog.blackquill.cc
@@ -2936,7 +2933,6 @@ blog.brianna.town
 blog.brwinow.gmina.pl
 blog.bunk.computer
 blog.byl.fr
-blog.chikim.com
 blog.cjeller.site
 blog.datememe.com
 blog.de-lacom.be
@@ -2945,6 +2941,7 @@ blog.djiko.net
 blog.durehed.se
 blog.dwickham.me.uk
 blog.entropie.is
+blog.enxada.pt
 blog.eunach.scot
 blog.facebook.com
 blog.foundmediaarchive.com
@@ -2955,7 +2952,6 @@ blog.fyrfli.social
 blog.gaza.onl
 blog.gemnoc.ca
 blog.gerontopilot.de
-blog.harmonyfour.com
 blog.heartade.dev
 blog.hilltown.studio
 blog.hllcn.xyz
@@ -2968,7 +2964,6 @@ blog.jesseyoungblood.com
 blog.jifish.co.uk
 blog.jink.host
 blog.kahvi.ninja
-blog.kicou.info
 blog.kitties.gay
 blog.kobold-cave.eu
 blog.kuba-orlik.name
@@ -2977,10 +2972,12 @@ blog.liberta.vip
 blog.librescrum.org
 blog.lindegard.xyz
 blog.linkedin.com
+blog.linuxrelated.de
 blog.lite.facebook.com
 blog.luismarques.me
 blog.mbe.tv
 blog.meghadeep.com
+blog.michaeldileo.org
 blog.morschel.org
 blog.nachitima.com
 blog.nanoshinono.me
@@ -2995,17 +2992,20 @@ blog.pnpde.social
 blog.potetserver.no
 blog.radmin.live
 blog.raindog.de
+blog.realityinexile.com
 blog.rollenspiel.monster
+blog.ronnylam.nl
 blog.samsterby.com
 blog.sanifair.xyz
+blog.simonszu.de
 blog.stegemann.de
 blog.tattiebogle.net
 blog.theadamcooper.com
-blog.tramasoli.com
 blog.troch.org
 blog.twitter.com
 blog.ut0pia.org
 blog.vurpo.fi
+blog.vyroda.com
 blog.wellgedacht.org
 blog.whatsapp.com
 blogapart.org
@@ -3031,6 +3031,7 @@ bluescope.facebook.com
 bluesskey.jp
 blueviolet.monster
 bluewhale.snssdk.com
+blurt.media
 bn-in.ar-ar.developers.prod.facebook.com
 bn-in.ar-ar.dns.facebook.com
 bn-in.blog.it-it.fbjs.facebook.com
@@ -3059,7 +3060,6 @@ bn-in.zh-tw.upps.lite.facebook.com
 bn.datememe.com
 bne.social
 bo.linkedin.com
-bocchi.yorozu.uk
 bodeswell.net
 bodli.mven.nl
 boe-bcy.byted.org
@@ -3100,7 +3100,6 @@ books.babb.no
 books.gayfr.online
 books.ihatebeinga.live
 books.mxhdr.net
-books.rollnotice.com
 books.superawesomecorp.space
 bookstagram.com
 bookstodon.com
@@ -3114,9 +3113,9 @@ bookwyrm.eble.name
 bookwyrm.it
 bookwyrm.nimbus-moreti.de
 bookwyrm.rollenspiel.monster
-boopsnoot.de
 boostcom.m.facebook.com
 borahae.love
+borg.social
 boriken.social
 bos.bytegeo.akadns.net
 boskovice.social
@@ -3129,9 +3128,9 @@ bots.defencegeeks.net
 bots.doo.dad
 bots.fedi.cr
 bots.krohsnest.com
+bots.lukejohns.online
 bots.mpaq.org
 bots.robots.rodeo
-boundcovers.com
 bouquins.zbeul.fr
 boys-love.xyz
 boyslop.dev
@@ -3439,13 +3438,11 @@ ca.pinterest.com
 cab.kemomi.me
 cabanyal.social
 cachapa.cc
-cafe.coffee-break.cc
 cafe.otter.homes
 cafemaple.cc
 cailincat.cloud
 cal.gaooo.world
 calamity.world
-calc.rettuce.page
 calckey.tsukuba.page
 calckey.warrows.fr
 calckey.world
@@ -3507,10 +3504,8 @@ catcatnya.com
 catgirls.technology
 cathode.church
 catlogic.me
-catpost.link
 catsocial.fyi
 catwithaclari.net
-caw.corbode.com
 cb-iq.af-za.ro-ro.fbjs.facebook.com
 cb-iq.az-az.ro-ro.fbjs.facebook.com
 cb-iq.es-es.es-la.prod.facebook.com
@@ -3558,6 +3553,7 @@ cekvirus.staging.scgraph.facebook.com
 celcom.fb.me
 celebgramme.com
 celebsunmasked.fb.me
+celeskey.stfate.net
 celestialscribe.online
 centos.mirror.facebook.net
 centrality.facebook.com
@@ -3604,7 +3600,7 @@ chaosfurs.social
 chaosphere.hostdon.jp
 char.lissocial.com
 charisskey.com
-chaskey.net
+charla.gamingnight.uy
 chat-e2ee-ig-p42.c10r.facebook.com
 chat-e2ee-ig-p42.fallback.c10r.facebook.com
 chat-e2ee-mini-fallback.facebook.com
@@ -3615,13 +3611,12 @@ chat-e2ee.facebook.com
 chat-fallback.cdn.whatsapp.net
 chat-gateway-prod.chat.snapchat.com
 chat.cdn.whatsapp.net
+chat.globulous.com
 chat.messenger.com
 chat.whatsapp.com
-chatan.cc
 chatsubo.cbrpnk.dev
 chatter.llamarific.social
 chattingdarkly.org
-chattrbx.com
 check4.facebook.com
 check6.facebook.com
 cheddarcrackers.club
@@ -3678,7 +3673,6 @@ cl.linkedin.com
 cl.pinterest.com
 clacks.link
 clanna.dev
-clar.ke
 claristdon.link
 class.lunanova.dev
 class.snssdk.com
@@ -3749,6 +3743,7 @@ co-fr.th-th.de-de.prod.facebook.com
 co.linkedin.com
 co.msn.messenger.com
 co.pinterest.com
+cobolworx.social
 cocaine.moe
 coconatsu.co
 code-dev.fb.com
@@ -3780,14 +3775,12 @@ com-store-e1df9.oculusvr.com
 com-sub-97-36-4.oculusvr.com
 com-vmt.oculusvr.com
 com.gslb.pinterest.com
-com.in-nw.net
 com.mirror.facebook.net
 com.new.facebook.com
 com.wmlwww.intern.facebook.com
 com0.facebook.com
 com3065-a26.fedihost.io
 comaspect-dp-jp.oculusvr.com
-comfy.blue
 comfy.social
 comfytrade.m.facebook.com
 comic.snssdk.com
@@ -3860,7 +3853,6 @@ coretalk.space
 corndog.social
 corneill.es
 cornelius-bell.com
-corner.si-on.top
 cornichon.me
 corona-de-tucson.messenger.com
 corona-dev2.messenger.com
@@ -3901,7 +3893,6 @@ corporatetravel.social
 correlation.zone
 corteximplant.com
 cosmicvirus.fb.me
-cosmos.social
 cosmosenso.site
 cosocial.ca
 costodon.social
@@ -3961,7 +3952,6 @@ creators.social
 creature.social
 credit.snssdk.com
 creemoseducacioninclusiva.uma.es
-cremebrul.ee
 cress.space
 crib.social
 crispsandwi.ch
@@ -4092,6 +4082,7 @@ csg.oculusvr.com
 csgautodiscover.oculusvr.com
 csi.fbsbx.com
 csi.messenger.com
+csictv.csic.es
 csidnet.world
 csn.fbsbx.com
 csod.facebook.com
@@ -4121,6 +4112,7 @@ cust-demo-test.fb.me
 cust2.m.beta.facebook.com
 cust23.m.beta.facebook.com
 cutie.city
+cuties.cloud
 cuties.social
 cuties.zip
 cville.online
@@ -4216,7 +4208,6 @@ d1.l.bytedns.net
 d1.m.beta.facebook.com
 d1.whatsapp.net
 d10br2bir1hdgs.cloudfront.net
-d14n.club
 d1fet3u01ea8tr.cloudfront.net
 d1p5t7ayuzmgma.cloudfront.net
 d1q3ka81k9jzg1.cloudfront.net
@@ -4385,7 +4376,6 @@ dataforgood.fb.com
 datahub.tiktok.com
 datasci.social
 datavis.social
-datboi.network
 date.lite.facebook.com
 datememe.com
 datr.messenger.com
@@ -4832,7 +4822,6 @@ debaac5c.tt.x.bsgslb.cn
 dec.fix.wien
 decentralis.social
 deds.social
-deen.social
 deepspace.social
 defcon.social
 degrowth.social
@@ -4881,7 +4870,6 @@ dev.vvv.facebook.com
 dev1-de.fbjs.facebook.com
 dev1-portal.fbjs.facebook.com
 dev2.kitten-machine.club
-devblogs.io
 developer-hl.toutiao.com
 developer-sg.byteoversea.com
 developer-sg.byteoversea.com.edgesuite.net
@@ -4927,6 +4915,7 @@ developers.tiktok.com
 developers.tiktok.com.edgesuite.net
 devhub.social
 devianze.city
+devil-children-alitaso.com
 devmi1.oyasumi.dev
 devops.byted.org
 devopsdays.org
@@ -4984,7 +4973,6 @@ direct.musical.ly
 dirt.social
 dis-le.de
 dis.gd
-dis.sociat.ing
 disabled.social
 discontent.fedward.org
 discord-activities.com
@@ -5012,6 +5000,7 @@ discourse.helenprejean.org
 discover.deltanauten.de
 discrust.diy.net.pl
 discuss.aethelgard.space
+discuss.hadan.social
 discuss.jacen.moe
 discuss.mschae23.de
 discuss.online
@@ -5019,7 +5008,6 @@ discuss.smash.today
 discuss.systems
 discuss.tchncs.de
 discuss.voidcentury.net
-disobey.net
 dispatch.byteoversea.com
 displayeurope.social
 dissidencetv.video
@@ -5048,7 +5036,6 @@ distancesdiscreet.scgraph.facebook.com
 distribution.snssdk.com
 distributormasker.scgraph.facebook.com
 dit.whatsapp.net
-divas.joburg
 diversity.fb.com
 diversityreport.fb.com
 dixonscarphone.facebook.com
@@ -5162,9 +5149,7 @@ douban.city
 douban.com
 douban.fm
 doubanio.com
-douchi.space
 doujin.biz
-doushishokun.xyz
 douyin.com
 douyinact.com
 douyincdn.com
@@ -6127,7 +6112,6 @@ edux.snssdk.com
 ee-lb.bytedns.net
 ee.linkedin.com
 eehbfdggdad.temp.p23.tc.cdntip.com
-eei-misskey.com
 eepy.moe
 eepyth.ing
 efdn.club
@@ -6141,15 +6125,14 @@ effect.tiktok.com
 effecthouse.tiktok.com
 eg.linkedin.com
 eggware.social
+egl-community.com
 egmont.facebook.com
 egomemei.com
 ehrenamt.fb.com
 eicker.news
 eientei.org
 eigadon.net
-eight-bamboo.com
 eimsbuettel.social
-ein-hub-von-vielen.de
 einbeck.social
 ejister.c.facebook.com
 ejnz1i.dns.facebook.com
@@ -6261,7 +6244,6 @@ el-gr.zh-tw.ro-ro.fbjs.facebook.com
 el-gr.zh-tw.upps.lite.facebook.com
 el-gr.zh.lite.facebook.com
 el-gr.zh.tw.lite.facebook.com
-el5.net
 elb-babe-934876860.ap-southeast-1.elb.amazonaws.com
 elb-for-cdn-1922253052.ap-southeast-1.elb.amazonaws.com
 elb-for-front-1752188976.us-east-1.elb.amazonaws.com
@@ -6296,7 +6278,6 @@ emma1111l.messenger.com
 emmaus-koeln.de
 emoji.redditmedia.com
 emojisouko.xsns.jp
-empire.miyaco.moe
 employee.instagram.com
 en-gb.ad-dk.lite.facebook.com
 en-gb.af-za.lite.facebook.com
@@ -6633,7 +6614,7 @@ entel.m.facebook.com
 entertainment-autodiscover.oculusvr.com
 entheoconnect.social
 entomophagy.world
-entropiadaily.pl
+entropysource.ru
 env-boe.byted.org
 eo-eo.9pruw2rj.dns.facebook.com
 eo-eo.de-de.he-il.fbjs.facebook.com
@@ -7482,6 +7463,7 @@ eu1-buzzfeedbf-storage-py.sso.stage.autodiscover.oculusvr.com
 eunmask.fb.me
 eunmask.messenger.com
 eunmask.scgraph.facebook.com
+eunomia-dev.consert.eee.uniwa.gr
 euphorian.net
 eupolicy.social
 europe-fb.m.beta.facebook.com
@@ -7492,6 +7474,7 @@ euskirchen.social
 euwe-fb.m.beta.facebook.com
 eva.openjw.com
 eva.snssdk.com
+eventfrontier.com
 events.fb.com
 events.linkedin.com
 events.myspace.com
@@ -7501,6 +7484,7 @@ events.twitter.com
 eventsfb.m.beta.facebook.com
 eventsmanager.facebook.com
 everis.facebook.com
+everything.happens.horse
 evg.oculusvr.com
 evil.social
 eviltoast.org
@@ -9148,6 +9132,8 @@ faebookc.com
 faeboook.com
 faecebok.com
 faesebook.com
+faf.watch
+faf.wtf
 faf4c7a7380-yfvjiciq1581854701-sonar.xz.fbcdn.net
 fafacebook.com
 fagc3-1.fna.fbcdn.net
@@ -9696,7 +9682,6 @@ fececbook.com
 fed.bashinform.ru
 fed.dyne.org
 fed.fsub.de
-fed.identify.eu.org
 fed.mavzer.org
 fed0ff43580-vfqsgpro1611740953-sonar.xz.fbcdn.net
 fed3c59cc80-xgvbmcsj1592296751-sonar.xz.fbcdn.net
@@ -9746,25 +9731,23 @@ fedi.hug.institute
 fedi.kindness.garden
 fedi.lat
 fedi.lynnesbian.space
-fedi.mandarynki.eu
 fedi.miawgogo.me
 fedi.moegirl.live
 fedi.mousey.world
 fedi.munir.tokyo
 fedi.notesbylex.com
-fedi.omada.cafe
 fedi.opendronemap.org
 fedi.pathsecho.quest
 fedi.pavluk.org
 fedi.pregnant.horse
 fedi.raccoonden.moe
 fedi.reimu.info
-fedi.roseis.gay
 fedi.rrr.sh
 fedi.rubikoid.ru
 fedi.seriousbusiness.international
 fedi.social
 fedi.swedish.fish
+fedi.tesaguri.club
 fedi.thechangebook.org
 fedi.tilde.green
 fedi.topaz.id.au
@@ -9802,7 +9785,6 @@ fediunam.site
 fediver.de
 fediverse.au
 fediverse.distantfuture.org
-fediverse.elbehnon.de
 fediverse.observer
 fediverse.science
 fediverse.thefloatinglab.world
@@ -9814,7 +9796,6 @@ fee6421a180-ejgiumnu1603014996-sonar.xz.fbcdn.net
 fee7720b880-yqpbqzks1600776068-sonar.xz.fbcdn.net
 feec7730180-zrdobyoc1611695043-sonar.xz.fbcdn.net
 feed.collectivemedia.space
-feed.thegamerselite.com
 feed1c4fa80-zxmcmjjg1587385565-sonar.xz.fbcdn.net
 feedback-va.byteoversea.com
 feedback.facebook.com
@@ -9832,6 +9813,8 @@ felesitas.cloud
 fellies.social
 fem.social
 femboy.enterprises
+feminization-racing.net
+fenmou.cyou
 feook.com
 ferabook.com
 feral.cafe
@@ -10235,6 +10218,8 @@ focal.love
 fog.highspirits.games
 foggyminds.com
 folium-learning.social
+follow.schmaller.de
+fomx.social
 foodvaccine.alpha.facebook.com
 foodvaccine.facebookbrand-dev.fb.com
 foodvaccine.facebookbrand-preprod.fb.com
@@ -10243,6 +10228,7 @@ foolisholivia.gay
 forall.social
 foralltime.icu
 forbusiness.snapchat.com
+forcefemm.ing
 foresdon.jp
 forestodon.com
 forestson.duckdns.org
@@ -10257,13 +10243,13 @@ formation.fb.com
 formationadistance.cinyourrc.facebook.com
 formationadistance.facebookbrand-preprod.fb.com
 forms.linkedin.com
-formu1a.social
 foros.fediverso.gal
 fortune-hl.snssdk.com
 fortune.snssdk.com
 fortune.snssdk.com.w.kunluncan.com
 forum.castellvirtual.com
 forum.guncadindex.com
+forum.jmklab.dev
 forum.myspace.com
 forum.storstad.net
 forume.social
@@ -10879,9 +10865,9 @@ friendica.de
 friendica.eskimo.com
 friendica.hagew.blog
 friendica.helvetet.eu
-friendica.hubup.pro
 friendica.kommune4.de
 friendica.me
+friendica.mesnumeriques.fr
 friendica.myportal.social
 friendica.namestaci.cz
 friendica.nz
@@ -11066,12 +11052,12 @@ garr.tv
 gas-power.facebookbrand-2018-preprod.fb.com
 gascoigne.social
 gate.snssdk.com
+gatestomoria.com
 gateway-fallback.facebook.com
 gateway.facebook.com
 gateway.instagram.com
 gateway.reddit.com
 gatorcountry.club
-gay.amsterdam
 gaydadon.jp
 gayfr.social
 gaygeek.social
@@ -11137,7 +11123,6 @@ gemeinsam.bio
 gempa.social
 genai-graph.facebook.com
 genart.social
-genderheretics.xyz
 geneadon.social
 genealogie.social
 genealysis.social
@@ -11190,6 +11175,7 @@ giphy.fb.me
 giphy.map.fastly.net
 giphyscripts.s3.amazonaws.com
 girlboss.ing
+girlcock.club
 girldick.gay
 girls-band.sskey.jp
 git.byted.org
@@ -11248,6 +11234,8 @@ gn-py.lv-lv.fbjs.facebook.com
 gn-py.messenger.com
 gn-py.sl-si.fbjs.facebook.com
 gn-py.sq-al.is-is.fbjs.facebook.com
+gn2.pics
+gn2.social
 gnu.gl
 gnulinux.social
 gnulinux.tube
@@ -11255,8 +11243,6 @@ go.beta.messenger.com
 go.facebookmail.com
 go.fb.com
 go.fb.me
-go.hubup.pro
-go5.dev
 gob.m.facebook.com
 gobigstr.autodiscover.oculusvr.com
 gochisou.dev
@@ -11264,16 +11250,13 @@ gochisou.photo
 gock.love
 godforsaken.website
 godobusan-009-live.oculusvr.com
-gohanumai.win
 going-global.fb.com
-goingdark.social
 gojangiive.oculusvr.com
 goldcountry.link
 golden-mask.fb.me
 golt.gg
 gongran.studio
 gonk.social
-goodass.dog
 goodfeeds.net
 google.fb.messenger.com
 google.m.facebook.com
@@ -11315,7 +11298,6 @@ gradmoth.fbsbx.com
 graeber.social
 grafana-boe.byted.org
 grafana.social
-graffitiwall.net
 grah.fb.me
 grahp.fb.me
 gralh.fb.me
@@ -11382,7 +11364,6 @@ greifswald.lgbt
 grelationship-sg.snssdk.com
 grenzland.club
 griff.la
-grimoire.eu.org
 groomlakeroad.com
 groove.city
 groph.fb.me
@@ -11435,8 +11416,8 @@ gtfac.byteoversea.com
 gtfstorage.byteoversea.com
 gtraph.fb.me
 gts-ns.byteoversea.com
-gts.bln41.de
 gts.byteoversea.net
+gts.skobk.in
 gu-in.ar-ar.vi-vn.lite.facebook.com
 gu-in.az-az.ro-ro.fbjs.facebook.com
 gu-in.es-es.es-la.prod.facebook.com
@@ -11527,7 +11508,6 @@ hai.z0ne.social
 hal9.ooo
 halcyon.neon.jp.net
 halo.nu
-halu.urbahn.org
 ham.moe
 hameln.social
 hammerandchisel.ssl.zendesk.com
@@ -11559,6 +11539,7 @@ haunted.computer
 hauntedgames.net
 hawirkitabak.com
 hawk.acosi.com
+haxe.social
 haylandt.social
 hayu.sh
 haze.social
@@ -11696,11 +11677,11 @@ heretic.social
 hermes.twitch.tv
 herningrideklub.netscontent-a-ams.xx.fbcdn.net
 hessen.social
+hetzner.lol
 hex.st
 hexadon.net
 hexagon.space
 hexbear.net
-heyvegans.icu
 hggafcaacfc.temp.p23.tc.cdntip.com
 hhsocial.de
 hhvm.com
@@ -11986,7 +11967,6 @@ hi.moe.tips
 hialice.oculusvr.com
 hibipix.com
 hidamari.apartments
-hidden.pics
 hide.lite.facebook.com
 hieda.moe
 hifacebook.info
@@ -12000,10 +11980,8 @@ hilfe.linkedin.com
 himagine.club
 hinge.co
 hippotterystudio.com
-hiradai.space
 hiryu-yakiniku.hostdon.ne.jp
 hispagatos.space
-historiette.lokipropagand.art
 hitchtube.fr
 hiusj.facebook.com
 hive.institute
@@ -12016,6 +11994,7 @@ hk.linkedin.com
 hk.messenger.com
 hk.msn.messenger.com
 hkc.social
+hkust.social
 hls-l11.tiktokcdn.liveplay.myqcloud.com
 hls2e-3ar397cw.m.fbjs.facebook.com
 hn-cnc.polaris.byteoversea.com
@@ -12030,6 +12009,7 @@ hol.ogra.ph
 hole.ucas.wtf
 hollow.raccoon.quest
 holm.community
+holm.video
 holmes.snssdk.com
 hom.ph
 home.myspace.com
@@ -12061,6 +12041,7 @@ horrorhub.club
 horrortalk.social
 hortensia.social
 hosekjan.cz
+hoshimoricho.misskey.one
 hostlink.fb.me
 hostsharing.coop
 hostux.social
@@ -12088,14 +12069,12 @@ hotsoon.snssdk.com.bytedns.net
 hotsoon.snssdk.com.w.kunluncan.com
 hounds.online
 houshindai.net
-hovis.lol
 howdee.social
 howse.social
 howseven.social
 howtotreatyeastinfection.facebookbrand-dev.fb.com
 hoya.casacamelia.xyz
 hphotos-sea1.fbcdn.net
-hpi.social
 hr-hr.ar-ar.ar-ar.vi-vn.lite.facebook.com
 hr-hr.ar-ar.developers.prod.facebook.com
 hr-hr.ar-ar.dns.facebook.com
@@ -12200,6 +12179,7 @@ hrplus.bytedance.com
 hs.facebook.com
 hscdn-tos.pstatp.com
 hsfacebook.com
+hsnl.social
 hsoxi9ihrvf13uj3vh.dns.facebook.com
 ht-ht.dns.facebook.com
 ht-ht.facebook.com
@@ -12368,11 +12348,11 @@ hub.hubzilla.de
 hub.hubzilla.hu
 hub.imikufans.com
 hub.kliklak.net
+hub.mmn.ca
 hub.moon.moe
 hub.mtf.party
 hub.netzgemeinde.eu
 hub.princeps-poesis.xyz
-hub.raf.rs
 hub.sakuragawa.moe
 hub.skoddie.de
 hub.thechangebook.org
@@ -12383,17 +12363,12 @@ hubns.net
 hubzilla.diaspo.it
 hubzilla.eskimo.com
 hubzilla.fkn-systems.de
-hubzilla.monster
-hubzilla.network
 hubzilla.org
 hudsonhub.social
 hueck.social
 hukaura1-autodiscover.oculusvr.com
 hulp.linkedin.com
-hulvr.com
-humano.social
 hungthinhland.facebook.com
-hunni.space
 hunterlife.net
 hunters.zone
 hunu.m.facebook.com
@@ -12402,6 +12377,7 @@ huoshanstatic.com
 huoshanzhibo.com
 hupel.info
 hutt.social
+hvac-tf.net
 hw.reddit.com
 hy-am.az-az.ro-ro.fbjs.facebook.com
 hy-am.beta.facebook.com
@@ -12503,7 +12479,6 @@ ibbstagram.de
 ibbtown.com
 ibbwstream.schule-bw.de
 ibe.social
-ibenot.com
 ibh.social
 ibite.lol
 ibytedtos.com
@@ -12721,7 +12696,6 @@ iictt.m.facebook.com
 iifl.facebook.com
 ijug.social
 ika.queloud.net
-ikaskey.bktsk.com
 ikebukuro.city
 iksky.ikasoba.net
 ikyou.xsns.jp
@@ -12876,7 +12850,6 @@ insidefeed.fb.com
 insideok.ru
 insights.fb.com
 insoumis.social
-inspeer.eduge.ch
 inspired.fb.com
 instaadder.com
 instachecker.com
@@ -14593,6 +14566,7 @@ instagrem.com
 instagrm.com
 instagtram.com
 instagy.com
+instakilo.acronet.work
 instamgram.com
 instancia.org
 instangram.com
@@ -15262,8 +15236,8 @@ iu-lq.snssdk.com
 iu.snssdk.com
 iu.snssdk.com.w.kunluncan.com
 iu.social
+ivie.cc
 iwatedon.net
-iway.social
 iwshkey.com
 ixigua.com
 ixigua.com.bsgslb.com
@@ -15586,14 +15560,12 @@ japankai.facebook.com
 jar.informatik.uni-oldenburg.de
 jasette.facil.services
 jasonames.com
-jauntygoat.net
 jawbreaker.facebookbrand-2018-preprod.fb.com
 jawns.club
 jawsome.nevy.xyz
 jazz-clap-coop.facebook.com
 jazztodon.com
 jbo.social
-jeju.social
 jena.social
 jetairways.m.facebook.com
 jguuc5.dns.facebook.com
@@ -15758,7 +15730,6 @@ ka-ge.zh-hk.es-es.prod.facebook.com
 ka-ge.zh-tw.lite.facebook.com
 ka-ge.zh-tw.ro-ro.fbjs.facebook.com
 ka-ge.zh.lite.facebook.com
-kadaiyare.com
 kadras.live
 kafeneio.social
 kagamirrorrr.com
@@ -15787,10 +15758,8 @@ kanoa.de
 kanoumina.to
 kaoism.xyz
 kapteinis.lv
-kaputtendorf.de
 karlsruhe-social.de
 kasakoso.lol
-kasei.ski
 kaside.fbsbx.com
 katholisch.social
 katze.sh
@@ -15798,7 +15767,6 @@ katzenleben.fritz.cat
 kavlak.uk
 kawane.misskey.online
 kbin.earth
-kbin.life
 kbin.melroy.org
 kbin.thicknahalf.com
 kcb.facebook.com
@@ -15823,6 +15791,7 @@ key.ak47.work
 key.aoki.app
 key.dokodare.ovh
 key.ha72ki.cc
+key.kubiwa.moe
 keyboards.social
 kfcoronacpa.messenger.com
 kfogel.org
@@ -15841,7 +15810,6 @@ kinktroet.social
 kinkycats.org
 kino.kompot.si
 kino.schuerz.at
-kinoko.pw
 kinowolnosc.pl
 kiorin.com
 kirakiratter.com
@@ -16156,7 +16124,6 @@ kodcast.com
 kodow.net
 kofax.autodiscover.oculusvr.com
 kokagenotes.net
-kokoro.shugetsu.space
 kolektiva.media
 kolektiva.social
 kollegin.eu
@@ -16184,7 +16151,6 @@ koronakrolow.es-es.prod.facebook.com
 koropokkur.mydns.jp
 kosmos.social
 kotikoff.net
-kotikone.org
 kotlin.social
 kotobaphil-mtdn.eu
 kouros.social
@@ -16230,7 +16196,7 @@ ku-tr.zh-tw.lite.facebook.com
 ku-tr.zh-tw.ro-ro.fbjs.facebook.com
 kuaima.toutiao.com
 kub-rus.ru
-kudaizuna.top
+kuboneka.net
 kufeldt.net
 kumaskagitmakas.m.fb.me
 kunstimuuseum.internmc.facebook.com
@@ -16243,7 +16209,7 @@ kusso-yotta.com
 kutsuya.dev
 kuu.moe
 kvarkki.nexus
-kwick.rip
+kviz.leemoon.network
 kwkz.ha72ki.cc
 kwons134521.live.oculusvr.com
 ky-kg.facebook.com
@@ -16353,7 +16319,6 @@ lark-frontier.byteoversea.com.edgesuite.net
 lark-frontier.snssdk.com
 larkspur.one
 laserdisc.party
-lasersare.fun
 lasersword.club
 lastfree.space
 latam.msn.messenger.com
@@ -16435,6 +16400,7 @@ lemmy.4d2.org
 lemmy.8bitar.io
 lemmy.8th.world
 lemmy.963.pm
+lemmy.activitypub.academy
 lemmy.ahall.se
 lemmy.amxl.com
 lemmy.ananace.dev
@@ -16442,6 +16408,7 @@ lemmy.anhanga.com.br
 lemmy.ansico.dk
 lemmy.asc6.org
 lemmy.asudox.dev
+lemmy.b0tt0m.xyz
 lemmy.beagle.quest
 lemmy.belegost.net
 lemmy.bennett.management
@@ -16466,7 +16433,6 @@ lemmy.carl.id
 lemmy.cat
 lemmy.ch3n2k.com
 lemmy.charles.wiki
-lemmy.charliesmp.net
 lemmy.chillypenguin.net
 lemmy.circenn.win
 lemmy.cnnrduncan.com
@@ -16502,11 +16468,14 @@ lemmy.eus
 lemmy.evangineer.net
 lemmy.federate.cc
 lemmy.federate.lol
+lemmy.fedi.ovh
 lemmy.fedi.zutto.fi
+lemmy.fedifun.eu
 lemmy.fediverse.jp
 lemmy.flicke.red
 lemmy.fmmd.me
 lemmy.freakaria.com
+lemmy.freewilltiger.page
 lemmy.fromshado.ws
 lemmy.frozeninferno.xyz
 lemmy.funami.tech
@@ -16528,6 +16497,7 @@ lemmy.igl.ooo
 lemmy.ill13.com
 lemmy.imagisphe.re
 lemmy.inbutts.lol
+lemmy.izanami.moe
 lemmy.jacaranda.club
 lemmy.jaypg.pw
 lemmy.jelliefrontier.net
@@ -16545,6 +16515,8 @@ lemmy.kzkr.xyz
 lemmy.labfox.fr
 lemmy.lakes.house
 lemmy.lidstah.info
+lemmy.liebeleu.de
+lemmy.ligeher.eu
 lemmy.linden.social
 lemmy.linuxuserspace.show
 lemmy.lqx.net
@@ -16554,7 +16526,9 @@ lemmy.lundgrensjostrom.com
 lemmy.lynas.ca
 lemmy.mair.io
 lemmy.malplena.net
+lemmy.manganiello.tech
 lemmy.maquis196.io
+lemmy.mariusdavid.fr
 lemmy.masto.community
 lemmy.mats.ooo
 lemmy.mayer.rocks
@@ -16580,7 +16554,6 @@ lemmy.natsukashii.io
 lemmy.neko-in.space
 lemmy.net.au
 lemmy.nexus
-lemmy.nikore.net
 lemmy.nocturnal.garden
 lemmy.nope.ly
 lemmy.norbipeti.eu
@@ -16588,6 +16561,7 @@ lemmy.nrdblg.de
 lemmy.nube-gran.de
 lemmy.nx.dedyn.io
 lemmy.nz
+lemmy.okr765.com
 lemmy.onlylans.io
 lemmy.openvuture.com
 lemmy.org
@@ -16602,6 +16576,7 @@ lemmy.pierre-couy.fr
 lemmy.pixelpassport.studio
 lemmy.pleasestopfaxing.social
 lemmy.pootis.network
+lemmy.porn
 lemmy.pt
 lemmy.quadlaser.org
 lemmy.radio
@@ -16613,6 +16588,7 @@ lemmy.rochegmr.com
 lemmy.runesmite.com
 lemmy.russellmathew.com
 lemmy.sador.me
+lemmy.salutok.ru
 lemmy.scam-mail.me
 lemmy.scotchandsawdust.duckdns.org
 lemmy.sdf.org
@@ -16632,17 +16608,17 @@ lemmy.staphup.nl
 lemmy.starlightkel.xyz
 lemmy.stefanoprenna.com
 lemmy.stinky.rip
+lemmy.stotlandyard.xyz
 lemmy.t-rg.ws
 lemmy.tauata.com
+lemmy.techtailors.net
 lemmy.teqqy.de
-lemmy.tevtra.com
 lemmy.tgxn.net
-lemmy.theknopps.com
+lemmy.thewooskeys.com
 lemmy.tjadin.com
 lemmy.tobyvin.dev
 lemmy.today
 lemmy.toldi.eu
-lemmy.toot.pt
 lemmy.transrights.fyi
 lemmy.trippy.pizza
 lemmy.tserts.com
@@ -16650,12 +16626,14 @@ lemmy.ubergeek77.chat
 lemmy.uhhoh.com
 lemmy.umany222.net
 lemmy.umucat.day
+lemmy.unboiled.info
 lemmy.uninsane.org
 lemmy.unryzer.eu
 lemmy.ur.mk
 lemmy.usuck.fyi
 lemmy.vg
 lemmy.wald.icu
+lemmy.walker.cafe
 lemmy.waynetec.us
 lemmy.world
 lemmy.wtf
@@ -16843,7 +16821,6 @@ lilienthal.social
 lillesand.social
 lily.network
 lilymagic.com
-liminalgici.spacc.eu.org
 limited-prod.giphy.map.fastly.net
 limited-sni-prod.giphy.map.fastly.net
 limited.facebook.com
@@ -16867,6 +16844,7 @@ linernotes.club
 lineshoppingseller.com
 linetv.tw
 lingo.lol
+linguisten.info
 linh.social
 link-sg.byteoversea.com
 link-va.byteoversea.com
@@ -16963,7 +16941,6 @@ livestream-edgetee-upload-staging-shv-01-lax3.ms-my.register.lite.facebook.com
 livestream-edgetee-upload-staging-shv-01-maa2ms-my.fbjs.facebook.com
 livestream-edgetee-upload-staging-shv-01-ssn1.lite.facebook.com
 livho.uber.space
-lizards.live
 ljs.social
 lju0ebyak5x92gsq8onzd1witpc3fh67r4mv.messenger.com
 lk.linkedin.com
@@ -17071,11 +17048,9 @@ lol.as
 lol.lobos.lol
 loli.church
 loli.rodeo
-lolicon.monster
 loma.ml
 lone.earth
 longcovid.social
-longlandclan.id.au
 lookasid.fbsbx.com
 lookaside.facebook.com
 lookaside.fbcdn.com
@@ -17087,12 +17062,10 @@ looks.snr.whatsapp.net
 lookside.fbsbx.com
 lookup.citizenskies.com
 looky.com
-looop.day
 loop.neok.me
 loquendotv.net
 loquendotv.zsh.jp
 lor.sh
-lorebound.club
 lostpod.space
 losvirus.messenger.com
 lotuseffect.social
@@ -17209,8 +17182,6 @@ luckycat-power-lq.snssdk.com
 luckycat-power.snssdk.com
 ludosphere.fr
 lujianive.oculusvr.com
-lust4love.eu.org
-lustigetiernamenbubble.de
 lutaines.eu
 lux-nightclub.com
 luzeed.org
@@ -17283,7 +17254,6 @@ m-v16.akamaized.net
 m-v16.toutiao50.com
 m.0.facebook.com
 m.1pp1hvg.dns.facebook.com
-m.33.ax
 m.758.works
 m.77iro.life
 m.9pruw2rj.dns.facebook.com
@@ -17306,7 +17276,6 @@ m.chino.tw
 m.cinyour.facebook.com
 m.cmx.im
 m.contextmode.xyz
-m.coolhost.fr
 m.cs-cz.upload.lite.facebook.com
 m.d3bu.net
 m.de-de.gb.lite.facebook.com
@@ -17325,7 +17294,6 @@ m.facebook.messenger.com
 m.fb.me
 m.fb.messenger.com
 m.fbjs.facebook.com
-m.fedica.com
 m.fi-fi.ro.fbjs.facebook.com
 m.filmfreedom.net
 m.fr-ca.latest.facebook.com
@@ -17366,8 +17334,8 @@ m.musical.ly
 m.n7m.xyz
 m.nb-no.latest.facebook.com
 m.nekohub.uk
-m.neutral-human.net
 m.new.facebook.com
+m.nintendojo.fr
 m.nl-nl.zero.lite.facebook.com
 m.o.facebook.com
 m.odeioikr.com
@@ -17383,13 +17351,12 @@ m.pstatp.com
 m.pstatp.com.w.kunluncan.com
 m.pupu.moe
 m.qqs.tw
-m.quaoar.xyz
 m.reddit.com
 m.rw-rw.es-la.fbjs.facebook.com
 m.s.ar.ar.lite.facebook.com
 m.shibshib.f5.si
 m.sl-si.lite.facebook.com
-m.somincola.org
+m.somanydoors.ca
 m.stcat.com
 m.sv209.com
 m.sw-ke.fbjs.facebook.com
@@ -17485,7 +17452,7 @@ mailcow.social
 mailwww.fbjs.facebook.com
 mainspitze.social
 mainz.social
-makegayfriends.com
+make-it.fr
 makeitopen.com
 makersocial.online
 makerspace.au
@@ -17494,7 +17461,6 @@ makervine.net
 makes.hoof-paw.art
 makka.moe
 malaysia.msn.messenger.com
-malison.org
 maliva-mcs.byteoversea.com
 maliva-mcs.byteoversea.com.edgesuite.net
 maliva-normal-lb-useast2a.byteoversea.net
@@ -17522,6 +17488,7 @@ manila.messenger.com
 manitu.social
 manulifesg.facebook.com
 map.charlie.edge-mqqt.snr.whatsapp.net
+maple.84bami.net
 maple.social
 maps.instagram.com
 mapstodon.space
@@ -17529,6 +17496,7 @@ mapsupport.de
 marcacorona.facebookbrand-preprod.fb.com
 marcacorona.fb.me
 marcacorona.messenger.com
+marchine.tail8bb7a3.ts.net
 marctodon.marci.one
 mariconear.social
 maritime.social
@@ -17639,14 +17607,12 @@ mast.abc.se
 mast.areplan.org
 mast.booksthatburn.com
 mast.boston
-mast.eu.org
 mast.hpc.social
 mast.john1126.com
 mast.lat
 mast.linuxgamecast.com
 mast.lt
 mast.madmolelabs.com
-mast.moe
 mast.rbg-l.de
 mast.shbbl.ru
 mast.shitpostbot.com
@@ -17725,13 +17691,14 @@ mastodon-swiss.org
 mastodon-test.fsd.team
 mastodon-test.hakatashi.com
 mastodon-test.thenexus.today
+mastodon-tw.com
 mastodon.0011.lt
 mastodon.1984.cz
 mastodon.1in1.net
 mastodon.24bit48khz.de
-mastodon.3dgo.net
 mastodon.3fx.ch
 mastodon.aads.cloud
+mastodon.abstractbits.net
 mastodon.acc.sunet.se
 mastodon.acm.org
 mastodon.adst.org
@@ -17742,7 +17709,6 @@ mastodon.ameo.dev
 mastodon.amerharb.com
 mastodon.ameth.org
 mastodon.ampericus.net
-mastodon.anesthetizeme.net
 mastodon.animint.fr
 mastodon.anteiku.mydns.jp
 mastodon.arabipro.net
@@ -17750,7 +17716,6 @@ mastodon.archive.org
 mastodon.art
 mastodon.ashevillains.org
 mastodon.atikoro.net
-mastodon.atjus.uk
 mastodon.au
 mastodon.aventer.biz
 mastodon.baazee.social
@@ -17764,13 +17729,10 @@ mastodon.beer
 mastodon.bergen.social
 mastodon.berlin
 mastodon.bestiver.se
-mastodon.bhop.zone
 mastodon.bida.im
 mastodon.binarygnome.com
 mastodon.bit.nl
 mastodon.bits-und-baeume.org
-mastodon.blablalinux.be
-mastodon.blackblock.rocks
 mastodon.blaede.family
 mastodon.blaster.com.ar
 mastodon.blindhedgehog.de
@@ -17786,7 +17748,6 @@ mastodon.business
 mastodon.buzhangjiuzhou.com
 mastodon.bv.linksjugend-solid.de
 mastodon.castlemistsoftware.com
-mastodon.cat
 mastodon.catgirl.cloud
 mastodon.cattail.uk
 mastodon.catwuschel.com
@@ -17816,13 +17777,13 @@ mastodon.co.id
 mastodon.cocamserverguild.com
 mastodon.codingfield.com
 mastodon.coffee
-mastodon.coffee-break.cc
 mastodon.collazo.ws
 mastodon.com.br
 mastodon.com.pl
 mastodon.com.tr
 mastodon.communick.com
 mastodon.compositecomputer.club
+mastodon.computingcache.com
 mastodon.content.town
 mastodon.cooleysekula.net
 mastodon.cosmicanimal.jp
@@ -17834,6 +17795,7 @@ mastodon.ctseuro.com
 mastodon.cultuur.social
 mastodon.cultuurpers.nl
 mastodon.cyperpunk.de
+mastodon.d14n.club
 mastodon.davinkevin.fr
 mastodon.de
 mastodon.deadname.gay
@@ -17886,7 +17848,6 @@ mastodon.famillehuber.fr
 mastodon.fancy.org.uk
 mastodon.fedi.bzh
 mastodon.fediblue.de
-mastodon.femboyfurry.net
 mastodon.fibre74.fr
 mastodon.fightforthefuture.org
 mastodon.firo.org
@@ -17913,6 +17874,7 @@ mastodon.galileivr.org
 mastodon.gamedev.place
 mastodon.garden
 mastodon.gardensoul.org
+mastodon.gastrokon.com
 mastodon.geekery.org
 mastodon.getcrazy.today
 mastodon.ghostdub.de
@@ -17954,7 +17916,6 @@ mastodon.hs-furtwangen.de
 mastodon.hurley.page
 mastodon.hypnoguys.com
 mastodon.ie
-mastodon.igl.ooo
 mastodon.illumos.cafe
 mastodon.im
 mastodon.imagisphe.re
@@ -17967,7 +17928,6 @@ mastodon.inferiorlattice.com
 mastodon.infinitelibraries.com
 mastodon.infodocs.eu
 mastodon.iow.social
-mastodon.ip6.li
 mastodon.ir0k.de
 mastodon.irex.aretex.ca
 mastodon.is-hardly.online
@@ -17990,7 +17950,6 @@ mastodon.kevinhooke.com
 mastodon.kitchen
 mastodon.klaaspier.nl
 mastodon.kleph.eu
-mastodon.kodesumber.com
 mastodon.kotet.jp
 mastodon.kronk.info
 mastodon.ktachibana.party
@@ -18011,13 +17970,12 @@ mastodon.libresilicon.com
 mastodon.liersch.it
 mastodon.linuxmuster.net
 mastodon.lithium03.info
-mastodon.liyuan.app
 mastodon.lli.be
 mastodon.lmddc.lu
 mastodon.logilab.fr
 mastodon.london
+mastodon.longlandclan.id.au
 mastodon.lothlorien.net
-mastodon.louisematic.site
 mastodon.lovetux.net
 mastodon.lqx.net
 mastodon.luanti.ru
@@ -18039,6 +17997,7 @@ mastodon.mauve.moe
 mastodon.maxihan.com
 mastodon.me.uk
 mastodon.mediafaro.org
+mastodon.medica.im
 mastodon.medienzentrenbw.de
 mastodon.melin.org
 mastodon.merkel.info
@@ -18050,20 +18009,17 @@ mastodon.minionflo.net
 mastodon.misty.garden
 mastodon.ml
 mastodon.mnetwork.co.kr
-mastodon.monoceros.co.za
-mastodon.moonling.nl
 mastodon.moscow
 mastodon.motcha.tech
 mastodon.moule.world
 mastodon.muage.org
 mastodon.murkworks.net
+mastodon.mx
 mastodon.my
 mastodon.my-ant.myds.me
 mastodon.myaddomain.org
-mastodon.n5h.co
 mastodon.n6.io
 mastodon.naiveapps.com
-mastodon.naturalorder.me
 mastodon.neat.computer
 mastodon.nekohell.eu
 mastodon.neometropolis.net
@@ -18094,7 +18050,6 @@ mastodon.openedx.uliege.be
 mastodon.openriver.net
 mastodon.opportunis.me
 mastodon.opter.org
-mastodon.org.uk
 mastodon.otherworldsink.com
 mastodon.ozioso.online
 mastodon.parleur.net
@@ -18107,7 +18062,6 @@ mastodon.pix-n-chill.fr
 mastodon.pixeloasis.eu
 mastodon.pnpde.social
 mastodon.pontalk.com
-mastodon.praxis.red
 mastodon.progaccess.net
 mastodon.projetretro.io
 mastodon.pub.solar
@@ -18175,12 +18129,14 @@ mastodon.stuttgart.international
 mastodon.suderman.dev
 mastodon.svc.iri-research.org
 mastodon.swee.codes
+mastodon.swisswaffen.com
 mastodon.systemisch.dev
 mastodon.tacoma.community
 mastodon.tails.ch
 mastodon.tal.org
 mastodon.tallulah.fi
 mastodon.teamnerds.cool
+mastodon.teccave.de
 mastodon.teia.art
 mastodon.tejat.net
 mastodon.testausserveri.fi
@@ -18191,7 +18147,6 @@ mastodon.theshowshow.tv
 mastodon.thirring.org
 mastodon.tmm.cx
 mastodon.tn
-mastodon.tod.net
 mastodon.tokyo
 mastodon.top
 mastodon.totmin.ru
@@ -18211,9 +18166,7 @@ mastodon.uno
 mastodon.unwi.re
 mastodon.uy
 mastodon.vaporghost.at
-mastodon.varjonvalo.fi
 mastodon.versi-tech.com
-mastodon.vhome.info
 mastodon.vierkantor.com
 mastodon.vlaanderen
 mastodon.vtip.me
@@ -18245,7 +18198,6 @@ mastodon.zaclys.com
 mastodon.zergy.net
 mastodon.zeus.gent
 mastodon.zip
-mastodon.zombor.net
 mastodon2.juggler.jp
 mastodonapp.uk
 mastodonczech.cz
@@ -18272,14 +18224,12 @@ mathe.social
 mathstodon.xyz
 mathtod.online
 mato.social
-matsuskey.kazuiton.com
 matterofti.me
 matthewbogart.com
 mattyaski.co
 matx.eus
 mauriciovidulin.facebookbrand-preprod.fb.com
 mauriciovidulin.internmcr.facebook.com
-maximux.suwonmars.com
 maxvolu.me
 mazanec.social
 mazaska.social
@@ -18303,7 +18253,6 @@ mcs-va.tiktok.com.edgekey.net
 mcs-va.tiktokv.com
 mcs.snssdk.com
 mcseekeri.com
-mcyt.cc
 md.ggtea.org
 md.korako.me
 md.tappedin.fm
@@ -18317,7 +18266,6 @@ me.lite.facebook.com
 me.memories.am
 me.ns.ci
 meadowlark.social
-mech-misskey.com
 mecha.garden
 media-akam.licdn.com
 media-akl1-1.cdn.whatsapp.net
@@ -18908,6 +18856,7 @@ media.licdn.com
 media.nolog.cz
 media.nsh.is
 media.opendigital.info
+media.privacyinternational.org
 media.sund-fornuft.dk
 media.tiktok.com
 media.twitter.com
@@ -18965,7 +18914,6 @@ mercury.snr.whatsapp.net
 mercury.snssdk.com
 mergl.in
 merovingian.club
-merping.synth.download
 meshed.cloud
 mesmerized.online
 message.myspace.com
@@ -19031,10 +18979,8 @@ mi.blindalley.net
 mi.bokukoha.dev
 mi.cbrx.io
 mi.chikage.net
-mi.dabiden.net
 mi.eap.vg
 mi.ghz00.net
-mi.ginnannman.com
 mi.growthers.dev
 mi.ha5hi8.space
 mi.harumakizaemon.net
@@ -19043,9 +18989,6 @@ mi.hk-shuttle.net
 mi.hobymour.net
 mi.ice-house.net
 mi.ikkaku.me
-mi.kabo.cab
-mi.kentaro1043.com
-mi.kimama-lab.net
 mi.kinachan.com
 mi.kitsunebi-ya.com
 mi.kochudaho.me
@@ -19053,14 +18996,10 @@ mi.kuropen.org
 mi.kyanos.one
 mi.lapiskey.xyz
 mi.les-requin.net
-mi.maikaze.moe
 mi.maple-tree.net
 mi.mashiro.site
 mi.messenger.com
-mi.mieux.cc
 mi.miteiqwq.com
-mi.miyaco.moe
-mi.msjp.pro
 mi.mtomo.uk
 mi.mushus.net
 mi.nanako-net.info
@@ -19073,7 +19012,6 @@ mi.oya0831.net
 mi.re22.net
 mi.rerac.dev
 mi.riperbool.com
-mi.rnana.com
 mi.seanut.app
 mi.shellgei.org
 mi.shiromaru.work
@@ -19104,12 +19042,10 @@ mi0.robotician.jp
 mi1.sha0.jp
 mi13.ijs01140.dev
 mi2.icu
-mi2.suzusiro.com
 mia1.fbcdn.net
 mice.snr.whatsapp.net
 mice.tel
 michinsekki.cc
-micro.blogs.princeton.edu
 micro.lifeblog.pro
 micro.mkp.ca
 micro.rzhi.xyz
@@ -19136,14 +19072,12 @@ mike.m.beta.facebook.com
 mikecraffets.messenger.com
 miki.live4you.one
 mikrotik.social
-miku.dewm.ca
 miku.social
 milestone.facebook.com
 mileycyrus.oculusvr.com
 milkiyatelier.quest
 milkmask.staging.scgraph.facebook.com
 milliways.social
-milpamerica.org
 milu.moe
 mimiclem.me
 minazukey.uk
@@ -19151,7 +19085,6 @@ mindly.social
 minecraft-virusz.facebookbrand-preprod.fb.com
 minecraft-virusz.internmcr.facebook.com
 minecraft-virusz.scgraph.facebook.com
-minecraft.bktsk.com
 mineskey.xyz
 miniwa.moe
 minnesotasocial.net
@@ -19173,8 +19106,8 @@ mirtube.ru
 miruku.cafe
 mirus.club
 misachan.net
+miscellaneous.click
 misky.moonbunny.cafe
-misky.rikunagiweb.jp
 misp-community.org
 miss.jo3qma.com
 miss.studio-nosa.live
@@ -19197,31 +19130,19 @@ misskey.accordi.online
 misskey.adlyrs.io
 misskey.adzukimame.com
 misskey.afy.jp
-misskey.always-we-need.games
-misskey.amfedisr.net
-misskey.amikass.dev
 misskey.anjara.eu
-misskey.ao9s.net
 misskey.argentum-lacrima.live-on.net
 misskey.art
 misskey.artificial-ryan.us
 misskey.ashigayahomura.com
 misskey.assaultli.ly
-misskey.auroraplanet.blue
-misskey.ayutsuki.net
 misskey.bakedbanana.net
 misskey.bearodactyl.dev
-misskey.bktsk.com
 misskey.blue
-misskey.bluelacan.com
 misskey.bocc.de
 misskey.bootjp.me
-misskey.br-project.jp
-misskey.buicha.jp
 misskey.caligula-sea.net
-misskey.cannorin.net
 misskey.canpavon.cat
-misskey.chcolte.com
 misskey.chilitreat.dev
 misskey.chn.moe
 misskey.claustra01.net
@@ -19238,6 +19159,7 @@ misskey.edel-ornstein.pro
 misskey.ee
 misskey.ellidaf.ru
 misskey.elmakyu.net
+misskey.erenoa.com
 misskey.eulendore.xyz
 misskey.exmonji.com
 misskey.favskey.online
@@ -19248,43 +19170,33 @@ misskey.frick96.com
 misskey.fryer.net.au
 misskey.fumbledice.party
 misskey.furry-r-moonrabbitbower.com
-misskey.fusenstage.com
 misskey.gallen881.com
 misskey.gamelore.fun
 misskey.gg
 misskey.gingarenpo.com
 misskey.gothloli.club
-misskey.gourry.zip
 misskey.greent.jp
 misskey.grid-space.io
 misskey.grtsinry43.com
-misskey.grun-works.jp
 misskey.hacusk.net
-misskey.hakoniwa-project.com
 misskey.haku-kazamaru.club
 misskey.halby24.com
 misskey.hamadder3.tokyo
-misskey.hapichan.dev
 misskey.haun.jp
 misskey.hawk-tomy.dev
 misskey.hikalium.dev
-misskey.injabie3.moe
 misskey.io
 misskey.joji-ani.me
 misskey.kasu.me
-misskey.katasumi.net
 misskey.kawasemi256.net
 misskey.kcs1959.jp
 misskey.keisankibou.net
-misskey.kencir.blog
 misskey.kiwamono901.net
 misskey.kknt.net
-misskey.kohakuserver.f5.si
 misskey.kokshi.com
 misskey.korucha.com
 misskey.kph-l.com
 misskey.kushiro-u.jp
-misskey.kuzyokaren.com
 misskey.kyoupro.com
 misskey.kyu.sh
 misskey.kzfk.win
@@ -19296,21 +19208,18 @@ misskey.lazywildcat.net
 misskey.lehhair.net
 misskey.life
 misskey.love
-misskey.march7th.cn
-misskey.mercuryksm.net
+misskey.metoniwa.com
 misskey.millegliese581.dev
 misskey.mintcream.blue
 misskey.mirenk.net
 misskey.mn841.com
 misskey.mochi33.com
 misskey.moe
-misskey.moeskey.com
 misskey.momizi06.com
 misskey.mugiko.moe
 misskey.n1l.dev
 misskey.na2na.dev
 misskey.nakamurou.com
-misskey.nazetws.com
 misskey.neka.site
 misskey.nekovo.dev
 misskey.nekoyoukan.com
@@ -19332,6 +19241,7 @@ misskey.oshiire.cc
 misskey.osyakasyama.me
 misskey.otnc.dev
 misskey.palmie.jp
+misskey.pancakecats.qzz.io
 misskey.peruki.dev
 misskey.pm
 misskey.pokete.dev
@@ -19357,20 +19267,16 @@ misskey.soda-net.com
 misskey.solmyr2000.com
 misskey.ssskkk.top
 misskey.stream
-misskey.sui-ryu.net
 misskey.sukonbu.party
 misskey.sweshelo.jp
-misskey.syachiku.info
 misskey.syahu.com
 misskey.systems
-misskey.t1nyb0x.cloud
 misskey.tagomori.dev
 misskey.takashi-tkg.com
 misskey.takehi.to
 misskey.takeko.cyou
 misskey.tako2bo.com
 misskey.tarohouse.net
-misskey.tech
 misskey.tiff-38.net
 misskey.tobitti.net
 misskey.tosaken1116.com
@@ -19381,7 +19287,6 @@ misskey.typeling1578.dev
 misskey.ubanis.com
 misskey.vip
 misskey.virtualrocketwatching.net
-misskey.void.gift
 misskey.walnuts.dev
 misskey.waya0125.com
 misskey.wotsulabo.net
@@ -19391,7 +19296,6 @@ misskey.y2e.org
 misskey.yancya.club
 misskey.yeonji.net
 misskey.yukineko.me
-misskey.yukoduka.com
 misskey.yunpon.club
 misskey00.moirai.dev
 misskey6.subaseka.net
@@ -19404,7 +19308,6 @@ mistyreverie.org
 mitir.social
 mitre10.facebook.com
 mivatter.com
-miwkey.miwpayou0808.info
 mix.linkedin.com
 mixed-reality.social
 mizstadon.com
@@ -19512,7 +19415,6 @@ mk.pars.ee
 mk.peg.osaka
 mk.pibo.moe
 mk.precure.fun
-mk.puzzlesskey.com
 mk.shiro.ink
 mk.shrimpia.network
 mk.shrine.moe
@@ -19611,7 +19513,6 @@ mobilefacebook.com
 mochitodon.com
 mod.reddit.com
 modelrailroadballast.com
-modest.com
 modlabs.social
 moe.cat
 moe.mitchi.moe
@@ -19627,7 +19528,6 @@ mogeko.monster
 moggies.ink
 mograph.social
 moist.catsweat.com
-mojimoji.date
 momgroup.facebook.com
 momosuki.f5.si
 momou.photo
@@ -19678,14 +19578,12 @@ morbier.foo
 more.fb.me
 moresci.sale
 morichka.xsns.jp
-moriyashrine.net
 morph.oksocial.net
 morph.todon.de
 mosmobiles.m.facebook.com
 moss-sg.snssdk.com
 moss.church
 mosslawn.space
-motube.online
 mountaincommunity.co
 mountains.photos
 mountains.social
@@ -19874,7 +19772,6 @@ msk.canor.kr
 msk.i-red.info
 msk.ilnk.info
 msk.kitamiss.com
-msk.kitazawa.me
 msk.owu.one
 msk.roppongimfg.xyz
 msk.seppuku.club
@@ -19883,7 +19780,6 @@ msky.41kg.com
 msky.co8rt.blue
 msky.dstln.com
 msky.haibala.com
-msky.halfdos.net
 msky.haruyjsn.net
 msky.ospn.jp
 msky.toma09to.com
@@ -19909,6 +19805,7 @@ mstdn-jp.site
 mstdn-kitakubu.com
 mstdn-srv1.social.boorloo.dev
 mstdn.3naly.xyz
+mstdn.adminero.it
 mstdn.al.kut.jp
 mstdn.alicia.ne.jp
 mstdn.animexx.de
@@ -19920,9 +19817,7 @@ mstdn.beer
 mstdn.blueday.blue
 mstdn.business
 mstdn.ca
-mstdn.cc
 mstdn.ch
-mstdn.coasa.me
 mstdn.crmbl.uk
 mstdn.delmulin.com
 mstdn.di-do.net
@@ -19942,6 +19837,7 @@ mstdn.home.neso.tech
 mstdn.hostdon.jp
 mstdn.hyogo.jp
 mstdn.ikebuku.ro
+mstdn.in.th
 mstdn.io
 mstdn.isometry.group
 mstdn.jp
@@ -19997,7 +19893,6 @@ mstdn.tokyocameraclub.com
 mstdn.tomokiwakimoto.com
 mstdn.twst.me
 mstdn.uec.tokyo
-mstdn.vodka
 mstdn.wildtree.jp
 mstdn.wopr.systems
 mstdn.world
@@ -20029,7 +19924,6 @@ mtdn.nexusresearchlabstest.com
 mtg-bkk-v1.l.byteoversea.net
 mtg.garden
 mtgzone.com
-mtn.selfre.cc
 mtouch.facebook.com
 mtouch.intern.facebook.com
 mtrichardson.com
@@ -20088,7 +19982,6 @@ musktodon.de
 muso.social
 mustard.blog
 mustardon.tokyo
-mustodon.kattsu.com
 mutirao.social
 mutual.tls.zone
 mux.twitter.com
@@ -20127,7 +20020,6 @@ my-mm.upload.lite.facebook.com
 my-sky.blue
 my-sunshine.video
 my.beta.beta.facebook.com
-my.bokumono.club
 my.devsuite.app
 my.elven.pw
 my.facebook.com
@@ -20144,9 +20036,9 @@ mycdn.me
 myce.li
 mycircle.events
 myfbfans.com
+myhm.space
 mylittle.boutique
 myna.social
-mypocketpals.online
 myprostatecancerjourney.us
 mysmrt.facebook.com
 myspace.com
@@ -20178,14 +20070,12 @@ nagisa.town
 nagoyadon.jp
 nahe.social
 nahetown.social
-nako.win
 nalee14.oculusvr.com
 nameaweme.snssdk.com
 namtao.com
 nanotrasen.zone
 nantoyadokari.xsns.jp
 naopix.fr
-nap.social
 napoveda.linkedin.com
 napps.fbsbx.com
 narikiri.hostdon.ne.jp
@@ -20202,6 +20092,7 @@ naturschutz.social
 natuyasumisskey.jp
 nautilus.place
 navi.beer
+navi.social
 nayukana.info
 nb-no.ad-dk.lite.facebook.com
 nb-no.apps.aap.lite.facebook.com
@@ -20354,7 +20245,6 @@ nekos.social
 nekton.social
 neo.gyara.moe
 neon.cybre.stream
-neon.ecarlate.app
 neondystopia.world
 neonphoenix.net
 neopaquita.es
@@ -20370,10 +20260,8 @@ nervesocket.com
 neshweb.tv
 nestle.facebook.com
 net.miaumuh.ch
-netalk.site
 netcito.facebook.com
 netheads.online
-netsphere.one
 network.seqular.net
 networked-media.itp.io
 networkteam.social
@@ -20403,7 +20291,6 @@ newsec.facebook.com
 newsfeed.com
 newsfeed.fb.com
 newsie.social
-newskey.cc
 newskey.ja-jp.org
 newsletter.messenger.com
 newsmast.community
@@ -20901,7 +20788,6 @@ ns3.facebook.com
 ns3.linkedin.com
 nsa.facebook.com
 nsfw.reddit.com
-nsfwmisskey.narazaka.net
 nsinteger.com
 nstagram.frec10-1.fna.fbcdn.net
 nt.linkedin.com
@@ -20911,11 +20797,10 @@ ntucse.facebook.com
 nuacht.live
 nuages.cloud
 nuernberg.social
-nukers-misskey.hpc-densi.f5.si
 nuklear.family
 nuku.trabun.org
 nullisland.social
-nunosaki.net
+nusara.org
 nutmeg.social
 nuxy.social
 nw.hnpse.com
@@ -20962,11 +20847,11 @@ objectlockdown.6461796c6967687477696e64796a616e6540686f746d616message.fb.me
 obradoirodaresonancia.lostrego.org
 observe.prod.linkedin.com
 obufalus.jp
+oc.todon.fr
 ocbc.m.facebook.com
 occm.cc
 occult.club
 occult.town
-oceanplayground.social
 oculus-verts-shv-01-ssn1.facebook.com
 oculus.c10r.facebook.com
 oculus.com
@@ -20977,8 +20862,6 @@ oculusvrive.oculusvr.com
 oculusweb.fb.com
 ocw.social
 odakyu.app
-oddprocess.social
-oddte.ch
 odenwald.social
 odin.lanofthedead.xyz
 odycdn.com
@@ -20994,7 +20877,6 @@ officiell-info.se
 oflosky.com
 oga.aiichiro.jp
 ogp.me
-ohaa.xyz
 ohai.social
 ohal473.xsns.jp
 ohbear.wtf
@@ -21004,14 +20886,12 @@ ohyeahcss.com
 oildex.facebook.com
 ointern-managed-client-shv-02-frt3.lite.facebook.com
 oisaur.com
-ojousama-tea.party
 ok.games
 ok.ru
 okaside.fbsbx.com
 okcdn.ru
 okcupid.com
 okde.me
-okekitabaya.xsns.jp
 okla.social
 okpeace.org
 oktech.ru
@@ -21053,7 +20933,6 @@ onlineinstagram.com
 onlyarts.social
 onlycasino.legal
 onlyfans.com
-onsen-musume.fun
 ontent.fymy1-2.fna.fbcdn.net
 oo.lite.facebook.com
 oob-vpn-iad.tfbnw.net
@@ -21126,6 +21005,7 @@ or-in.pl-pl.tr-tr.prod.facebook.com
 or-in.th-th.de-de.prod.facebook.com
 orange.facebook.com
 orange.isnssdk.com
+orbiscognito.com
 orc.forest.hostdon.ne.jp
 orca.facebook.com
 orcacruises.pro
@@ -21184,14 +21064,12 @@ origincache-xx-shv-09-frc3.fbcdn.net
 origincache-xx-shv-09-prn2.fbcdn.net
 origincache-xx-shv-13-prn1.fbcdn.net
 orphaned.monster
-orreadi.com
 ortensia-moe-moe.club
 orthis.social
 orwell.fun
 orz.uno
 oshi.social
 oshiro.hirunohi.com
-osintua.eu
 oskapaskolan.lite.facebook.com
 oslo.town
 osmcast.social
@@ -21214,6 +21092,7 @@ ottawa.place
 otter.garden
 ouch.facebook.com
 ouin.land
+oulipo.social
 oum3fy7z3zjuzz2c.fbjs.facebook.com
 our.cstools.facebook.com
 our.devchatter.com
@@ -21238,7 +21117,6 @@ outside.ofa.dog
 ouvaton.coop
 ovaltube.codinglab.ch
 overctrl.dbzer0.com
-overgrown.garden
 ovrtesting.oculusvr.com
 owa.m.beta.facebook.com
 owl-sg.snssdk.com
@@ -21248,7 +21126,6 @@ owl.snssdk.com
 owl.snssdk.com.w.kunluncan.com
 owo.cafe
 owo.ff15.eu
-owo.rs
 owo.town
 ozhika.me
 ozlabs.house
@@ -21684,7 +21561,6 @@ panyapanya.xsns.jp
 pao.moe
 paopu.social
 paosskey.fd-sns.com
-paosskey.xsns.jp
 paperbay.org
 paperjale.eus
 parang.apartments
@@ -21725,6 +21601,7 @@ patches.social
 patchwork.io
 patesadon.com
 patriciadrive.com
+patriot.online
 patrol-sg.isnssdk.com
 patrol-sg.snssdk.com
 patrol.snssdk.com
@@ -21776,7 +21653,7 @@ peering.social
 peertube-demo.lern.link
 peertube.0011.lt
 peertube.10mn.space
-peertube.22f.uk
+peertube.1312.media
 peertube.ai6yr.org
 peertube.anduin.net
 peertube.anon-kenkai.com
@@ -21795,13 +21672,11 @@ peertube.boc47.org
 peertube.boger.dev
 peertube.casually.cat
 peertube.ch
-peertube.cipherbliss.com
+peertube.cif.su
 peertube.cirkau.art
-peertube.cocamserverguild.com
 peertube.communecter.org
 peertube.cpy.re
 peertube.dair-institute.org
-peertube.deadpilots.net
 peertube.debian.social
 peertube.designersethiques.org
 peertube.dk
@@ -21816,9 +21691,11 @@ peertube.fenarinarsa.com
 peertube.fourangrydachshunds.nohost.me
 peertube.fr
 peertube.gaialabs.ch
+peertube.gegeweb.eu
 peertube.heise.de
 peertube.helvetet.eu
 peertube.hlpnet.dk
+peertube.in.ua
 peertube.interhop.org
 peertube.intrapology.com
 peertube.iridescent.nz
@@ -21836,17 +21713,15 @@ peertube.lhc.net.br
 peertube.livespotting.com
 peertube.luanti.ru
 peertube.lyceeconnecte.fr
-peertube.lyclpg.itereva.pf
 peertube.marud.fr
 peertube.meditationsteps.org
+peertube.mesnumeriques.fr
 peertube.mit.edu
-peertube.monlycee.net
 peertube.mpu.edu.mo
 peertube.nadeko.net
 peertube.netzbegruenung.de
 peertube.nodja.com
 peertube.nomagic.uk
-peertube.nwps.fi
 peertube.opencloud.lu
 peertube.openstreetmap.fr
 peertube.party
@@ -21914,13 +21789,13 @@ peoplepractices.fb.com
 perf.linkedin.com
 perfshield.facebook.com
 perfumefan.jp
+periscope.numenaute.org
 periscope.tv
 perkins.pub
 pernambucanas.m.facebook.com
 persadon.com
 pet.tax
 peter9961.oculusvr.com
-petlover.eu.org
 pets.contact
 pf.elesoc.org
 pf.korako.me
@@ -21988,7 +21863,6 @@ photos-h.ak.fbcdn.net
 photos-h.ak.instagram.com
 photos-snc1.fbcdn.net
 photos.grossermensch.eu
-photos.social
 php.mirror.facebook.net
 phparch.social
 phpc.social
@@ -21997,9 +21871,7 @@ physchem.science
 physfluids.fr
 physics.social
 physik.cool
-phz.jp
 pi.beta.facebook.com
-pi.dead.guru
 piaf.stilobique.com
 piaille.fr
 pic.krashboyz.org
@@ -22011,6 +21883,7 @@ pics.m.beta.facebook.com
 pics.regenpfeifer.net
 pics.safegrow.eu
 picto.anartist.org
+pictochat.net
 picwebws.pstatp.com.wsglb0.com
 pie.gravitywell.xyz
 piefed.aurionblack.com
@@ -22025,7 +21898,6 @@ piefed.nz
 piefed.social
 piefed.wjs018.xyz
 piefed.world
-piefed.zeromedia.vip
 piefed.zip
 piefeed.com
 pieville.org
@@ -22110,6 +21982,7 @@ piratentube.de
 pire.artisanlogiciel.net
 pisskey.io
 piupiupiu.com.br
+pix.amassaro.eu
 pix.anduin.net
 pix.calculate.social
 pix.closeuprussia.com
@@ -22125,7 +21998,6 @@ pix.suqu.be
 pix.test.fedi.monster
 pix.trom.tf
 pix.ururu.cloud
-pix.webvsn.com
 pixaroid.de
 pixel-brand.fbjs.facebook.com
 pixel-config.reddit.com
@@ -22171,6 +22043,7 @@ pixelfed.arecki.site
 pixelfed.art
 pixelfed.ashevillains.org
 pixelfed.au
+pixelfed.automat.click
 pixelfed.babb.no
 pixelfed.bachgau.social
 pixelfed.brainstormes.org
@@ -22189,21 +22062,18 @@ pixelfed.cz
 pixelfed.datenwall.synology.me
 pixelfed.de
 pixelfed.debian.social
-pixelfed.dev.br
 pixelfed.dk
-pixelfed.dypres.eu
 pixelfed.es
 pixelfed.eskimo.com
 pixelfed.eu
+pixelfed.eus
 pixelfed.familiar.media
 pixelfed.familie-berner.de
 pixelfed.fftlt.net
 pixelfed.fr
 pixelfed.franjo.fr
-pixelfed.freespeech.club
 pixelfed.furryfandom.me
 pixelfed.global
-pixelfed.gohaveanewone.com
 pixelfed.graal369.com
 pixelfed.heavyrubberslave.com
 pixelfed.helvetet.eu
@@ -22218,6 +22088,7 @@ pixelfed.louy.social
 pixelfed.lovetux.net
 pixelfed.lt
 pixelfed.mayer.rocks
+pixelfed.mesnumeriques.fr
 pixelfed.moe
 pixelfed.mrak.at
 pixelfed.mrpetovan.com
@@ -22236,7 +22107,6 @@ pixelfed.pl
 pixelfed.raoull.org
 pixelfed.recombo.com.br
 pixelfed.redkgame.fr
-pixelfed.regularjessi.ca
 pixelfed.ru
 pixelfed.scot
 pixelfed.sdmtube.fr
@@ -22253,6 +22123,7 @@ pixelfed.vaclavpasek.cz
 pixelfed.wizrey.com
 pixelfed.wmcan.net
 pixelfed.zipmartini.photography
+pixelfed.zwoelfdreifuenfundvierzig.net
 pixelfedsweden.se
 pixelfedup.social
 pixelfeed.chaos-gp.social
@@ -22419,6 +22290,7 @@ pl-pl.zh.lite.facebook.com
 pl-pl.zh.tw.lite.facebook.com
 pl-pwc.fb.me
 pl.catboyindustries.co
+pl.chipmunk.land
 pl.eragon.re
 pl.facebookbrand-2018-dev.fb.com
 pl.facebookbrand-2018-preprod.fb.com
@@ -22429,6 +22301,7 @@ pl.facebookbrand-preprod.fb.com
 pl.facebookbrand-release.fb.com
 pl.facebookbrand.com
 pl.linkedin.com
+pl.m0e.space
 pl.messenger.com
 pl.pinterest.com
 pl.starnix.network
@@ -22461,6 +22334,7 @@ play-my.video
 play.cotv.org.br
 play.dotlan.net
 play.mittdata.se
+player.ojamajo.moe
 playpen7.fbjs.facebook.com
 plaza.vncp.it
 plazma.oculusvr.com
@@ -22470,6 +22344,7 @@ pleroma.debian.social
 pleroma.envs.net
 pleroma.foxarmy.org
 pleroma.gjbserver.com
+pleroma.kwe-private.net
 pleroma.lamp.wtf
 pleroma.oleg.kim
 pleroma.pch.net
@@ -22490,7 +22365,6 @@ plustodon.net
 plwrtp.moonquake.name
 pm.facebook.com
 pm.instagram.com
-pmk.noflm.cc
 pmp.fb.com
 pmth.us
 pnoom.gallery
@@ -22535,7 +22409,6 @@ pon.tv
 pone.social
 ponf.linkedin.com
 ponies.social
-ponjour.com
 pony.social
 pony.tube
 pop-lor1-lx.www.linkedin.com
@@ -22576,7 +22449,6 @@ post.update.fbsbx.com
 post.yourein.net
 postb.org
 postentryquarantine.facebookbrand-preprod.fb.com
-posthat.ca
 postin.dumbgeon.gay
 posting.onl
 postmaster.facebook.com
@@ -22690,7 +22562,7 @@ profile.xx.fbcdn.net
 profimasking.internmc.facebook.com
 program-theia.monster
 programming.dev
-proit.org
+project-insanity.org
 projectmushroom.social
 promis.facebook.com
 promo-de.fbjs.facebook.com
@@ -23233,7 +23105,6 @@ pt.linkedin.com
 pt.messenger.com
 pt.msn.messenger.com
 pt.pinterest.com
-pt.rikkalab.net
 pt.thishorsie.rocks
 pt01.lehrerfortbildung-bw.de
 pt8.dev.cyber4edu.org
@@ -23247,6 +23118,7 @@ pub.odekake.love
 pub.str.rs
 pubicstaticvoidmain.fb.me
 publicgood.social
+publichealth.space
 publichouse.mensgardening.club
 publicsquare.global
 publicstaticvoid.beta.facebook.com
@@ -23520,7 +23392,6 @@ puz.fun
 pv3oi8206cejo0.is-is.ro-ro.fbjs.facebook.com
 pvbmgpkp.xzcs3zlph.com
 pvcmaskkousoku.internmcr.facebook.com
-pwp.space
 px.ads.linkedin.com
 px.eok.me
 px.srvcs.tumblr.com
@@ -23570,7 +23441,6 @@ quarentena.messenger.com
 quarium.xyz
 quarter-virus.internmc.facebook.com
 quarteredcircle.net
-que.pasa.co
 queef.social
 queer.blahaj.solutions
 queer.cool
@@ -23628,7 +23498,6 @@ r.town
 r.twimg.com
 r01.m.beta.facebook.com
 r1b.it
-r2.do
 r3dnvmbr.xyz
 r3dteam.facebook.com
 ra.byteoversea.com
@@ -23649,7 +23518,6 @@ ralab.fb.com
 ralphlauren.facebook.com
 ramaskrig.fb.me
 ramble.space
-ramen-fsm.eu.org
 rampart.facebook.com
 rankett.net
 ranselbertopeng.scgraph.facebook.com
@@ -23717,7 +23585,6 @@ redditmail.com
 redditmedia.com
 redditstatic.com
 reddthat.com
-redfuku.com
 redirector-pay.fbjs.facebook.com
 redirectvirusgoogle.cinyour.facebook.com
 redkix.com
@@ -23820,15 +23687,12 @@ rightbay.se
 rightsmanager.fb.com
 rigor-mortis.nmrc.org
 riin.fr
-rimworld.gallery
-rindo.garden
 rio.myspace.com
 riskeratspizza.com
 risonchu.social
 rivals.space
 riverwood.town
 rknyman.net
-rlidea.com
 rls.social
 rngm-zakaecommu.fedicity.net
 ro-mastodon.puyo.jp
@@ -23977,11 +23841,9 @@ rochka.club
 rockcd.jp
 rocket.snssdk.com
 rocket.snssdk.com.w.kunluncan.com
-rockosbasilisk.com
 rocksdb.net
 rocktriste.club
 rodent.life
-rogersfam.co
 roke-island.club
 rollenspiel.forum
 rollenspiel.social
@@ -24169,6 +24031,7 @@ rumraisin.cc
 runakuwomte.wliageo.dev
 runetx.ru
 runtube.re
+runv.club
 runx.zip
 rupload-bom.up.facebook.com
 rupload-cgk1-1.up.facebook.com
@@ -24195,7 +24058,6 @@ rupload-xsp.up.facebook.com
 rupload.facebook.com
 rupload.p.facebook.com
 rupload.z.facebook.com
-rustearain.space
 rustedneuron.com
 ruxa.rumi-room.net
 rw-rw.af-za.ro-ro.fbjs.facebook.com
@@ -24339,16 +24201,17 @@ saint-paul.us
 sajin.life
 sakurajima.moe
 sakurajima.social
-sakyey.kr
 sales.linkedin.com
 salesconnect.linkedin.com
 salmon-skin-roll-official.top
 salmonjerky.net
 saltylike.us
 samenet.social
+samh.us
 sammacbeth.eu
 sammich.es
 samplers.hal-contract.org
+samstodon.net
 sandbox.lms.linkedin.com
 sandiegourbanists.com
 sangeunahna.com
@@ -24369,7 +24232,6 @@ saturation.social
 sauna.social
 sauropods.win
 sausage.social
-savageworlds.social
 savealot.facebook.com
 savethechildren.facebook.com
 savethechildren.m.facebook.com
@@ -24406,7 +24268,6 @@ scatto.social
 scdn.fbsbx.com
 scgraph.facebook.com
 schach.social
-schleicher.social
 schleuss.online
 schmaker.eu
 schnauzer.social
@@ -24420,7 +24281,6 @@ scicomm.xyz
 science.social
 sciencefictionspacecraft.social
 sciences.social
-sciencp.work
 scientificnetwork.de
 scientists.today
 scipost.social
@@ -25827,7 +25687,6 @@ se.msn.messenger.com
 se.pinterest.com
 seacow.social
 seafoam.space
-seal.garden
 seaofog.com
 search-bj.snssdk.com
 search-hl.amemv.com
@@ -25857,7 +25716,6 @@ searchportal.fbjs.facebook.com
 seaswallow.me
 seattle.pink
 sechtor.social
-secrets.brussels
 secure-edge-latest-shv-01-iev1.facebook.com
 secure-edge-latest-shv-01-jnb1.facebook.com
 secure-edge-latest-shv-01-vie1.facebook.com
@@ -25907,6 +25765,7 @@ seediqbale.xyz
 seeedstudio.social
 seformer.fb.com
 segeln.social
+seglerinfo.social
 segyeuhak1live.oculusvr.com
 seiro-residence.com
 seka.pona.la
@@ -26137,7 +25996,6 @@ shadowverdon.info
 shahu.ski
 shakedown.social
 shao.life
-shapesky.xsns.jp
 share-1070666956.ap-northeast-1.elb.amazonaws.com
 share-sg.snssdk.com
 share-test.musemuse.cn
@@ -26150,9 +26008,7 @@ shared.graphics
 sharedblog.it
 sharekola.ng
 shark.community
-shark.octt.eu.org
 shark.protogen.nexus
-sharkey.catgirlboobs.gay
 sharkey.daddelwerk.net
 sharkey.fancy.org.uk
 sharkey.hopium.club
@@ -26174,7 +26030,6 @@ shigekix5.vi-vn.lite.facebook.com
 shigusegubu.club
 shiina.cafe
 shimobukure-chan.xsns.jp
-shinamikaidou42.com
 shiro.dog
 shitpisscum.mooo.com
 shitpost.chayka43.ru
@@ -26185,7 +26040,6 @@ shitter.thepixora.com
 shiyi.lu.eu.org
 shizuku.hawawa.io
 shkey.cakestwix.com
-shmg.online
 shoddy.site
 shogi.pkkis.com
 shop.musical.ly
@@ -26203,6 +26057,7 @@ shortwave.c10r.facebook.com
 shortwave.facebook.com
 shortwave.instagram.com
 shouldagoneoffroad.com
+shout.3xd.eu
 shows.snapchat.com
 shredderfood.com
 shredderfood.net
@@ -26239,6 +26094,7 @@ sigin.fo
 sigmoid.social
 signal.fb.com
 signal.messenger.com
+signalskey.signal-st.com
 signers.online
 signin.lms.linkedin.com
 signs.codes
@@ -26246,6 +26102,7 @@ signup.myspace.com
 silence.horse
 silfra.facebook.net
 silicon.moe
+siluma.blue
 silverbay.space
 silvermask.internmcr.facebook.com
 silvermask.latest.facebook.com
@@ -26268,7 +26125,6 @@ sivar.cafe
 sixfeetup.social
 sixxvirus.fbsbx.com
 sizecraft.social
-sizetube.com
 sjtu.closed.social
 sk-sk.aap.lite.facebook.com
 sk-sk.af-za.ro-ro.fbjs.facebook.com
@@ -26362,7 +26218,7 @@ sk-sk.zh-tw.lite.facebook.com
 sk-sk.zh-tw.ro-ro.fbjs.facebook.com
 sk-sk.zh-tw.upps.lite.facebook.com
 sk-sk.zh.lite.facebook.com
-sk.girlthi.ng
+sk.a-catgirl.pet
 sk.linkedin.com
 sk.meowing.pet
 sk.messenger.com
@@ -26370,7 +26226,6 @@ sk.nomaakip.xyz
 sk.petalgarden.link
 sk.pinterest.com
 sk.vore.media
-sk.vylion.com
 sk.zehnvorne.social
 skastodon.com
 skaya.ligun.net
@@ -26386,7 +26241,6 @@ sks.snapchat.com
 skunkhollow.tech
 skvip.lol
 sky-wave.fedicity.net
-sky.drago.moe
 skyblog.tausendblum.site
 sl-si.ad-dk.lite.facebook.com
 sl-si.af-za.ro-ro.fbjs.facebook.com
@@ -26467,7 +26321,6 @@ slide.toutiao.com
 slime-star-paradise.space
 slime.computer
 slime.land
-slop.social
 sloppy-life.net
 slrpnk.net
 slut.town
@@ -26496,7 +26349,6 @@ smugcat.moe
 sn-zw.facebook.com
 sn-zw.lite.facebook.com
 sn.linkedin.com
-sn.rongyi.io
 snabel.party
 snabelen.no
 snack.investments
@@ -26525,7 +26377,6 @@ snaptu-p2.facebook.com
 snaptu-z.facebook.com
 snaptu-z.t.facebook.com
 sneakerwave.net
-sneed.social
 snf-19213.ok-kno.grnetcloud.net
 sniffies.com
 snipe.pics
@@ -26541,7 +26392,6 @@ sns.kianting.info
 sns.lemondouble.com
 sns.lightnovel.jp
 sns.mochimochi-planet.com
-sns.mouii.net
 sns.ourt-ai.work
 sns.wamom.f5.si
 snssdk.com
@@ -26572,18 +26422,19 @@ so.toutiao.com.w.cdngslb.com
 soapbox.minaduki.dev
 soc.bosio.info
 soc.bosionet.it
+soc.citizen4.eu
 soc.eli173.com
 soc.jra.sh
 soc.kvet.ch
 soc.saiyajin.space
 soc.schuerz.at
 soc.spla.cat
-soc.webair.xyz
 soc.zom.bi
 soccer.forum
 socel.net
 sociabl.be
 social-md.wunderground.com
+social-t.uibk.ac.at
 social-test.sunet.se
 social.0x705h.com
 social.32mx.online
@@ -26601,7 +26452,6 @@ social.afontaine.dev
 social.afront.org
 social.ahlroos.me
 social.akk.moe
-social.alteria.xyz
 social.amichan.de
 social.amsterdam.nl
 social.anaproy.nl
@@ -26642,7 +26492,7 @@ social.bkd.lol
 social.blahaj.engineering
 social.blazma.st
 social.blind.software
-social.bloodedge.io
+social.blogpreston.co.uk
 social.bloom.casa
 social.boc47.org
 social.boger.dev
@@ -26651,7 +26501,6 @@ social.boro.social
 social.bosunpkm.com
 social.breizhcamp.org
 social.brianenigma.com
-social.brush-and-tale.com
 social.bund.de
 social.butnot.today
 social.c-moser.at
@@ -26669,6 +26518,7 @@ social.chatik.pl
 social.chatty.monster
 social.chiefgyk3d.com
 social.circl.lu
+social.cisnt.de
 social.citad.org.ng
 social.cizmar.net
 social.cleverlibre.org
@@ -26686,7 +26536,6 @@ social.consoledated.com
 social.controlnet.space
 social.coolmathgames.tech
 social.coop
-social.cotto.dev
 social.crablab.uk
 social.crabs.life
 social.cringecollective.io
@@ -26694,8 +26543,6 @@ social.cs.swarthmore.edu
 social.cu2d.com
 social.cute.engineering
 social.cwts.nl
-social.cyber-pi.org
-social.cybre.town
 social.dairydemon.net
 social.dalostdog.com
 social.darc.de
@@ -26704,7 +26551,6 @@ social.datarek.nl
 social.datasolace.com
 social.dawgsec.com
 social.dcomms.colnodo.apc.org
-social.dednet.co
 social.del-c.net
 social.delightfulapps.co
 social.deltayeet.net
@@ -26719,14 +26565,11 @@ social.diableco.com
 social.diachron.net
 social.diehumanisten.de
 social.diva.exchange
-social.dn42.us
-social.dog-s.global
 social.doma.dev
 social.doomtrain.org
 social.drastical.tech
 social.driscoll.co
 social.dromografos.report
-social.dryan.com
 social.ds106.us
 social.dsmouse.net
 social.duniter.org
@@ -26742,8 +26585,7 @@ social.egalwaat.lu
 social.eike.in
 social.einfach-party-machen.de
 social.elbespace.de
-social.electrafish.tech
-social.elitenklo.de
+social.emarhavil.com
 social.emikzam.fr
 social.energieincomune.com
 social.epfl.ch
@@ -26834,7 +26676,6 @@ social.infernalerror.com
 social.inhae.blog
 social.inselleben.chat
 social.interlunium.nl
-social.interordi.com
 social.ipfire.org
 social.iphodase.fr
 social.iris.upc.edu
@@ -26862,7 +26703,6 @@ social.knot.space
 social.kontrollapparat.de
 social.kryta.app
 social.ksite.de
-social.ktzn.dev
 social.kuester7.com
 social.kyaru.xyz
 social.kyiv.dcomm.net.ua
@@ -26872,6 +26712,7 @@ social.laia.ar
 social.landshut.org
 social.lansky.name
 social.learntosolveit.com
+social.leinde.de
 social.lfx.dev
 social.librem.one
 social.linodians.com
@@ -26881,7 +26722,6 @@ social.lochetfamily.com
 social.lol
 social.lom.audio
 social.lomia.uk
-social.longwing.us
 social.looperlative.com
 social.luca.run
 social.ludepress.com
@@ -26917,6 +26757,7 @@ social.mindplex.ai
 social.mkg20001.io
 social.mobile-adenum.fr
 social.mochi.academy
+social.modest.com
 social.moment.at
 social.mootech.eu
 social.mrtoto.net
@@ -26928,27 +26769,22 @@ social.mushroomfm.com
 social.musing.studio
 social.mygem88.com
 social.mykolayiv.dcomm.net.ua
-social.nacka.io
 social.naguski.pl
 social.nah.re
 social.narsol.org
 social.nashchat.org
 social.naun.stream
 social.ndlug.org
-social.ndn.digital
 social.nebula.lgbt
-social.nekoea.red
 social.nekover.se
 social.nerdhouse.io
 social.nerdnet.ovh
 social.nerdzoom.media
 social.netlandish.com
-social.neuronal.ia.br
 social.ngi.eu
 social.nifeeden.com
 social.nihil.gay
 social.ninefives.technology
-social.niyawe.de
 social.nobrainer.zone
 social.noleron.com
 social.noparking.net
@@ -26963,12 +26799,10 @@ social.odenseye.wiki
 social.oevents.co.za
 social.okoyono.de
 social.older-gamers.eu
-social.onlinesession.app
 social.onnenai.cc
 social.openinfra.dev
 social.openrightsgroup.org
 social.opensource.org
-social.opuadm.com
 social.ordinal.garden
 social.oshan.studio
 social.ouest-france.fr
@@ -26980,7 +26814,6 @@ social.peakx.com
 social.pearqueendom.online
 social.penguinability.net
 social.penzberg.me
-social.periodismoindependiente.org
 social.perspective-daily.de
 social.phantanews.de
 social.photography
@@ -26994,12 +26827,12 @@ social.pneumasolutions.com
 social.podsnack.se
 social.poketube.fun
 social.politicaconciencia.org
-social.possums.gdn
 social.postomo.de
 social.pozrisi.sk
 social.praxis.nyc
 social.prepedia.org
 social.progressnownm.org
+social.protopia.community
 social.pseudo-whiskey.bar
 social.publicspaces.net
 social.pupsplus.fans
@@ -27016,6 +26849,7 @@ social.rebellion.global
 social.redflag.ps
 social.regenpfeifer.net
 social.reutlingen.university
+social.revoada.org
 social.rheinland.international
 social.rickelobe.com
 social.ridetrans.it
@@ -27080,7 +26914,6 @@ social.targaryen.house
 social.tchncs.de
 social.tdld.org
 social.team-prism.rocks
-social.teb.sex.pl
 social.technology
 social.techreclaimers.club
 social.tedium.co
@@ -27100,7 +26933,6 @@ social.timespiral.co.jp
 social.tinygo.org
 social.tpapak.com
 social.tr0llhoehle.de
-social.transsafety.network
 social.treehouse.systems
 social.trojaner.dev
 social.troll.academy
@@ -27109,14 +26941,13 @@ social.tsueri.cloud
 social.tulsa.ok.us
 social.tupo.space
 social.typica.us
-social.ucc.au
 social.ugoday.co
 social.uibk.ac.at
 social.uitsmijter.io
 social.uji.es
-social.ultimaterez.com
 social.umoja.it
 social.undrground.org
+social.uni-muenster.de
 social.unturf.com
 social.uprootnutrition.com
 social.ursa.nz
@@ -27128,6 +26959,7 @@ social.vdna.be
 social.vgiamp.moe
 social.vir.group
 social.viss.us
+social.vissfamily.com
 social.vivaldi.net
 social.vlhl.dev
 social.vocedemos.org
@@ -27135,7 +26967,6 @@ social.vonmanstein.de
 social.w7f.eu
 social.walnutquacks.net
 social.wastedalpaca.wtf
-social.webvsn.com
 social.wedistribute.org
 social.whydoesntmycode.work
 social.wickedsalem.com
@@ -27151,7 +26982,6 @@ social.wps.de
 social.x4s.it
 social.xboxdev.com
 social.xenofem.me
-social.xfour.co.uk
 social.xinghaizhandui.com
 social.xwiki.com
 social.y-gallery.net
@@ -27185,14 +27015,12 @@ socialontario.ca
 society.oftrolls.com
 socorro.social
 sofre.ch
-softglow.blue
 softnoise.space
 softserveinc.facebook.com
 softtech.m.facebook.com
 softwaremill.social
 sok.facebook.com
 sok.m.facebook.com
-solarcene.community
 solarpunk.moe
 solarsystem.social
 solarsystem.video
@@ -27200,7 +27028,6 @@ solderma.sk
 solent.social
 solidcharity.net
 solutionpoint.in
-somamis.it
 some.hacklab.fi
 someone.elses.computer
 someplace.social
@@ -27541,7 +27368,6 @@ sonomu.club
 sopadeletras.club
 soph.zip
 sopuli.xyz
-soratomo.info
 sorgatronmedia.social
 sosyal.mavzer.org
 sota.sotamedia.org
@@ -27559,7 +27385,6 @@ space.toutiao.com
 spaceplace.jonathancandler.com
 spacerslike.us
 spacetraveler.work
-spaceup.city
 spacey.space
 spain.fb.com
 spanklit.com
@@ -27636,7 +27461,6 @@ spolu.bucek.eu
 spook.tube
 spookygirl.boo
 spookykitties.com
-spookytoybox.xsns.jp
 spoonie.community
 spore.social
 sportsfacebook.com
@@ -27645,7 +27469,6 @@ sportstream.com
 spotlight.tiktok.com
 spring-alinc2-api-1.bytedns.net
 sprint.messenger.com
-sprout.uguisuiro.com
 sps-mg-xsrvjp.live.oculusvr.com
 spurlock.social
 sq-al.af-za.ro-ro.fbjs.facebook.com
@@ -27725,11 +27548,11 @@ sq-al.zh-tw.upps.lite.facebook.com
 sq-al.zh.lite.facebook.com
 sq-al.zh.tw.lite.facebook.com
 squad.town
-squatch.online
 squawk.mytransponder.com
 squawk.social
 squeak.games
 squeak.social
+squid.cafe
 sr-rs.ar-ar.developers.prod.facebook.com
 sr-rs.ar-ar.dns.facebook.com
 sr-rs.ar-ar.vi-vn.lite.facebook.com
@@ -27950,7 +27773,6 @@ status.twitter.com
 stctp.zone
 steelfeed.de
 stefanbohacek.online
-stellanaut.net
 stellaria.network
 stelpolva.moe
 stereo.kenobit.it
@@ -28001,7 +27823,6 @@ studentcareers.linkedin.com
 students.linkedin.com
 studio.facebook.com
 studio.twitter.com
-studiocms.io
 stun.c10r.facebook.com
 stun.fbsbx.com
 stuttgart.social
@@ -28025,6 +27846,7 @@ subversion.m.beta.facebook.com
 subversive.zone
 succeedtogether.facebook.com
 succubi.services
+sudhirpanda.com
 sueden.social
 suffigo.com
 sugarplanet.hotoast.cc
@@ -28032,7 +27854,6 @@ suimisskey.xsns.jp
 sukebe.hostdon.ne.jp
 suma-ev.social
 sumeragi.work
-summary.ink
 sun.beta.facebook.com
 sunbeam.city
 suncoast.dev
@@ -28063,7 +27884,6 @@ support.whatsapp.com
 supportfacebook.com
 supportm.fbjs.facebook.com
 surf.cyberspace.club
-surgeons.social
 surlaterre.org
 surreptitious.ly
 surround360.fb.com
@@ -28075,6 +27895,7 @@ sushi.ski
 sustainability.fb.com
 sustainabilitybeta.fb.com
 sutemos.lt
+suwi.la
 suya.place
 sv-se.apps.ja-jp.fbjs.facebook.com
 sv-se.ar-ar.ar-ar.vi-vn.lite.facebook.com
@@ -28257,7 +28078,6 @@ sw-ke.zh-tw.lite.facebook.com
 sw-ke.zh-tw.ro-ro.fbjs.facebook.com
 sw-ke.zh.lite.facebook.com
 sw-ke.zh.tw.lite.facebook.com
-swannrack.tv
 swecyb.com
 swg-empire.de
 swingset.social
@@ -28265,7 +28085,6 @@ swiss.social
 swissodon.ch
 swisttal.social
 swm.facebook.com
-swurl.land
 syagcom.facebook.com
 syasai.club
 sydfyn.social
@@ -28362,12 +28181,10 @@ taban.oculusvr.com
 tableau.thefacebook.com
 tablegame.mstdn.cloud
 tabletop.social
-tachyon.rintyuu.dev
 tacobelllabs.net
 taex.oculusvr.com
 tafensw.facebook.com
 tagpush.app
-taicang.dpdns.org
 tailfeather.twimg.com
 taiwan.wtf
 takanoriskey.toppu.jp
@@ -28379,10 +28196,8 @@ tale.violaine.xyz
 talent.linkedin.com
 talk.balfolk.social
 talk.cocoahippo.net
-talk.dearokasa.com
 talk.digerty.com
 talk.mls20.de
-talk.stayas.one
 talka.social
 talkedabout.social
 talking.dev
@@ -28446,7 +28261,6 @@ tech.lgbt
 tech.pr0n.pl
 techblog.toutiao.com
 techdon.dev
-techeasy.org
 techfieldday.net
 techhangout.social
 techhub.social
@@ -28457,7 +28271,6 @@ techopolis.social
 techpolicy.social
 techprep.fb.com
 techstart.fb.com
-techtett.de
 techtoots.com
 teekaewpreecha2555.6461796c6967687477696e64796a616e6540686f746d616message.fb.me
 teekay.alpha.facebook.com
@@ -28532,7 +28345,6 @@ testkitchen.messenger.com
 testmask.messenger.com
 testserver.musical.ly
 texasobserver.social
-text.andreasschoedl.de
 text.tchncs.de
 textes.pistache.land
 tfbnw.net
@@ -28665,7 +28477,6 @@ the.goofs.space
 the.kenphused.cafe
 the.voiceover.bar
 the.webm.ink
-the.writers.in.wrong.city
 the.zymocosm.com
 the9thcircle.club
 theapex.social
@@ -28825,7 +28636,6 @@ timeloop.cafe
 timesink.p3nguin.org
 timetheft.rip
 timeyak.com
-timothycreates.com
 tincanphone.club
 tinder.com
 tinnies.club
@@ -28977,6 +28787,7 @@ toot.fedilab.app
 toot.finfur.net
 toot.foundation
 toot.funami.tech
+toot.furry.industries
 toot.gaiac.io
 toot.garden
 toot.gemeinschaffen.com
@@ -28989,11 +28800,13 @@ toot.ikata.co
 toot.io
 toot.jimmygulp.co.uk
 toot.kif.rocks
+toot.kiwi
 toot.kotocoop.org
 toot.kuba-orlik.name
 toot.lat
 toot.legacycode.rocks
 toot.lgbt
+toot.li
 toot.lv
 toot.majorshouse.com
 toot.me.uk
@@ -29024,7 +28837,6 @@ toot9.de
 tootbot.org
 tooter.sftn.eu
 tooter.social
-tooting.cc
 tooting.ch
 tootr.co
 toots.ch
@@ -29053,7 +28865,6 @@ toplayerserver.com
 topspicy.social
 toque.town
 torchmc.ru
-torikago-suki.net
 torimaskepp.facebookbrand-preprod.fb.com
 torishiro.com
 torment.nexus
@@ -29420,6 +29231,7 @@ tribe.net
 triggeron.net
 trilobite.space
 tristagram.pictures
+trivia.to
 trk.pinterest.com
 trobada.social
 trocglobal.m.facebook.com
@@ -29457,7 +29269,6 @@ tsearch.snssdk.com
 tsearchold-hl.snssdk.com
 tsel.messenger.com
 tsukihi.me
-tsundere.love
 tt-video.hrlb.ks-cdn.com
 tt-video.hrlb.ks-cdn1.com
 tt.dy1.com.xi.zwtianshangm.com
@@ -29494,6 +29305,7 @@ tube-langues-vivantes.apps.education.fr
 tube-maternelle.apps.education.fr
 tube-numerique-educatif.apps.education.fr
 tube-sciences-technologies.apps.education.fr
+tube.3xd.eu
 tube.anjara.eu
 tube.aquilenet.fr
 tube.area404.cloud
@@ -29505,12 +29317,12 @@ tube.bstly.de
 tube.calculate.social
 tube.cara.news
 tube.chaoszone.tv
+tube.communia.org
 tube.contactsplus.live
 tube.cosmicflow.space
 tube.crapaud-fou.org
 tube.cyano.at
 tube.dcs0.hu
-tube.dev.displ.eu
 tube.distrilab.fr
 tube.ebin.club
 tube.eggmoe.de
@@ -29519,7 +29331,6 @@ tube.engagetv.com
 tube.erzbistum-hamburg.de
 tube.extinctionrebellion.fr
 tube.fdn.fr
-tube.fede.re
 tube.fediverse.at
 tube.fediverse.games
 tube.felinn.org
@@ -29536,7 +29347,6 @@ tube.gi-it.de
 tube.grap.coop
 tube.grin.hu
 tube.helpsolve.org
-tube.hoga.fr
 tube.inlinestyle.it
 tube.interhacker.space
 tube.interior.edu.uy
@@ -29561,8 +29371,10 @@ tube.numerique.gouv.fr
 tube.oisux.org
 tube.opentech-auc.org
 tube.org.il
+tube.p2p.legal
 tube.penzberg.me
 tube.picasoft.net
+tube.portes-imaginaire.org
 tube.pustule.org
 tube.raccoon.quest
 tube.rbg-l.de
@@ -29619,12 +29431,14 @@ turk-fb.m.beta.facebook.com
 turkes-la.fbjs.facebook.com
 turkeypixel.fbjs.facebook.com
 turtleisland.social
+tusky.maildog.ru
 tutoteket.no
 tutter.org
 tutu.social
 tutut.delire.party
 tux.social
 tv.404again.com
+tv.atmx.ca
 tv.cuates.net
 tv.dyne.org
 tv.fb.com
@@ -29740,8 +29554,7 @@ ua.linkedin.com
 ublog.kimapr.net
 ublog.tech
 ubuntu.social
-uchinokoskey.com
-uchu-teien.com
+ucb.social
 uddannelse.social
 udon.icu
 ueaeduec.m.facebook.com
@@ -29809,7 +29622,6 @@ uk.pinterest.com
 uk.yearinreview.fb.com
 uk2group.m.facebook.com
 ukadon.shillest.net
-ukraine.rs
 ukrainian.network
 uksocial.net
 uky.facebook.com
@@ -29849,7 +29661,6 @@ university.linkedin.com
 universityofmichigan.facebook.com
 unknownjapan.instagram.com
 unmasked.scgraph.facebook.com
-unnerv.jp
 unpkg.pstatp.com
 unpkg.pstatp.com.m.alikunlun.com
 unreachable.cloud
@@ -30348,6 +30159,8 @@ vangquish.oculusvr.com
 vapers.jp
 varese.social
 vargar.org
+varis.tv
+varishangout.net
 varticle-frontier.snssdk.com
 vas-alisg.byteoversea.com
 vas-alisg16.byteoversea.com
@@ -30393,7 +30206,6 @@ vcs.snssdk.com
 vcs16-normal-no1a.tiktokv.eu
 vcs16-platform-useast5.us.tiktokv.com
 ve.linkedin.com
-vebinet.com
 vedimak.ru
 vee.seedy.cc
 veedeo.org
@@ -30402,6 +30214,7 @@ veganism.social
 venner.network
 venteprivee.m.facebook.com
 veraf.is
+verbraucherzentrale.social
 verhu.xyz
 verification-va-useast1a.musical.ly
 verification-va-useast1a.musical.ly.edgesuite.net
@@ -30428,6 +30241,7 @@ verkejo.vulpo.sh
 verse.averagedood.xyz
 veterans.linkedin.com
 veterinary.education
+vex.quest
 vg23wcast.qfyf1toi.com
 vgg.lol
 vhs.absturztau.be
@@ -30718,12 +30532,11 @@ video-yyz1-1.cdninstagram.com
 video-yyz1-1.xx.fbcdn.net
 video-zrh1-1.xx.fbcdn.net
 video.383.su
+video.abraum.de
 video.administrieren.net
 video.ados.accoord.fr
 video.adullact.org
 video.anartist.org
-video.antopie.org
-video.arghacademy.org
 video.asonix.dog
 video.audiovisuel-participatif.org
 video.barcelo.ynh.fr
@@ -30920,6 +30733,7 @@ video.fiev25-1.fna.fbcdn.net
 video.fiev3-1.fna.fbcdn.net
 video.fiev5-1.fna.fbcdn.net
 video.find2-1.fna.fbcdn.net
+video.firehawk-systems.com
 video.fist13-1.fna.fbcdn.net
 video.fixc3-1.fna.fbcdn.net
 video.fixe1-1.fna.fbcdn.net
@@ -31099,12 +30913,10 @@ video.infinito.nexus
 video.infojournal.fr
 video.ipng.ch
 video.k2pk.com
-video.kinkyboyspodcast.com
 video.lern.link
 video.liberta.vip
 video.linux.it
 video.linuxtrent.it
-video.logansimic.com
 video.lowtechlab.org
 video.lqdn.fr
 video.macver.org
@@ -31114,6 +30926,7 @@ video.medienzentrum-harburg.de
 video.megaphone.news
 video.messenger.com
 video.mobile-adenum.fr
+video.mshparisnord.fr
 video.mttv.it
 video.mundodesconocido.com
 video.na-prostem.si
@@ -31133,7 +30946,6 @@ video.ploss-ra.fr
 video.procolix.eu
 video.publicspaces.net
 video.querdenken-711.de
-video.quibcoding.fr
 video.r3s.nrw
 video.resolutions.it
 video.retroedge.tech
@@ -31172,7 +30984,9 @@ videoarch-lb-maliva.byteoversea.net
 videoarch-useast-lb-useast2a.byteoversea.net
 videohaven.com
 videos-libr.es
+videos-passages.huma-num.fr
 videos.adhocmusic.com
+videos.ahp-numerique.fr
 videos.alamaisondulibre.org
 videos.apprendre-delphi.fr
 videos.cemea.org
@@ -31494,7 +31308,6 @@ watch.otherwise.one
 watchanimeattheoffice.com
 watchdog.energized.pro
 waxmyrtle.org
-wayfarer.teacrumbs.com
 wb864e4191kyavhiea-he2domjqgeydmob.snr.whatsapp.net
 wc35d4f531kzrk36hd-ge4tanjrhaytimrv.snr.whatsapp.net
 wc3ab32121ksu4n74b-gq3dsmrsgqztinb.snr.whatsapp.net
@@ -31722,7 +31535,6 @@ wetshaving.social
 wf.dranik.party
 wf.kawa-kun.com
 wf.lavatech.top
-wf.sofita.noho.st
 wf2c57b311kxfhwi2a-ge2tqnzwhaztqnzq.snr.whatsapp.net
 wf62e746c1kndpxwyc-gm3dcobtheytgnrx.snr.whatsapp.net
 wf64bc3101kyemmorb-gmztsmzugaztcmbw.snr.whatsapp.net
@@ -31890,7 +31702,6 @@ woem.men
 woke.city
 wokka.be
 wolfdo.gg
-wolfhaus.me
 woman.ru
 wondering.land
 wonkodon.com
@@ -31899,6 +31710,7 @@ woods.secretbearsociety.org
 woodwideweb.social
 woodworking.group
 woof.group
+woof.monster
 woof.tech
 wooga.m.facebook.com
 word.undeadnetwork.de
@@ -31960,15 +31772,13 @@ write.kilioa.net
 write.medienzentrum.rocks
 write.midov.pl
 write.n0el.org
-write.naln1.ca
 write.otter.homes
 write.outer.tf
 write.storydragon.nl
 write.szkod.ovh
 write.tildeverse.org
 write.trees.st
-write.ultimaterez.com
-write.zemestan.de
+write.underworld.fr
 writeas.com
 writeas.madjo.xyz
 writefreely.ch
@@ -31976,7 +31786,6 @@ writefreely.lokean.org
 writefreely.pl
 writefreely.shultz.ynh.fr
 writefreely.stage.anoxinon.de
-writer.oliphant.social
 writersaur.us
 writing.exchange
 writing.transient.me.uk
@@ -34220,7 +34029,6 @@ wx.social
 wxw.cat
 wxw.moe
 wyrdsweb.net
-wyrm.cutepenguin.fans
 x.com
 x.continuity.space
 x.discut.org
@@ -34298,7 +34106,6 @@ xn--ratatskr-r4a.de
 xn--s8w913fdga.chn.moe
 xn--y9a6bah4ck.xn--y9a3aq
 xn--y9aey5fdz.xn--y9a3aq
-xnode.chat
 xnologin.com
 xogium.me
 xoqq.ch
@@ -34441,7 +34248,6 @@ y.l.bytedns.net
 yahhoo.messenger.com
 yahoo.beta.messenger.com
 yahoor.messenger.com
-yaktube.yakhub.com.tr
 yakumo.foundation
 yakyudon.net
 yamabi.co
@@ -34483,12 +34289,10 @@ yuitobe.wikiwiki.li
 yukari.cafe
 yumema.link
 yumesuki.net
-yumisskey.xsns.jp
 yumk.xyz
 yuntu.toutiao.com
 yuri.doll.gl
 yuri.garden
-yurigasaki.com
 yuuk1.jp
 yuzzzkey.tiekayo.net
 yyc.bike
@@ -35038,7 +34842,6 @@ zebras.social
 zechub.social
 zegheteens.nl
 zelk.space
-zensky-pj.com
 zenyasai.g-fukurowl.club
 zeppelin.flights
 zero.beta.facebook.com
@@ -35838,7 +35641,6 @@ zhenzhen.snssdk.com
 zhihu.com
 zhimg.com
 zhub.link
-zia.io
 zijber.nl
 zijieapi.com
 zirk.us

@@ -1,7 +1,7 @@
 # Title: AllBlock – AdGuard Mobile Ads (r-a-y)
 # Description: Werbung – normalisierte Kopie von https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileAds.txt
-# Last modified: 2026-12-03 17:56 UTC
-# Entries: 939
+# Last modified: 2026-12-05 17:37 UTC
+# Entries: 909
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileAds.txt
@@ -444,7 +444,6 @@ dm.toutiao.com
 dollphoin.site
 dotomi.com
 downloadshi.b-cdn.net
-drbbzzs.xyz
 dspunion.com
 dumedia.ru
 dzpu6za66svjl.cloudfront.net
@@ -475,7 +474,6 @@ focas.jp
 freewheel-jitt.sanoma.fi
 friendlyduck.com
 frontier100-toutiao-lf.fqnovel.com
-fxlcvd.icu
 fyber.com
 gadsme.com
 gallerieshub.com
@@ -486,7 +484,6 @@ gateway.ttpsdk.info
 gdfp.gifshow.com
 gdl.i9dhjx.ru
 gdn.bigfishgames.com
-geede.info
 geegad.com
 geoloc.yospace.com
 ggbond.peaksite.tech
@@ -497,25 +494,19 @@ go.admost.com
 go.mobstitialtag.com
 go.vrvm.com
 goads2023.com
-goi08150kh.com
 googleadservices.com
 goshare-fleet-ads.s3.ap-southeast-1.amazonaws.com
 gts-ads.twistbox.com
 gumgum.com
 gwrtdp-tn690bfadt.tclclouds.com
-gynax.com
 h-adashx.ut.taobao.com
 h5.isnssdk.com
 ha-api.pushwoosh.com
 hb.rayjump.com
 hellay.net
-heyzap.com
 holder.com.ua
-horsed44.com
 hotapi-va.isnssdk.com
-houseads-prod.elasticbeanstalk.com
 houseads.ttpsdk.info
-hpfkvr.icu
 httpdns.bilivideo.com
 httpool.com
 https-filtering-check.adtidy.org
@@ -552,7 +543,6 @@ inmobisdk-a.akamaihd.net
 inner-active.com
 inner-active.mobi
 innovid.com
-integral-marketing.com
 intermarkets.net
 intowow.com
 investingchannel.com
@@ -560,12 +550,10 @@ iyes.youku.com
 jioads.akamaized.net
 jjpp.lmtjapi.com
 justad.mobi
-jybsb9oyss.com
 ketchapp.org
 kiosked.com
 kochava.com
 komoona.com
-krt.asycxtz.cn
 krutilka.net
 kvaedit.site
 kw0xlh4wig.com
@@ -577,7 +565,6 @@ lb.usemaxserver.de
 leadboltads.net
 leanplum.com
 lf-static.tiktokpangle-cdn-us.com
-lgvlbd.icu
 liftoff-creatives.io
 liftoff.io
 live.hyprmx.com
@@ -594,7 +581,6 @@ manage.com
 marketing.mangacopy.com
 maticooads.com
 matrix.dailyinnovation.biz
-maxesads.ru
 mblapi.ssl2.duapps.com
 mbn.com.ua
 mcds.dalyfeds.com
@@ -658,7 +644,6 @@ nbcollectretry.kugou.com
 nearbyad.com
 nend.net
 net.rayjump.com
-netavenir.com
 netseer.com
 netshelter.net
 networksdk.ssacdn.com
@@ -683,7 +668,6 @@ octillion.tv
 offerwall-adnative.com
 offerwall.yandex.net
 ogads-pa.clients6.google.com
-okloib88.com
 onlineapi.youappi.com
 open.e.kuaishou.cn
 open.e.kuaishou.com
@@ -713,8 +697,6 @@ pgdt.gtimg.cn
 pglstatp-toutiao.com
 phluant.com
 pic-stash.com
-pithyiwgz.top
-pixel.admobclick.com
 playgap.b-cdn.net
 playhaven.com
 playwire.com
@@ -769,7 +751,6 @@ rtb.appbid.com
 rtb.nefta.app
 rtblab.net
 rugfrfji.win
-ruuaqkw.com
 s-adx.op-mobile.opera.com
 s-odx.oleads.com
 s.hisp.in
@@ -796,7 +777,6 @@ sessionm.com
 setting.rayjump.com
 shareasale.com
 sharethrough.com
-sheilaqeb.com
 shiyifacaisalzc.com
 silvermob.com
 sitemaji.com
@@ -843,7 +823,6 @@ tapdaq-adverts.global.ssl.fastly.net
 tapit.com
 tapjoy.com
 tapjoy.net
-tapone.jp
 tappx.com
 tapsell.ir
 tapsense.com
@@ -857,7 +836,6 @@ thecatmachine.com
 thetrafficstat.net
 thind-gke-euw.prd.data.corp.unity3d.com
 tiktokpangle.us
-tiu6ij9yqn.com
 tivan.naver.com
 tizerclik.com
 tk0x1.com
@@ -892,28 +870,21 @@ tx-ad.a.yximgs.com
 tx-kmpaudio.pull.yximgs.com
 u-ad.info
 ucads.ucweb.com
-ufz.doesxyz.com
 uibjh29vqc.com
 ultraadserver.com
 umbel.com
-umphek.com
-unicume.com
 unityads.unity3d.com
-up.ousabq.tech
 upsight.com
 usekahuna.com
 usp1.baidu.com
-uydeqs9.xyz
 v.kidoz.net
 v16-ad.byteoversea.com
-v8b9c0x1z2.sai7348.xyz
 velti.com
 veta.naver.com
 videoads-cloud.rovio.com
 videoplus.vo.llnwd.net
 vm5apis.com
 vmap.v.ad-generation.jp
-vniddlg.xyz
 vod-mplayer.sooplive.com
 vserv.mobi
 vungle.com
@@ -924,7 +895,6 @@ wdig.vo.llnwd.net
 west.bidtellect.com
 widespace.com
 wordego.com
-wtraff.com
 www.adbert.com.tw
 x3m.biz
 xdrig.com

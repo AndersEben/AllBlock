@@ -1,7 +1,7 @@
 # Title: AllBlock – Tracking & Telemetrie
 # Description: Tracker, Analytics, Session-Replay, Geräte-/Betriebssystem-Telemetrie
-# Last modified: 2026-12-03 17:56 UTC
-# Entries: 379121
+# Last modified: 2026-12-05 17:37 UTC
+# Entries: 379150
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - EasyPrivacy (Firebog) (https://v.firebog.net/hosts/Easyprivacy.txt)
@@ -4220,6 +4220,7 @@
 75939-39.chat.api.drift.com
 75967-17.chat.api.drift.com
 759office.duckdns.org
+75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
 76-18520631.duckdns.org
 76.144.clientjcmail-oln040092069015.outbound.protection.sketchwefair-watduoliprudential.com.watchdogdns.duckdns.org
 760main.com
@@ -12848,7 +12849,6 @@ adswizz.com
 adswizz.net
 adsymptotic.com
 adsyndication.msn.com
-adsyndication.msn.com.nsatc.net
 adt.com.102.112.2o7.net
 adt.traffictrack.de
 adtarget.barcainnovationhub.com
@@ -13902,6 +13902,7 @@ agizmlunwp.duckdns.org
 agkfv.ecco.com
 agkn.com
 agkn.net
+agl002.online
 aglenergy.tt.omtrdc.net
 agler.duckdns.org
 agley.duckdns.org
@@ -22615,6 +22616,7 @@ analytics.glenwoodcomputerservices.com
 analytics.glitch.cool
 analytics.glitchcomet.com
 analytics.global-energy-transformation.eu
+analytics.global-websystem.net
 analytics.global.sky.com
 analytics.globalalzplatform.org
 analytics.globalbrandcommunication.com
@@ -28970,6 +28972,7 @@ analytics.slash-networks.org
 analytics.slashdev.space
 analytics.slashdotmedia.com
 analytics.slatersolutions.be
+analytics.slavecity.com
 analytics.slaveoftime.fun
 analytics.slavlee.de
 analytics.slbsltd.co.uk
@@ -30905,6 +30908,7 @@ analytics.vivint.com
 analytics.vivoqui.it
 analytics.vivun.com
 analytics.vivy.app
+analytics.vixcloud.cc
 analytics.vixcloud.co
 analytics.vixio.support
 analytics.vizcart.io
@@ -32012,6 +32016,7 @@ anasvagen.duckdns.org
 anatagli.com
 anatokom.duckdns.org
 anatolk.duckdns.org
+anatracking.com
 anayaqbit.duckdns.org
 anaz.duckdns.org
 anbank.qualtrics.com
@@ -33157,6 +33162,7 @@ api-js.mixpanel.com
 api-kampane.dovera.sk
 api-launcher-em.hismarttv.com
 api-launcher-na.hismarttv.com
+api-location.sunlogin.oray.com
 api-log-analytics.cloud.toast.com
 api-logger.curejoy.com
 api-lytics.macpaw.com
@@ -50714,7 +50720,6 @@ c4.ugc.bazaarvoice.com
 c4003.duckdns.org
 c405.fiercepharma.com
 c431.levif.be
-c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net
 c490.arkansasonline.com
 c49zt0jt-android.mobile-sdk-api.intercom.io
 c4analytics.apidude.com
@@ -51588,6 +51593,7 @@ canareu.duckdns.org
 canary.luzipuz.duckdns.org
 canary.monsieurbiz.com
 canat.duckdns.org
+canatrace.com
 canbadia.duckdns.org
 canberazerb.duckdns.org
 cancalgary.112.2o7.net
@@ -54760,6 +54766,7 @@ cdna.rqt-paiement.cofidis.fr
 cdna.sec.miui.com
 cdna.tst-paiement.cofidis.fr
 cdna.zopa.com
+cdnbasket.net
 cdnbbl.kotak.com
 cdnbbw.kotak.com
 cdnbc-logs.hangseng.com
@@ -60156,6 +60163,7 @@ cloudconf-app-kz.heytapmobile.com
 cloudconf-app-la.heytapmobile.com
 cloudconf-app-lb.heytapmobile.com
 cloudconf-app-lk.heytapmobile.com
+cloudconf-app-lu.heytapmobile.com
 cloudconf-app-ly.heytapmobile.com
 cloudconf-app-ma.heytapmobile.com
 cloudconf-app-md.heytapmobile.com
@@ -63703,7 +63711,6 @@ config.dhshags.duckdns.org
 config.dowden.duckdns.org
 config.edge.skype.com
 config.edge.skype.com.trafficmanager.net
-config.fp.measure.office.com.homeonair.net
 config.homeassistant666.duckdns.org
 config.inbold.com
 config.ioam.de
@@ -89746,7 +89753,6 @@ dhfs-my.heytapimage.com
 dhfs-ph.heytapimage.com
 dhfs-th.oppomobile.com
 dhfs-vn.oppomobile.com
-dhfsf.oppomobile.com
 dhftb.cadillacjacksgaming.com
 dhfwfimvei.duckdns.org
 dhgdf7trk.com
@@ -96827,8 +96833,6 @@ ecresearch.az1.qualtrics.com
 ecroissant-hass.duckdns.org
 ecrowd01.webtrekk.net
 ecrzm.cusocuts.com
-ecs.nel.measure.office.net.edf.fr
-ecs.nel.measure.office.net.grt.edf.fr
 ecs.nel.measure.office.net.homeonair.net
 ecs.walgreens.com
 ecsello.duckdns.org
@@ -101177,6 +101181,7 @@ esdoorn.duckdns.org
 esdqagrhjg.duckdns.org
 esdrive.duckdns.org
 esdwxkogax.duckdns.org
+esearch.youjizz.com
 esearchvision.com
 esecamara.duckdns.org
 esecure01.duckdns.org
@@ -104143,7 +104148,6 @@ exnercloud.duckdns.org
 exnsar.raiton.ru
 exnyguizsh.duckdns.org
 exo.nel.measure.office.net.cardano.com
-exo.nel.measure.office.net.homeonair.net
 exo.simogh.duckdns.org
 exocet-nextcloud-collabora.duckdns.org
 exocet-nextcloud.duckdns.org
@@ -119124,6 +119128,7 @@ gms.alchemistjosh.duckdns.org
 gms.greatschools.org
 gmsemail.foodbooking.com
 gmsllx.sorteonline.com.br
+gmss.use2.prd.api.discomax.com
 gmt-stape.powermatch.dk
 gmt.reactuniverseconf.com
 gmtii.duckdns.org
@@ -139382,6 +139387,7 @@ hubspot9.net
 hubspotanalytics.com
 hubspotanalytics.net
 hubspotcx.glympse.com
+hubspoteventtracking-na2.net
 hubspotkb.glympse.com
 hubtraffic.com
 hubtraffms.com
@@ -143060,6 +143066,7 @@ in-apponrt-stsdk.vivoglobal.com
 in-apport-stsdk.vivoglobal.com
 in-apppnrt-stsdk.vivoglobal.com
 in-appprt-stsdk.vivoglobal.com
+in-asimov-leafs-events-data.trafficmanager.net
 in-business.vodafone.com
 in-cfg-stsdk.vivoglobal.com
 in-cota.vivoglobal.com
@@ -143242,6 +143249,8 @@ in-protect-dev.sec.intl.miui.com
 in-prt-stsdk.vivoglobal.com
 in-rdx2-lgtvsdp-com.aws-prd.net
 in-rt-stsdk.vivoglobal.com
+in-st-exappupgrade.vivoglobal.com
+in-stsdk.vivoglobal.com
 in-third-appstore.vivoglobal.com
 in-timesync.vivoglobal.com
 in-us-east-event-hubs.servicebus.windows.net
@@ -143379,6 +143388,7 @@ indeedmr.iad1.qualtrics.com
 indeedsurvey.qualtrics.com
 independence.americanportfolios.com
 indequacnr.duckdns.org
+index-exchange-staging.workers.dev
 index.jackhuny.duckdns.org
 index.portalfrommo.duckdns.org
 indexa-matomo.up.railway.app
@@ -152744,7 +152754,6 @@ js.media-lab.ai
 js.mediams.mb.softbank.jp
 js.monetize-ssp.com
 js.monitor.azure.com
-js.monitor.azure.com.homeonair.net
 js.revsci.net
 js.tongji.linezing.com
 js.usemessages.com
@@ -161093,6 +161102,7 @@ li-info-lgsmartad-com.aws-prd.net
 li-qwak-load-test.svc.ada.support
 li-rdx2-lgtvsdp-com.aws-prd.net
 li.ad.lgsmartad.com
+li.cnn.com
 li.flipboard.com
 li.nextlgsdp.com
 li.rtl.nl
@@ -170976,7 +170986,6 @@ located-app.anonserver.duckdns.org
 locately.com
 locateskill.com
 location-api.hdhomerun.com
-location-i18n.tiktok.com
 location-i18n.tiktokv.com
 location-ie.tiktokv.eu
 location-live.anonserver.duckdns.org
@@ -171619,6 +171628,7 @@ log3-normal-c-alisg.tiktokv.com
 log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com
 log3-normal-c-useast1a.tiktokv.com
 log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com
+log3.radiko.jp
 log30.makeshop.co.kr
 log31-normal-alisg.tiktokv.com
 log31-normal-no1a.tiktokv.eu
@@ -171676,6 +171686,7 @@ logbk.tiktokv.com
 logbor.com
 logbox147.duckdns.org
 logcenter.cupshe.com
+logcollect01.apl01.spmode.ne.jp
 logcollector.entreda.com
 logcollector.note.com
 logconfig.polarisoffice.com
@@ -173633,7 +173644,6 @@ lvs.duckdns.org
 lvs8tga4-android.mobile-sdk-api.intercom.io
 lvsats.gardner-white.com
 lvsha.duckdns.org
-lvsptrack.com
 lvstr.duckdns.org
 lvt.qualtrics.com
 lvula.4joypaddles.com
@@ -174204,6 +174214,7 @@ m.mylifetime.com
 m.mywd.com
 m.natural.ai
 m.navi.com
+m.neostarfield.com
 m.newstechhelpdesk.duckdns.org
 m.nolte-internet.com
 m.notestothesoul.org
@@ -186498,6 +186509,7 @@ matomo.myvaud.ch
 matomo.mzibo.net
 matomo.n2.agency
 matomo.n3xs.io
+matomo.n4.hu
 matomo.nada.de
 matomo.naehmaschinen-welt.de
 matomo.nageler.info
@@ -221963,6 +221975,7 @@ northpointhomeassistant.duckdns.org
 northrupmainhouse.duckdns.org
 norths.duckdns.org
 northsidemediagroup.actonservice.com
+northstar.cr
 northstar.qualtrics.com
 northstarideas.az1.qualtrics.com
 northumberlandhome.duckdns.org
@@ -230482,7 +230495,6 @@ optimize.eneatec.com
 optimize.ly
 optimize.mcafee.com
 optimizeanalytics.com
-optimizely-edge.com
 optimizely.co.uk
 optimizely.com
 optimizely.samsara.com
@@ -231424,6 +231436,7 @@ otds.duckdns.org
 otdyh-home.duckdns.org
 ote-cloud.duckdns.org
 otel-collector.lenta.tech
+otel-collector.reliability.smartnews.net
 otel-edge.dashapi.com
 otel-gw.booking.com
 otel-hfo.fareharbor.engineering
@@ -235594,9 +235607,11 @@ pgsxlepggu.duckdns.org
 pgt1.voyage-prive.es
 pgtapps.duckdns.org
 pgtbr1-excel-telemetry-vip.officeapps.live.com
+pgtbr1-powerpoint-telemetry-vip.officeapps.live.com
 pgtbr2-excel-telemetry-vip.officeapps.live.com
 pgtbr2-word-telemetry-vip.officeapps.live.com
 pgtca1-excel-telemetry-vip.officeapps.live.com
+pgtca1-word-telemetry-vip.officeapps.live.com
 pgtcmwjoii.duckdns.org
 pgteu1-excel-telemetry-vip.officeapps.live.com
 pgteu1-powerpoint-telemetry-vip.officeapps.live.com
@@ -242298,6 +242313,7 @@ pixel.metodonec.com.br
 pixel.mikehutjens.com
 pixel.milmilkshakes.com.br
 pixel.mintigo.com
+pixel.morphify.net
 pixel.movementlifestyle.com.br
 pixel.mtrcs.samba.tv
 pixel.mundoentrenamiento.com
@@ -255240,6 +255256,7 @@ realestate.palmline.ae
 realestate.urbantown.ae
 realgooseisland.duckdns.org
 realhyperion.duckdns.org
+realintelligence360.com
 realitydocs.com
 realityjunkie.duckdns.org
 realize.goldenspiralmarketing.com
@@ -259482,6 +259499,7 @@ rpbpo.armra.com
 rpc.bestprice.gr
 rpc.olark.com
 rpcloud.duckdns.org
+rpctrk.com
 rpd-proxmox.duckdns.org
 rpdata.mapadelareconquista.online
 rpdbsyurbz.duckdns.org
@@ -259667,6 +259685,7 @@ rqzpv.designstuff.com.au
 rqzzvdhnzm.duckdns.org
 rr-ff-auth-chasebk01.duckdns.org
 rr-proxy.duckdns.org
+rr-tracksvr.com
 rr.bizrate.com
 rr.gadgetsandfashionworld.shop
 rr.groc.press
@@ -260124,6 +260143,7 @@ rtlog16-normal.tiktokv.com
 rtlog16-platform-useast5.us.tiktokv.com
 rtlog16-tmp-normal-useast1a.tiktokv.com
 rtlog17-normal-alisg.tiktokv.com
+rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
 rtlog17-normal-useast1a.tiktokv.com
 rtlog17-normal-useast2a.tiktokv.com
 rtlog17-normal.tiktokv.com
@@ -260286,7 +260306,6 @@ ru-prt-stsdk.vivoglobal.com
 ru-rdx2-lgtvsdp-com.aws-prd.net
 ru-register.xmpush.global.xiaomi.com
 ru-romsp-unifyconfig.vivoglobal.com
-ru-rt-stsdk.vivoglobal.com
 ru-ru.about.flipboard.com
 ru-ru.siemensplmevents.com
 ru-st-exappupgrade.vivoglobal.com
@@ -261334,6 +261353,7 @@ s.bravdo.co.il
 s.brin.io
 s.brixongroup.com
 s.brooklynbridgepark.org
+s.bunkr.ru
 s.buydrcleanspray.com
 s.buyjetflux.com
 s.buyrestowipe.com
@@ -267950,6 +267970,7 @@ seeman.duckdns.org
 seemlysuggestion.com
 seems.duckdns.org
 seemyusers.com
+seenitro.com
 seenvault.com
 seereal.duckdns.org
 seesaw.ada.support
@@ -324777,6 +324798,7 @@ tiu.iad1.qualtrics.com
 tiujgaqhqk.duckdns.org
 tiulklnbrc.duckdns.org
 tivan.naver.com
+tivan.video.yahoo.com
 tivipdd.buscamed.com
 tivixv.nutribullet.com
 tivjzzglwx.duckdns.org
@@ -328897,6 +328919,7 @@ tracfonewireless.tt.omtrdc.net
 trachenet.duckdns.org
 trachta.duckdns.org
 tracify.ai
+tracing.squarespace.com
 tracing.yelp.com
 tracingsampler-events.g.ebay.com
 track-app.org
@@ -329746,6 +329769,7 @@ track.mlbshopeurope.com
 track.mlsend3.com
 track.mobpeas.com
 track.mocha.global
+track.modelexplorer.com
 track.moebel-martin.de
 track.mofflymediastats.com
 track.momentuminvestments.io
@@ -329774,6 +329798,7 @@ track.myalarmcenter1.com
 track.myautosweetstats.com
 track.mybloglog.com
 track.mycliplister.com
+track.mydesi2.club
 track.myli.io
 track.mypcbackup.com
 track.mysalezone.com
@@ -330235,6 +330260,7 @@ track.uaw.org
 track.uberlernen.com
 track.uc.cn
 track.ultimate-guitar.com
+track.uncensoredgen.ai
 track.undefeatedtribe.com
 track.unidata.ai
 track.uniquebumblebee.com
@@ -331556,6 +331582,7 @@ tracking.leadingauthorities.com
 tracking.leadlander.com
 tracking.learn.carlingtech.com
 tracking.learn.oakstreethealth.com
+tracking.leeep.jp
 tracking.legalnysoft.pl
 tracking.leighton.com
 tracking.lendlord.io
@@ -332364,6 +332391,7 @@ trackingdiepond1932.duckdns.org
 trackingeloqua.tec.mx
 trackinginternal.hcltech.com
 trackinginternal.ti.com
+trackinginwtd.pro
 trackingio.com
 trackinglove.com
 trackinglrus.wolterskluwer.com
@@ -332567,6 +332595,7 @@ trackurlsecure.com
 trackuu.cloud
 trackv-test.esearchvision.com
 trackvoluum.com
+trackwbamedia.com
 trackwill.com
 trackwilltrk.com
 trackwindow.com
@@ -333307,8 +333336,8 @@ trbo.com
 trboapp.com
 trbohq.com
 trbohub.com
+trc-us.superedge.co.jp
 trc.agile-coding.net
-trc.archive-digger.com
 trc.bikesquare.eu
 trc.demobaza.com
 trc.empreenderdinheiro.com.br
@@ -334117,6 +334146,7 @@ trk.securesmrt-dt.com
 trk.seepex.com
 trk.send.safestyle.com.au
 trk.send.waoo.dk
+trk.servefilesonly.com
 trk.share.healthc2u.com
 trk.sherwin-williams.com
 trk.shop.simon.com
@@ -334221,6 +334251,7 @@ trk2dkt.com
 trkapi.impact.com
 trkbc.com
 trkcliq.com
+trkclks.com
 trkcmi.informaconnect.com
 trkde.russellhobbs.com
 trkdml.com
@@ -339306,7 +339337,6 @@ upload.elkinserver.duckdns.org
 upload.euleriancdn.net
 upload.event.api.drift.com
 upload.flaus.duckdns.org
-upload.fp.measure.office.com.homeonair.net
 upload.glympse.com
 upload.grog.duckdns.org
 upload.gustafsson.duckdns.org
@@ -339317,7 +339347,6 @@ upload.tawk.to
 upload.test1.mobilem.360.cn
 upload.webscan.360.cn
 upload2-b.kuaidi.360.cn
-upload2.fp.measure.office.com.homeonair.net
 upload2.kuaidi.360.cn
 uploadpfsenses.duckdns.org
 uploads-cdn.chatlio.com

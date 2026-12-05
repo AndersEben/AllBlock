@@ -1,6 +1,6 @@
 # Title: AllBlock – HaGeZi Native Tracker – TikTok
 # Description: Tracking & Telemetrie – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.tiktok.txt
-# Last modified: 2026-12-03 17:56 UTC
+# Last modified: 2026-12-05 17:37 UTC
 # Entries: 547
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
@@ -144,7 +144,6 @@ live-video-log16-normal-useast2a.tiktokv.com
 live-video-log16-normal-useast2a.tiktokv.eu
 live-video-log16-normal-useast5.tiktokv.us
 live-video-log16-normal-useastred.tiktokv.eu
-location-i18n.tiktok.com
 location-i18n.tiktokv.com
 location-ie.tiktokv.eu
 location-sg.tiktokv.com
@@ -414,6 +413,7 @@ rtlog16-normal.tiktokv.com
 rtlog16-platform-useast5.us.tiktokv.com
 rtlog16-tmp-normal-useast1a.tiktokv.com
 rtlog17-normal-alisg.tiktokv.com
+rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
 rtlog17-normal-useast1a.tiktokv.com
 rtlog17-normal-useast2a.tiktokv.com
 rtlog17-normal.tiktokv.com
