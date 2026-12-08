@@ -2,7 +2,7 @@
 
 Alle bekannten DNS-Blocklisten für **AdGuard Home** und **Pi-hole**, nach Kategorien sortiert und dedupliziert.
 
-Stand: **05.12.2026 17:37 UTC** · 99 Quellen · **8,053,527** eindeutige Domains
+Stand: **08.12.2026 17:31 UTC** · 99 Quellen · **8,049,902** eindeutige Domains
 
 > **AdGuard Home:** Link der Adblock-Liste kopieren → *Filter → DNS-Sperrlisten → Sperrliste hinzufügen*  
 > **Pi-hole:** Link der Domain-Liste kopieren → *Lists / Adlists* → danach `pihole -g`
@@ -13,19 +13,19 @@ Alle Quellen einer Kategorie zusammengefasst, ohne doppelte Einträge.
 
 | Kategorie | Domains | Domain-Liste | Adblock-Liste |
 |---|---:|---|---|
-| **Werbung** | 1,005,555 | [ads.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/ads.txt) | [ads.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/ads.adblock.txt) |
-| **Tracking & Telemetrie** | 379,150 | [tracking.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/tracking.txt) | [tracking.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/tracking.adblock.txt) |
-| **Malware & Threat Intelligence** | 3,875,672 | [malware.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/malware.txt) | [malware.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/malware.adblock.txt) |
-| **Phishing** | 731,632 | [phishing.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/phishing.txt) | [phishing.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/phishing.adblock.txt) |
-| **Scam & Betrug** | 889,116 | [scam.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/scam.txt) | [scam.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/scam.adblock.txt) |
+| **Werbung** | 1,007,687 | [ads.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/ads.txt) | [ads.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/ads.adblock.txt) |
+| **Tracking & Telemetrie** | 379,177 | [tracking.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/tracking.txt) | [tracking.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/tracking.adblock.txt) |
+| **Malware & Threat Intelligence** | 3,852,309 | [malware.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/malware.txt) | [malware.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/malware.adblock.txt) |
+| **Phishing** | 732,752 | [phishing.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/phishing.txt) | [phishing.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/phishing.adblock.txt) |
+| **Scam & Betrug** | 888,710 | [scam.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/scam.txt) | [scam.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/scam.adblock.txt) |
 | **Cryptomining** | 12,062 | [cryptomining.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/cryptomining.txt) | [cryptomining.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/cryptomining.adblock.txt) |
-| **Erwachseneninhalte** | 1,148,986 | [adult.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/adult.txt) | [adult.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/adult.adblock.txt) |
-| **Glücksspiel** | 731,557 | [gambling.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/gambling.txt) | [gambling.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/gambling.adblock.txt) |
+| **Erwachseneninhalte** | 1,156,285 | [adult.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/adult.txt) | [adult.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/adult.adblock.txt) |
+| **Glücksspiel** | 736,606 | [gambling.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/gambling.txt) | [gambling.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/gambling.adblock.txt) |
 | **Social Media** | 35,692 | [social.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/social.txt) | [social.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/social.adblock.txt) |
 | **Fake News** | 2,194 | [fakenews.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/fakenews.txt) | [fakenews.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/fakenews.adblock.txt) |
-| **Piraterie & Torrents** | 66,808 | [piracy.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/piracy.txt) | [piracy.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/piracy.adblock.txt) |
-| **DoH / VPN / Proxy-Bypass** | 16,833 | [bypass.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/bypass.txt) | [bypass.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/bypass.adblock.txt) |
-| **All-in-One** | 727,262 | [multi.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/multi.txt) | [multi.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/multi.adblock.txt) |
+| **Piraterie & Torrents** | 64,842 | [piracy.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/piracy.txt) | [piracy.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/piracy.adblock.txt) |
+| **DoH / VPN / Proxy-Bypass** | 16,225 | [bypass.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/bypass.txt) | [bypass.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/bypass.adblock.txt) |
+| **All-in-One** | 729,027 | [multi.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/multi.txt) | [multi.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/multi.adblock.txt) |
 
 ## Einzelne Quellen
 
@@ -37,9 +37,9 @@ Werbe-Server, Ad-Networks, Pop-ups, mobile Werbung
 
 | Quelle | Domains | Download | Original |
 |---|---:|---|---|
-| [AdGuard DNS filter](https://github.com/AdguardTeam/AdGuardSDNSFilter) | 199,145 | [adguard-dns-filter.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/adguard-dns-filter.txt) | [Original](https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt) |
+| [AdGuard DNS filter](https://github.com/AdguardTeam/AdGuardSDNSFilter) | 201,311 | [adguard-dns-filter.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/adguard-dns-filter.txt) | [Original](https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt) |
 | [AdAway default blocklist](https://adaway.org) | 6,540 | [adaway.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/adaway.txt) | [Original](https://adaway.org/hosts.txt) |
-| [Peter Lowe's Ad and tracking server list](https://pgl.yoyo.org/adservers/) | 3,576 | [peter-lowe.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/peter-lowe.txt) | [Original](https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext) |
+| [Peter Lowe's Ad and tracking server list](https://pgl.yoyo.org/adservers/) | 3,578 | [peter-lowe.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/peter-lowe.txt) | [Original](https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext) |
 | [EasyList (Firebog Pi-hole-Format)](https://firebog.net) | 51,631 | [firebog-easylist.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/firebog-easylist.txt) | [Original](https://v.firebog.net/hosts/Easylist.txt) |
 | [Admiral anti-adblock (Firebog)](https://firebog.net) | 1,653 | [firebog-admiral.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/firebog-admiral.txt) | [Original](https://v.firebog.net/hosts/Admiral.txt) |
 | [Fabrice Prigent – Ads (Firebog)](https://firebog.net) | 4,269 | [firebog-prigent-ads.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/firebog-prigent-ads.txt) | [Original](https://v.firebog.net/hosts/Prigent-Ads.txt) |
@@ -49,10 +49,10 @@ Werbe-Server, Ad-Networks, Pop-ups, mobile Werbung
 | [MVPS HOSTS](https://winhelp2002.mvps.org) | 8,730 | [mvps.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/mvps.txt) | [Original](https://winhelp2002.mvps.org/hosts.txt) |
 | [AdGuard Mobile Ads (r-a-y)](https://github.com/r-a-y/mobile-hosts) | 909 | [adguard-mobile-ads.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/adguard-mobile-ads.txt) | [Original](https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileAds.txt) |
 | [Lightswitch05 Ads & Tracking Extended](https://github.com/lightswitch05/hosts) | 429,282 | [developerdan-ads-tracking.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/developerdan-ads-tracking.txt) | [Original](https://www.github.developerdan.com/hosts/lists/ads-and-tracking-extended.txt) |
-| [ShadowWhisperer Ads](https://github.com/ShadowWhisperer/BlockLists) | 30,288 | [shadowwhisperer-ads.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/shadowwhisperer-ads.txt) | [Original](https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Ads) |
+| [ShadowWhisperer Ads](https://github.com/ShadowWhisperer/BlockLists) | 31,624 | [shadowwhisperer-ads.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/shadowwhisperer-ads.txt) | [Original](https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Ads) |
 | [Dandelion Sprout Game Console Adblock List](https://github.com/DandelionSprout/adfilt) | 16 | [game-console-adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/game-console-adblock.txt) | [Original](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/GameConsoleAdblockList.txt) |
-| [HaGeZi Pop-Up Ads](https://github.com/hagezi/dns-blocklists) | 71,806 | [hagezi-popupads.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/hagezi-popupads.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/popupads.txt) |
-| [Disconnect.me Ads](https://disconnect.me) | 2,700 | [disconnect-ads.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/disconnect-ads.txt) | [Original](https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt) |
+| [HaGeZi Pop-Up Ads](https://github.com/hagezi/dns-blocklists) | 69,932 | [hagezi-popupads.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/hagezi-popupads.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/popupads.txt) |
+| [Disconnect.me Ads](https://disconnect.me) | 2,699 | [disconnect-ads.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/disconnect-ads.txt) | [Original](https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt) |
 | [The Block List Project – Ads](https://github.com/blocklistproject/Lists) | 235,897 | [blocklistproject-ads.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/blocklistproject-ads.txt) | [Original](https://blocklistproject.github.io/Lists/ads.txt) |
 | [GoodbyeAds](https://github.com/jerryn70/GoodbyeAds) | 277,774 | [goodbyeads.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/ads/goodbyeads.txt) | [Original](https://raw.githubusercontent.com/jerryn70/GoodbyeAds/master/Hosts/GoodbyeAds.txt) |
 
@@ -64,13 +64,13 @@ Tracker, Analytics, Session-Replay, Geräte-/Betriebssystem-Telemetrie
 |---|---:|---|---|
 | [EasyPrivacy (Firebog)](https://firebog.net) | 43,263 | [firebog-easyprivacy.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/firebog-easyprivacy.txt) | [Original](https://v.firebog.net/hosts/Easyprivacy.txt) |
 | [FadeMind add.2o7Net](https://github.com/FadeMind/hosts.extras) | 2,030 | [fademind-2o7net.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/fademind-2o7net.txt) | [Original](https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.2o7Net/hosts) |
-| [Frogeye First-Party Trackers](https://hostfiles.frogeye.fr) | 15,108 | [frogeye-firstparty.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/frogeye-firstparty.txt) | [Original](https://hostfiles.frogeye.fr/firstparty-trackers-hosts.txt) |
+| [Frogeye First-Party Trackers](https://hostfiles.frogeye.fr) | 15,159 | [frogeye-firstparty.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/frogeye-firstparty.txt) | [Original](https://hostfiles.frogeye.fr/firstparty-trackers-hosts.txt) |
 | [WindowsSpyBlocker – spy](https://github.com/crazy-max/WindowsSpyBlocker) | 347 | [windowsspyblocker.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/windowsspyblocker.txt) | [Original](https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/spy.txt) |
 | [Perflyst SmartTV](https://github.com/Perflyst/PiHoleBlocklist) | 498 | [perflyst-smarttv.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/perflyst-smarttv.txt) | [Original](https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV.txt) |
 | [Perflyst Android Tracking](https://github.com/Perflyst/PiHoleBlocklist) | 80 | [perflyst-android.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/perflyst-android.txt) | [Original](https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/android-tracking.txt) |
 | [Perflyst Amazon Fire TV](https://github.com/Perflyst/PiHoleBlocklist) | 16 | [perflyst-firetv.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/perflyst-firetv.txt) | [Original](https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/AmazonFireTV.txt) |
 | [Perflyst Session Replay](https://github.com/Perflyst/PiHoleBlocklist) | 24 | [perflyst-sessionreplay.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/perflyst-sessionreplay.txt) | [Original](https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SessionReplay.txt) |
-| [ShadowWhisperer Tracking](https://github.com/ShadowWhisperer/BlockLists) | 134,489 | [shadowwhisperer-tracking.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/shadowwhisperer-tracking.txt) | [Original](https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking) |
+| [ShadowWhisperer Tracking](https://github.com/ShadowWhisperer/BlockLists) | 134,543 | [shadowwhisperer-tracking.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/shadowwhisperer-tracking.txt) | [Original](https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking) |
 | [Disconnect.me Tracking](https://disconnect.me) | 34 | [disconnect-tracking.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/disconnect-tracking.txt) | [Original](https://s3.amazonaws.com/lists.disconnect.me/simple_tracking.txt) |
 | [Lightswitch05 Tracking Aggressive](https://github.com/lightswitch05/hosts) | 171,820 | [developerdan-tracking-aggressive.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/developerdan-tracking-aggressive.txt) | [Original](https://www.github.developerdan.com/hosts/lists/tracking-aggressive-extended.txt) |
 | [The Block List Project – Tracking](https://github.com/blocklistproject/Lists) | 143,876 | [blocklistproject-tracking.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/blocklistproject-tracking.txt) | [Original](https://blocklistproject.github.io/Lists/tracking.txt) |
@@ -85,7 +85,7 @@ Tracker, Analytics, Session-Replay, Geräte-/Betriebssystem-Telemetrie
 | [HaGeZi Native Tracker – TikTok](https://github.com/hagezi/dns-blocklists) | 547 | [hagezi-native-tiktok.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/hagezi-native-tiktok.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.tiktok.txt) |
 | [HaGeZi Native Tracker – Roku](https://github.com/hagezi/dns-blocklists) | 61 | [hagezi-native-roku.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/hagezi-native-roku.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.roku.txt) |
 | [HaGeZi Native Tracker – Vivo](https://github.com/hagezi/dns-blocklists) | 305 | [hagezi-native-vivo.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/hagezi-native-vivo.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.vivo.txt) |
-| [HaGeZi Native Tracker – OPPO/Realme](https://github.com/hagezi/dns-blocklists) | 535 | [hagezi-native-oppo-realme.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/hagezi-native-oppo-realme.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.oppo-realme.txt) |
+| [HaGeZi Native Tracker – OPPO/Realme](https://github.com/hagezi/dns-blocklists) | 514 | [hagezi-native-oppo-realme.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/tracking/hagezi-native-oppo-realme.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.oppo-realme.txt) |
 
 ### Malware & Threat Intelligence
 
@@ -93,15 +93,15 @@ Malware-Verteilung, C2-Server, Ransomware, Stalkerware, Malvertising
 
 | Quelle | Domains | Download | Original |
 |---|---:|---|---|
-| [malware-filter URLhaus Filter](https://gitlab.com/malware-filter/urlhaus-filter) | 2,387 | [urlhaus-filter.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/malware/urlhaus-filter.txt) | [Original](https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-hosts.txt) |
-| [HaGeZi Threat Intelligence Feeds](https://github.com/hagezi/dns-blocklists) | 874,575 | [hagezi-tif.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/malware/hagezi-tif.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif.txt) |
+| [malware-filter URLhaus Filter](https://gitlab.com/malware-filter/urlhaus-filter) | 2,469 | [urlhaus-filter.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/malware/urlhaus-filter.txt) | [Original](https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-hosts.txt) |
+| [HaGeZi Threat Intelligence Feeds](https://github.com/hagezi/dns-blocklists) | 821,089 | [hagezi-tif.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/malware/hagezi-tif.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif.txt) |
 | [Dandelion Sprout Anti-Malware List](https://github.com/DandelionSprout/adfilt) | 11,686 | [dandelion-antimalware.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/malware/dandelion-antimalware.txt) | [Original](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareHosts.txt) |
 | [Fabrice Prigent – Malware (Firebog)](https://firebog.net) | 239,641 | [firebog-prigent-malware.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/malware/firebog-prigent-malware.txt) | [Original](https://v.firebog.net/hosts/Prigent-Malware.txt) |
 | [RPiList Malware (Firebog)](https://firebog.net) | 761,609 | [firebog-rpilist-malware.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/malware/firebog-rpilist-malware.txt) | [Original](https://v.firebog.net/hosts/RPiList-Malware.txt) |
 | [FadeMind add.Risk](https://github.com/FadeMind/hosts.extras) | 2,189 | [fademind-risk.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/malware/fademind-risk.txt) | [Original](https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Risk/hosts) |
-| [Disconnect.me Malvertising](https://disconnect.me) | 2,735 | [disconnect-malvertising.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/malware/disconnect-malvertising.txt) | [Original](https://s3.amazonaws.com/lists.disconnect.me/simple_malvertising.txt) |
+| [Disconnect.me Malvertising](https://disconnect.me) | 2,734 | [disconnect-malvertising.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/malware/disconnect-malvertising.txt) | [Original](https://s3.amazonaws.com/lists.disconnect.me/simple_malvertising.txt) |
 | [Echap Stalkerware Indicators](https://github.com/AssoEchap/stalkerware-indicators) | 929 | [stalkerware.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/malware/stalkerware.txt) | [Original](https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts) |
-| [ShadowWhisperer Malware](https://github.com/ShadowWhisperer/BlockLists) | 29,600 | [shadowwhisperer-malware.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/malware/shadowwhisperer-malware.txt) | [Original](https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Malware) |
+| [ShadowWhisperer Malware](https://github.com/ShadowWhisperer/BlockLists) | 27,234 | [shadowwhisperer-malware.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/malware/shadowwhisperer-malware.txt) | [Original](https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Malware) |
 | [The Block List Project – Malware](https://github.com/blocklistproject/Lists) | 2,655,820 | [blocklistproject-malware.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/malware/blocklistproject-malware.txt) | [Original](https://blocklistproject.github.io/Lists/malware.txt) |
 | [The Block List Project – Ransomware](https://github.com/blocklistproject/Lists) | 1,904 | [blocklistproject-ransomware.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/malware/blocklistproject-ransomware.txt) | [Original](https://blocklistproject.github.io/Lists/ransomware.txt) |
 | [The Block List Project – Abuse](https://github.com/blocklistproject/Lists) | 435,106 | [blocklistproject-abuse.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/malware/blocklistproject-abuse.txt) | [Original](https://blocklistproject.github.io/Lists/abuse.txt) |
@@ -112,9 +112,9 @@ Phishing-Seiten und Credential-Harvesting
 
 | Quelle | Domains | Download | Original |
 |---|---:|---|---|
-| [malware-filter Phishing Filter](https://gitlab.com/malware-filter/phishing-filter) | 16,036 | [phishing-filter.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/phishing/phishing-filter.txt) | [Original](https://malware-filter.gitlab.io/malware-filter/phishing-filter-hosts.txt) |
-| [Phishing.Database – aktive Domains](https://github.com/mitchellkrogza/Phishing.Database) | 386,608 | [phishing-database-active.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/phishing/phishing-database-active.txt) | [Original](https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt) |
-| [OpenPhish Community Feed](https://openphish.com) | 290 | [openphish.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/phishing/openphish.txt) | [Original](https://openphish.com/feed.txt) |
+| [malware-filter Phishing Filter](https://gitlab.com/malware-filter/phishing-filter) | 15,935 | [phishing-filter.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/phishing/phishing-filter.txt) | [Original](https://malware-filter.gitlab.io/malware-filter/phishing-filter-hosts.txt) |
+| [Phishing.Database – aktive Domains](https://github.com/mitchellkrogza/Phishing.Database) | 387,674 | [phishing-database-active.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/phishing/phishing-database-active.txt) | [Original](https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt) |
+| [OpenPhish Community Feed](https://openphish.com) | 285 | [openphish.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/phishing/openphish.txt) | [Original](https://openphish.com/feed.txt) |
 | [RPiList Phishing (Firebog)](https://firebog.net) | 153,858 | [firebog-rpilist-phishing.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/phishing/firebog-rpilist-phishing.txt) | [Original](https://v.firebog.net/hosts/RPiList-Phishing.txt) |
 | [The Block List Project – Phishing](https://github.com/blocklistproject/Lists) | 190,193 | [blocklistproject-phishing.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/phishing/blocklistproject-phishing.txt) | [Original](https://blocklistproject.github.io/Lists/phishing.txt) |
 
@@ -124,11 +124,11 @@ Fake-Shops, Betrugsseiten, Spam, Redirect-Fallen
 
 | Quelle | Domains | Download | Original |
 |---|---:|---|---|
-| [HaGeZi Fake (Fake-Shops, Scam)](https://github.com/hagezi/dns-blocklists) | 10,536 | [hagezi-fake.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/scam/hagezi-fake.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt) |
+| [HaGeZi Fake (Fake-Shops, Scam)](https://github.com/hagezi/dns-blocklists) | 10,106 | [hagezi-fake.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/scam/hagezi-fake.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt) |
 | [Spam404](https://github.com/Spam404/lists) | 8,140 | [spam404.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/scam/spam404.txt) | [Original](https://raw.githubusercontent.com/Spam404/lists/master/main-blacklist.txt) |
-| [durablenapkin Scam Blocklist](https://github.com/durablenapkin/scamblocklist) | 2,189 | [durablenapkin-scam.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/scam/durablenapkin-scam.txt) | [Original](https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt) |
+| [durablenapkin Scam Blocklist](https://github.com/durablenapkin/scamblocklist) | 2,178 | [durablenapkin-scam.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/scam/durablenapkin-scam.txt) | [Original](https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt) |
 | [jarelllama Scam Blocklist](https://github.com/jarelllama/Scam-Blocklist) | 468,729 | [jarelllama-scam.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/scam/jarelllama-scam.txt) | [Original](https://raw.githubusercontent.com/jarelllama/Scam-Blocklist/main/lists/wildcard_domains/scams.txt) |
-| [ShadowWhisperer Scam](https://github.com/ShadowWhisperer/BlockLists) | 6,185 | [shadowwhisperer-scam.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/scam/shadowwhisperer-scam.txt) | [Original](https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Scam) |
+| [ShadowWhisperer Scam](https://github.com/ShadowWhisperer/BlockLists) | 6,186 | [shadowwhisperer-scam.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/scam/shadowwhisperer-scam.txt) | [Original](https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Scam) |
 | [The Block List Project – Scam](https://github.com/blocklistproject/Lists) | 8,527 | [blocklistproject-scam.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/scam/blocklistproject-scam.txt) | [Original](https://blocklistproject.github.io/Lists/scam.txt) |
 | [The Block List Project – Fraud](https://github.com/blocklistproject/Lists) | 285,200 | [blocklistproject-fraud.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/scam/blocklistproject-fraud.txt) | [Original](https://blocklistproject.github.io/Lists/fraud.txt) |
 | [The Block List Project – Redirect](https://github.com/blocklistproject/Lists) | 108,685 | [blocklistproject-redirect.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/scam/blocklistproject-redirect.txt) | [Original](https://blocklistproject.github.io/Lists/redirect.txt) |
@@ -149,12 +149,12 @@ Pornografie und NSFW-Inhalte
 
 | Quelle | Domains | Download | Original |
 |---|---:|---|---|
-| [HaGeZi NSFW](https://github.com/hagezi/dns-blocklists) | 103,487 | [hagezi-nsfw.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/adult/hagezi-nsfw.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/nsfw.txt) |
-| [OISD NSFW](https://oisd.nl) | 440,735 | [oisd-nsfw.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/adult/oisd-nsfw.txt) | [Original](https://nsfw.oisd.nl/domainswild) |
+| [HaGeZi NSFW](https://github.com/hagezi/dns-blocklists) | 103,134 | [hagezi-nsfw.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/adult/hagezi-nsfw.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/nsfw.txt) |
+| [OISD NSFW](https://oisd.nl) | 446,989 | [oisd-nsfw.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/adult/oisd-nsfw.txt) | [Original](https://nsfw.oisd.nl/domainswild) |
 | [Sinfonietta pornography-hosts](https://github.com/Sinfonietta/hostfiles) | 61,158 | [sinfonietta-porn.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/adult/sinfonietta-porn.txt) | [Original](https://raw.githubusercontent.com/Sinfonietta/hostfiles/master/pornography-hosts) |
 | [StevenBlack Extension – Porn](https://github.com/StevenBlack/hosts) | 76,814 | [stevenblack-porn.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/adult/stevenblack-porn.txt) | [Original](https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/porn-only/hosts) |
 | [chadmayfield Porn Top 1M](https://github.com/chadmayfield/my-pihole-blocklists) | 11,868 | [chadmayfield-porn.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/adult/chadmayfield-porn.txt) | [Original](https://raw.githubusercontent.com/chadmayfield/my-pihole-blocklists/master/lists/pi_blocklist_porn_top1m.list) |
-| [ShadowWhisperer Adult](https://github.com/ShadowWhisperer/BlockLists) | 216,272 | [shadowwhisperer-adult.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/adult/shadowwhisperer-adult.txt) | [Original](https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Adult) |
+| [ShadowWhisperer Adult](https://github.com/ShadowWhisperer/BlockLists) | 216,983 | [shadowwhisperer-adult.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/adult/shadowwhisperer-adult.txt) | [Original](https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Adult) |
 | [The Block List Project – Porn](https://github.com/blocklistproject/Lists) | 953,393 | [blocklistproject-porn.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/adult/blocklistproject-porn.txt) | [Original](https://blocklistproject.github.io/Lists/porn.txt) |
 
 ### Glücksspiel
@@ -163,7 +163,7 @@ Online-Casinos, Sportwetten, Glücksspiel
 
 | Quelle | Domains | Download | Original |
 |---|---:|---|---|
-| [HaGeZi Gambling](https://github.com/hagezi/dns-blocklists) | 696,418 | [hagezi-gambling.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/gambling/hagezi-gambling.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/gambling.txt) |
+| [HaGeZi Gambling](https://github.com/hagezi/dns-blocklists) | 695,546 | [hagezi-gambling.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/gambling/hagezi-gambling.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/gambling.txt) |
 | [Sinfonietta gambling-hosts](https://github.com/Sinfonietta/hostfiles) | 2,690 | [sinfonietta-gambling.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/gambling/sinfonietta-gambling.txt) | [Original](https://raw.githubusercontent.com/Sinfonietta/hostfiles/master/gambling-hosts) |
 | [StevenBlack Extension – Gambling](https://github.com/StevenBlack/hosts) | 6,744 | [stevenblack-gambling.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/gambling/stevenblack-gambling.txt) | [Original](https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/gambling-only/hosts) |
 | [The Block List Project – Gambling](https://github.com/blocklistproject/Lists) | 342,623 | [blocklistproject-gambling.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/gambling/blocklistproject-gambling.txt) | [Original](https://blocklistproject.github.io/Lists/gambling.txt) |
@@ -195,7 +195,7 @@ Warez-, Streaming- und Torrent-Seiten
 
 | Quelle | Domains | Download | Original |
 |---|---:|---|---|
-| [HaGeZi Anti-Piracy](https://github.com/hagezi/dns-blocklists) | 63,715 | [hagezi-anti-piracy.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/piracy/hagezi-anti-piracy.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/anti.piracy.txt) |
+| [HaGeZi Anti-Piracy](https://github.com/hagezi/dns-blocklists) | 61,655 | [hagezi-anti-piracy.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/piracy/hagezi-anti-piracy.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/anti.piracy.txt) |
 | [The Block List Project – Piracy](https://github.com/blocklistproject/Lists) | 2,154 | [blocklistproject-piracy.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/piracy/blocklistproject-piracy.txt) | [Original](https://blocklistproject.github.io/Lists/piracy.txt) |
 | [The Block List Project – Torrent](https://github.com/blocklistproject/Lists) | 2,620 | [blocklistproject-torrent.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/piracy/blocklistproject-torrent.txt) | [Original](https://blocklistproject.github.io/Lists/torrent.txt) |
 
@@ -205,8 +205,8 @@ Verhindert das Umgehen des DNS-Filters über DoH-Resolver, VPNs, Proxies
 
 | Quelle | Domains | Download | Original |
 |---|---:|---|---|
-| [HaGeZi DoH/VPN/TOR/Proxy Bypass](https://github.com/hagezi/dns-blocklists) | 16,403 | [hagezi-doh-vpn-proxy.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/bypass/hagezi-doh-vpn-proxy.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt) |
-| [HaGeZi Encrypted DNS Servers](https://github.com/hagezi/dns-blocklists) | 3,630 | [hagezi-doh.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/bypass/hagezi-doh.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh.txt) |
+| [HaGeZi DoH/VPN/TOR/Proxy Bypass](https://github.com/hagezi/dns-blocklists) | 15,801 | [hagezi-doh-vpn-proxy.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/bypass/hagezi-doh-vpn-proxy.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt) |
+| [HaGeZi Encrypted DNS Servers](https://github.com/hagezi/dns-blocklists) | 3,591 | [hagezi-doh.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/bypass/hagezi-doh.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh.txt) |
 | [dibdot DoH Domains](https://github.com/dibdot/DoH-IP-blocklists) | 1,411 | [dibdot-doh.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/bypass/dibdot-doh.txt) | [Original](https://raw.githubusercontent.com/dibdot/DoH-IP-blocklists/master/doh-domains.txt) |
 
 ### All-in-One
@@ -216,10 +216,10 @@ Große kuratierte Kombi-Listen (Werbung + Tracking + Malware)
 | Quelle | Domains | Download | Original |
 |---|---:|---|---|
 | [StevenBlack Unified Hosts](https://github.com/StevenBlack/hosts) | 80,607 | [stevenblack-unified.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/multi/stevenblack-unified.txt) | [Original](https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts) |
-| [OISD Big](https://oisd.nl) | 213,642 | [oisd-big.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/multi/oisd-big.txt) | [Original](https://big.oisd.nl/domainswild) |
-| [HaGeZi Multi PRO](https://github.com/hagezi/dns-blocklists) | 234,808 | [hagezi-pro.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/multi/hagezi-pro.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.txt) |
-| [HaGeZi Multi ULTIMATE](https://github.com/hagezi/dns-blocklists) | 278,478 | [hagezi-ultimate.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/multi/hagezi-ultimate.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/ultimate.txt) |
-| [hBlock](https://github.com/hectorm/hblock) | 495,385 | [hblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/multi/hblock.txt) | [Original](https://hblock.molinero.dev/hosts_domains.txt) |
+| [OISD Big](https://oisd.nl) | 216,997 | [oisd-big.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/multi/oisd-big.txt) | [Original](https://big.oisd.nl/domainswild) |
+| [HaGeZi Multi PRO](https://github.com/hagezi/dns-blocklists) | 230,861 | [hagezi-pro.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/multi/hagezi-pro.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.txt) |
+| [HaGeZi Multi ULTIMATE](https://github.com/hagezi/dns-blocklists) | 271,967 | [hagezi-ultimate.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/multi/hagezi-ultimate.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/ultimate.txt) |
+| [hBlock](https://github.com/hectorm/hblock) | 500,675 | [hblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/multi/hblock.txt) | [Original](https://hblock.molinero.dev/hosts_domains.txt) |
 
 ---
 

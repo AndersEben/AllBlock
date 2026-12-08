@@ -1,7 +1,7 @@
 # Title: AllBlock – Disconnect.me Ads
 # Description: Werbung – normalisierte Kopie von https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt
-# Last modified: 2026-12-05 17:37 UTC
-# Entries: 2700
+# Last modified: 2026-12-08 17:31 UTC
+# Entries: 2699
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt
@@ -1044,7 +1044,6 @@ b.engadget.com
 b4psads.com
 ba.afl.rakuten.co.jp
 babs.tv2.dk
-backbeatmedia.com
 banik.redigy.cz
 banner-exchange-24.de
 banner.ad.nu

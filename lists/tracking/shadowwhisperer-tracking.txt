@@ -1,7 +1,7 @@
 # Title: AllBlock – ShadowWhisperer Tracking
 # Description: Tracking & Telemetrie – normalisierte Kopie von https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking
-# Last modified: 2026-12-05 17:37 UTC
-# Entries: 134489
+# Last modified: 2026-12-08 17:31 UTC
+# Entries: 134543
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking
@@ -85,6 +85,7 @@
 1617381779.rsc.cdn77.org
 1627869405.syou.store
 168-75-129-171_s-23-193-200-23_ts-1795453801-clienttons-s.akamaihd.net
+168-75-129-171_s-23-193-200-23_ts-1796484043-clienttons-s.akamaihd.net
 1683442641.babossa-bbq.de
 1698040364.her.one
 16i6nuuc2ej.koelewijn.nl
@@ -377,6 +378,7 @@
 3p-udc.yahoo.com
 3radical.com
 3s.sreanalyze.com
+3tt0xhv5u7.execute-api.us-east-1.amazonaws.com
 3vr.com
 3wn3w3skxpym.round.t3.gg
 3wny2.fietsenwinkel.nl
@@ -3612,6 +3614,7 @@ adwebtrck24.com
 adwmglgr.kitlocker.com
 adwstats.com
 adwyze.com
+adx-open-service.youku.com
 adx.red
 adxadtracker.com
 adxpose.com
@@ -3684,6 +3687,7 @@ affanalytics.com
 affectv.com
 affi.valuetake.com
 afficv.lettuce.co.jp
+affijet.com
 affilate.hh.ru
 affilbox.mironet.cz
 affiliate.campus-vegan-masterclass.de
@@ -4873,6 +4877,7 @@ analyticbridge.datasciencecentral.com
 analyticcdn.globalmailer.com
 analyticcdn.pc161021.com
 analyticcdn.pc20160301.com
+analyticharbor.com
 analyticlaw.com
 analytico-academy.co
 analytico.ca
@@ -7578,6 +7583,7 @@ analytics.cortlandhardwood.com
 analytics.corusent.com
 analytics.corvusengineering.com
 analytics.coscience.nl
+analytics.cosfuck.com
 analytics.cosine.club
 analytics.cosmicstack.org
 analytics.cosmino.de
@@ -18447,6 +18453,7 @@ api-dc2-prod-06.cyou
 api-dc2-prod-08.cyou
 api-dc2-prod-09.cyou
 api-diagmon.samsungdm.com
+api-diagnostics.revenuecat.com
 api-erica.pannon.hu
 api-eu.trustyou.com
 api-exp.dfs.uk
@@ -20561,6 +20568,7 @@ axxybl.babymall.com.tr
 aycs.musonet.cloud
 ayfufj.almacenesbrissa.com.co
 ayo.arredoitaliano.it
+ayotrk.com
 aytm.com
 ayvcb7trk.com
 ayypep.travelking.cz
@@ -20899,6 +20907,7 @@ bb.rushbrush.com
 bb3bjtrk.com
 bbbb.metabafit.com
 bbc-reporting-api.app
+bbcwebhosting.com
 bbdhvd.mazzolari-milano.com
 bbelements.com
 bbfi6qtrk.com
@@ -21159,6 +21168,9 @@ bemob.com
 bemobtracks.com
 benchmarkanalytics.com
 benchmarkonline.app
+benchmarks.cdn-b.compute-pipe.com
+benchmarks.cdn-c.compute-pipe.com
+benchmarks.cdn.compute-pipe.com
 beneath.co.in
 beneficialbeef.com
 benefiio.com
@@ -21243,6 +21255,7 @@ bf.closers.io
 bf3jdsk2d.com
 bf84idkj.com
 bfa.bauerfeind.at
+bfast.com
 bfbna.charleskeith.com
 bfdnk.aroma360.pl
 bffc-analytics.invotra.com
@@ -22246,7 +22259,6 @@ bs.bienestar100.com
 bs.yandex.ru
 bsbho.randco.com
 bsd.brandschutzdozenten.de
-bsg.brave.com
 bsgnw.astoria-activewear.com
 bshlk.boutiquebb.co
 bshntrk.com
@@ -23575,6 +23587,7 @@ cdn-go.cn
 cdn-ln.ozk.com
 cdn-lntmps.mintmobile.com
 cdn-lntmps.ultramobile.com
+cdn-metric.com
 cdn-mktg.prettylittlething.com
 cdn-net.com
 cdn-pinzweb-at.b-cdn.net
@@ -24463,6 +24476,7 @@ click.realestateplatform.com
 click.reclips.ai
 click.redditmail.com
 click.resourcesforclients.net
+click.revsharecash.com
 click.royalalbatross.sg
 click.ru
 click.sparkpost.safetystore.mx
@@ -24543,6 +24557,7 @@ clicks.wi.onedatascan.com
 clicks9.com
 clickshop.misstomrsbox.com
 clickspree.com
+clickstack-prod-ingest.format.com
 clickstream-prd.massmutual.com
 clickstream.events
 clickstrm.wf.com
@@ -25796,6 +25811,7 @@ collector.xhwe.life
 collector.xhxchange.life
 collector.xhzone.live
 collector.xhzone.today
+collector.yahoo.net
 collector.zum.com
 collector1.afreecatv.com
 collectorapi.com
@@ -35936,6 +35952,7 @@ effectivemeasure.com
 effectivemeasure.net
 effervescentvista.com
 efficaciouscactus.com
+efficientflow.net
 effirst.com
 effulgenttempest.com
 efgnv3trk.com
@@ -36990,6 +37007,7 @@ events.anadey.fr
 events.animecix.co
 events.anokha-indian.com
 events.api.faire.com
+events.apizones.com
 events.app.lumosity.com
 events.asurion.com
 events.ato.santander.co.uk
@@ -38082,6 +38100,7 @@ fiqaz.yourtmj.com
 fir4trk.com
 fire.grupobipp.com.br
 fire.tribemd.com
+fireanalytics.firestream.to
 firebase.afafb.com
 firebaselogging-pa.googleapis.com
 firebaselogging.googleapis.com
@@ -38551,6 +38570,7 @@ fp.paradisepost.com
 fp.pasadenastarnews.com
 fp.passport.travel
 fp.pilotonline.com
+fp.pipopayment.us
 fp.pottsmerc.com
 fp.premierman.com
 fp.pressandguide.com
@@ -40647,6 +40667,7 @@ gsbsr.cloudninehair.it
 gscounters.eu1.gigya.com
 gscounters.us1.gigya.com
 gseip.hellojupiter.com
+gsght.com
 gshopboard.pl
 gshqeklb.sealosbja.site
 gsi-one.org
@@ -48987,6 +49008,7 @@ k.taxomat.cz
 k.trails.so
 k.truffaut.com
 k.vibe3d.ai
+k.xtslthb.com
 k030.koco.com
 k0mgd8qtw3trk.com
 k0plk23trk.com
@@ -49752,6 +49774,7 @@ l16sh94jd.com
 l1nk.com
 l2.io
 l2026.netfed.de
+l2kimi.com
 l337.njbiz.com
 l37sdh.com
 l3fnstrk.com
@@ -49979,6 +50002,7 @@ leads.euneiz.com
 leads.radioedit.iheart.com
 leadscloud.com
 leadscope.de
+leadsecnow.com
 leadsflo.co
 leadshook.io
 leadsmart24.pl
@@ -57894,6 +57918,7 @@ logstashpro-a.akamaihd.net
 logstatis.net
 logtrackback.com
 loguq.com
+logx.optimizely.com
 lohhp.champion.com
 lohrex.livinn.lt
 loiete.com
@@ -59284,6 +59309,7 @@ mastatic.yayoi-kk.co.jp
 master-shopify-tracker.s3.amazonaws.com
 master.dankkume.com
 master.packmasterlegacy.net
+masterstats.com
 masterworks.digital
 mastodon.internalnewsletters.co
 mastodon.thrustcarbon.com
@@ -63385,6 +63411,7 @@ matomo.wirsinddesigner.de
 matomo.wirtschaftsagentur.at
 matomo.wirtschaftspsychologie-leadership.de
 matomo.wisecat.net
+matomo.wist.win
 matomo.withgrips.com
 matomo.wittekindshof.de
 matomo.wittelsbacher-immobilien.de
@@ -64589,6 +64616,7 @@ metrics-k.wbx2.com
 metrics-nds.docgen.nintex.io
 metrics-overstims.atoutforme.ch
 metrics-prod.barclaycardus.com
+metrics-prod.suno.com
 metrics-r.wbx2.com
 metrics-sa.doppiostreams.com
 metrics-sentry.cvshealth.com
@@ -75850,6 +75878,7 @@ pagesense.io
 pagestats.win
 pageview-analytics-worker.support-67d.workers.dev
 pageview.events
+pageviews.tray.com.br
 pagfl.karismahotels.com
 paiaoeleao.anunciojuridico.com.br
 paib4hdk.com
@@ -81368,6 +81397,7 @@ pjmpz.riigiduk.com
 pjplv.crownaffair.com
 pjqrr.agapexoxo.com
 pjrvs.com
+pjstat.com
 pjtmj.miraiclinical.com
 pjvwf.roseanvil.com
 pjzae.hypnoschile.com
@@ -86799,6 +86829,7 @@ s2.zenonclinic.hu
 s20.tiktokcdn.com
 s20.ucoz.net
 s232.theintelligencer.com
+s2837020.t.eloqua.com
 s2l.sendtonews.com
 s2s.astrotowing.ca
 s2s.astrotransport.ca
@@ -88498,6 +88529,7 @@ secretosuccess.truewisemedia.net
 secretsaucepartners.com
 secretspiders.com
 secretturtle.com
+secthatlead.com
 sectsewv.colectivoweb.com
 secu.hagerty.ca
 secu.hagerty.com
@@ -88919,6 +88951,7 @@ securedata.solucious.be
 securedata.unsw.edu.au
 securedatad.com
 securedvisit.com
+secureleadsforever.com
 secureleadsrn.com
 securemetrics.apple.com
 securemetrics.apple.com.cn
@@ -92144,6 +92177,7 @@ sf.susannas-brautmode.de
 sf14g.com
 sf16-short-va.bytedapm.com
 sf16-static.i18n-pglstatp.com
+sf16-telemetry-proxy-oci.tiktokcdn-us.com
 sf19-scmcdn-va.ibytedtos.com
 sf88trk.com
 sf9y1xrb.com
@@ -92229,6 +92263,7 @@ sgryind.direct-fireplaces.com
 sgs.justfit-yoga.com
 sgs.justfit.app
 sgsst.shirtigo.de
+sgstats.com
 sgt.cloakanddaggerlondon.co.uk
 sgt.die-rueckgrat-center.de
 sgt.ensinejogando.com.br
@@ -95576,6 +95611,7 @@ silkysoda.com
 silkysquirrel.com
 sillyscrew.com
 silo.sygnifi.com
+silo60.p7cloud.net
 silva-siho.com
 silverbullet-external-ats.itunes.apple.com
 silverfish.djordjevanjek.com
@@ -112801,6 +112837,7 @@ stat.psychologie.unibas.ch
 stat.ptc-gps.de
 stat.pth-kuljetus.fi
 stat.ptk-svarka.ru
+stat.pubhtml5.com
 stat.pukuvuokraus.fi
 stat.punaviinit.fi
 stat.putiikkiroosa.fi
@@ -115554,6 +115591,7 @@ stats.durand.nl
 stats.durand.tf
 stats.duras.me
 stats.duravit.com
+stats.duskcams.com
 stats.dutchplanespotters.nl
 stats.dutchwow.com
 stats.dvl.org
@@ -119686,6 +119724,7 @@ stats.thegreenvintage.com
 stats.thehackermonkey.com
 stats.thehomeofanime.de
 stats.theke2go.de
+stats.theknotywhole.site
 stats.themania.org
 stats.themazzone.com
 stats.thenetexperts.info
@@ -122001,6 +122040,7 @@ t.adegagaucha.com
 t.adminer.pro
 t.admiravision.es
 t.adsagencyunlocked.com
+t.adultlink.com
 t.advalia.it
 t.advclinical.org
 t.affluent.academy
@@ -124785,6 +124825,7 @@ tidewtrjam.com
 tidymitten.com
 tiedot.avoin.systems
 tif.webjavaskript.net
+tigeoip.com
 tiger.aofinance.com.au
 tiger.melissajclark.ca
 tigershark.hasanahmad.ca
@@ -125875,6 +125916,7 @@ track.congressionaldigest.com
 track.congressionaldigestdebates.com
 track.congressodefelicidade.com.br
 track.consumer.id
+track.contently.com
 track.controlyours.com
 track.copuz.com
 track.coravin.co.uk
@@ -126738,6 +126780,7 @@ trackableresponse.com
 trackabout.com
 trackad.cz
 trackadm.com
+trackadspresent.com
 trackalyzer.com
 trackbee.ai
 trackbiz.pl
@@ -127145,6 +127188,7 @@ tracking.cloudokyo.cloud
 tracking.codepartner.de
 tracking.codesmo.de
 tracking.codin9.de
+tracking.codking.tech
 tracking.coldbloodedmerch.com
 tracking.collisionconf.com
 tracking.color-theories.com
@@ -127737,6 +127781,7 @@ tracking.somibd.com
 tracking.soulanalyse.com
 tracking.sp-software.org
 tracking.squareonegmbh.de
+tracking.srovname.cz
 tracking.st.nu
 tracking.stad-gakusyu.jp
 tracking.starzplay.com
@@ -128097,6 +128142,7 @@ traf.clips4sale.com
 traf.sebservices.net
 trafego.activelife.com.br
 trafego.arcom.com.br
+traffic.adultlink.com
 traffic.av.se
 traffic.brightflair.com
 traffic.capitalbrief.com
@@ -128347,6 +128393,7 @@ tritechinc.com
 tritethunder.com
 triton-analytics.up.railway.app
 triton.cutterstick.com
+trk-architecto.com
 trk.365dagensuccesvol.nl
 trk.619brickell.com
 trk.abcdpdf.com
@@ -128486,6 +128533,7 @@ trkingad.com
 trkio.com
 trkkr.bugatti-media.com
 trkkr.bugatti-newsroom.com
+trklc.petcareclub.com
 trkme.net
 trkn.us
 trkoffline.thedentoza.com
@@ -129109,6 +129157,7 @@ ubptt.bullybeds.com
 ubssn.namesakehome.com
 ubsumw.ifp.es
 ubt-sgp.trip.com
+ubuyanalytics.ubuy.com
 ubyutmey.www.idolcam.com
 ubzdk.opopop.com
 uc.eon.de
@@ -129612,6 +129661,7 @@ umami.fueler.in
 umami.futurearchi.io
 umami.gafner.swiss
 umami.galaxybot.app
+umami.galgamebox.top
 umami.gaohangip.com
 umami.gbsl.website
 umami.gcc.lennons.xyz
@@ -130741,6 +130791,7 @@ vbfydkyx3fum62xpuysq-piji69-0202e0eb6-clientnsv4-s.akamaihd.net
 vbfydkyx3fum62yeonuq-pvshx7-f542053c4-clientnsv4-s.akamaihd.net
 vbfydkyx3fuo22w5iy4a-pnaxhg-7633cadcc-clientnsv4-s.akamaihd.net
 vbfydkyx3fuoo2w5q6iq-pq0o1n-8c8e8a6cb-clientnsv4-s.akamaihd.net
+vbfydkyxyniws2yufpfq-pjf2j7-de8bfc8e5-clientnsv4-s.akamaihd.net
 vbiqz.schutz-shoes.com
 vbjcj.afflictionclothing.com
 vbjnd.postable.com
@@ -131040,6 +131091,7 @@ visitor.collect.oportun.com
 visitor.hear-my-name.de
 visitor.novartisoncology.us
 visitor.pharma.us.novartis.com
+visitor.service.ksearchnet.com
 visitor.wearlila.com
 visitorbadge.io
 visitorcounter.metaweb.id
@@ -131615,6 +131667,7 @@ waitforserver.com
 waitingnumber.com
 waixpa.supriagora.com.br
 wakastats.com
+wake.tech
 wake.tvn.pl
 wakefulcook.com
 walkietalkiereport.teams.microsoft.com
@@ -132894,6 +132947,7 @@ wn.pos.baidu.com
 wn4bhtrk.com
 wnbpr.perfectlens.ca
 wndln.randoreizen.nl
+wo0f-woof.com
 wof-piwik2.desy.de
 wof.wordonfire.org
 wogaa.sg
