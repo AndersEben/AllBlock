@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Native Tracker – Roku
 # Description: Tracking & Telemetrie – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.roku.txt
-# Last modified: 2026-12-08 17:31 UTC
-# Entries: 61
+# Last modified: 2026-12-12 19:31 UTC
+# Entries: 54
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.roku.txt
@@ -9,11 +9,6 @@
 acr.roku.com
 ad-eng.prod.rpay.int.roku.com
 ad-eng.staging.rpay.int.roku.com
-adeng-identity-prod3.bdp.roku.com
-adeng-looker-bi-oneview-prod-1001.bdp.roku.com
-adeng-looker-dev-1001.bdp.roku.com
-adeng-looker-dev-1003.bdp.roku.com
-adi-airflow.bdp.roku.com
 ads-aka-us-east-1.delivery.roku.com
 ads-aka-us-west-2.delivery.roku.com
 ads-cf-us-east-1.delivery.roku.com
@@ -46,13 +41,11 @@ blog-advertising-v2.us-east-1.msc.roku.com
 blog-advertising.msc.roku.com
 cloudservices.roku.com
 customer-feedbacks.web.roku.com
-giga.logs.staging.roku.com
 h4g3z1-native-roku.web.app
 item-tracking.dev.sr.roku.com
-logs.dev.sr.roku.com
 logs.prod.ap.int.roku.com
 logs.roku.com
-logs.sr.roku.com
+logs.staging.roku.com
 pixel.staging.web.roku.com
 pixel.web.roku.com
 ravm-staging.data.roku.com

@@ -1,7 +1,7 @@
 # Title: AllBlock – StevenBlack Extension – Gambling
 # Description: Glücksspiel – normalisierte Kopie von https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/gambling-only/hosts
-# Last modified: 2026-12-08 17:31 UTC
-# Entries: 6744
+# Last modified: 2026-12-12 19:31 UTC
+# Entries: 6753
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/gambling-only/hosts
@@ -1738,6 +1738,7 @@ flemingtonsportsbet.com.au
 flumecasino.com
 fm88.com
 fm88.vip
+fo88.rugby
 folkeautomaten.com
 fonbet.com
 footballpools.com
@@ -2035,6 +2036,7 @@ hit.club
 hit.club-gov.com
 hit1.club
 hit68.net
+hitam8.com
 hitclub.bi
 hitclub.blue
 hitclub.cafe
@@ -2083,6 +2085,8 @@ hrwager.ag
 hubet.com
 hughesbet.com
 hunkybingo.com
+huvip.food
+huvip.surf
 hypedrop.com
 hypercasino.com
 i.b52.club
@@ -3387,6 +3391,7 @@ play.haywin.space
 play.haywin.store
 play.haywin.training
 play.hit.club
+play.huvip.surf
 play.im99.com
 play.iwin.bio
 play.lo88.live
@@ -3550,6 +3555,7 @@ quayso88.com
 quaysogame.com
 queenvegas.com
 quickraiseup.com
+quyquytam8.com
 racebets.com
 racvl.fun
 rajahbet.com
@@ -3805,6 +3811,7 @@ sk.xibet.tax
 sk.xibet.vu
 sk.xibet.wtf
 sk.xibet.you
+sk.zbet.archi
 sk.zbet.ws
 skedina.com
 skinarena.com
@@ -6705,12 +6712,14 @@ yylive.xyz
 z1.zbet.tv
 z1.zbet.ws
 zalomomo.com
+zbet.archi
 zbet.com
 zbet.dev
 zbet.fun
 zbet.me
 zbet.tv
 zbet.ws
+zbetchinhhang.com
 zebrabet.com.au
 zenitbet.com
 zet88.com

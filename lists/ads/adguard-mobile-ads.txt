@@ -1,7 +1,7 @@
 # Title: AllBlock – AdGuard Mobile Ads (r-a-y)
 # Description: Werbung – normalisierte Kopie von https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileAds.txt
-# Last modified: 2026-12-08 17:31 UTC
-# Entries: 909
+# Last modified: 2026-12-12 19:31 UTC
+# Entries: 910
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileAds.txt
@@ -678,6 +678,7 @@ openglass.tv
 opt8.co
 os.scmpacdn.com
 other.appcpi.net
+otidapi.com
 p-behacdn.ksmobile.net
 p1-lm.adukwai.com
 p16-ad.byteoversea.com

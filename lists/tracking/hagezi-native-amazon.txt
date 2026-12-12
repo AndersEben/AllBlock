@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Native Tracker – Amazon
 # Description: Tracking & Telemetrie – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.amazon.txt
-# Last modified: 2026-12-08 17:31 UTC
-# Entries: 381
+# Last modified: 2026-12-12 19:31 UTC
+# Entries: 375
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.amazon.txt
@@ -288,23 +288,17 @@ sponsored-ads-eu.jobs.amazon.co.za
 sponsored-ads-euc-1.amazon-adsystem.com
 sponsored-ads-fe.amazon-adsystem.com
 sponsored-ads-na.amazon-adsystem.com
-sponsored-ads.amazon.ae
 sponsored-ads.amazon.ca
 sponsored-ads.amazon.co.jp
 sponsored-ads.amazon.co.uk
-sponsored-ads.amazon.co.za
 sponsored-ads.amazon.com
 sponsored-ads.amazon.com.au
 sponsored-ads.amazon.com.br
 sponsored-ads.amazon.com.mx
-sponsored-ads.amazon.com.tr
-sponsored-ads.amazon.de
-sponsored-ads.amazon.eg
 sponsored-ads.amazon.es
 sponsored-ads.amazon.fr
 sponsored-ads.amazon.in
 sponsored-ads.amazon.it
-sponsored-ads.amazon.sa
 sponsored-ads.amazon.sg
 sq-tungsten-ts-eu.amazon-adsystem.com
 sq-tungsten-ts-fe.amazon-adsystem.com

@@ -1,7 +1,7 @@
 # Title: AllBlock – Tracking & Telemetrie
 # Description: Tracker, Analytics, Session-Replay, Geräte-/Betriebssystem-Telemetrie
-# Last modified: 2026-12-08 17:31 UTC
-# Entries: 379177
+# Last modified: 2026-12-12 19:31 UTC
+# Entries: 379188
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - EasyPrivacy (Firebog) (https://v.firebog.net/hosts/Easyprivacy.txt)
@@ -7751,6 +7751,7 @@ a5d6f0bf1b763544e0d45fab059c59f4f9198ebd-ios.mobile-sdk-api.intercom.io
 a5laptopengr.qualtrics.com
 a5ostim.duckdns.org
 a6.j3s.duckdns.org
+a6.pinterest.com
 a61cb47c9ca82e808d.duckdns.org
 a64lmglobal.112.2o7.net
 a6689.actonsoftware.com
@@ -12707,6 +12708,7 @@ ads.tiktok.com
 ads.tiktok.in
 ads.tiktok.tv
 ads.tinypass.com
+ads.trafficmanager.net
 ads.tvp.pl
 ads.twitter.com
 ads.us.criteo.com
@@ -35810,6 +35812,7 @@ appdynamics.org
 appdynamics.us
 appdynamicsux.co1.qualtrics.com
 apped.site
+appedge.net
 appelgaard51.duckdns.org
 appelhome.duckdns.org
 appelscha.duckdns.org
@@ -40002,6 +40005,7 @@ azertyumoi.duckdns.org
 azerus.duckdns.org
 azflce.fragrances.bg
 azfld.trykepos.com
+azfun-usw1-pxldtacpt-prd.azurewebsites.net
 azfuryu.duckdns.org
 azg1.emalu-store.com
 azgketamti.duckdns.org
@@ -42325,6 +42329,7 @@ beam.mjhlifesciences.com
 beam.telex.hu
 beam.thepointsguy.com
 beamanalytics.b-cdn.net
+beamimpact.com
 beamimpactlogs.com
 beamincrease.com
 beampulse.com
@@ -43235,6 +43240,7 @@ betterment.qualtrics.com
 bettermetrics.co
 betterprogrammatic.com
 bettersource.com.aum.psdsc2020.ha-sha-nemart-in.duckdns.org
+betterstackdata.com
 bettertargeting.com
 bettertradingsolutions.com
 betterup.gainful.com
@@ -48323,6 +48329,7 @@ brdja.creatorluck.io
 brdosdfmksirtll.duckdns.org
 brdr-lauridsen.duckdns.org
 brdriveonrental.eccocar.com
+brdrm.poshpeanut.com
 brdtest.com
 brdtnet.com
 brdweb.duckdns.org
@@ -48901,6 +48908,7 @@ brvs.com
 brwanacars.eccocar.com
 brwdyojmha.duckdns.org
 brwerental.eccocar.com
+brwskit.com
 brwsrfrm.com
 brx.com
 brxckprqhz.duckdns.org
@@ -58758,6 +58766,7 @@ clarice.streema.com
 clarifyhealth.com
 clarifyverse.com
 clarins.client.janrain.com
+clario.eloquii.com
 clario.swimsuitsforall.com
 clario360.com
 clarioanalytics.com
@@ -96828,7 +96837,6 @@ ecresearch.az1.qualtrics.com
 ecroissant-hass.duckdns.org
 ecrowd01.webtrekk.net
 ecrzm.cusocuts.com
-ecs.nel.measure.office.net.homeonair.net
 ecs.walgreens.com
 ecsello.duckdns.org
 ecserv.subpolygon.duckdns.org
@@ -104035,7 +104043,6 @@ exceldoc.duckdns.org
 excelenceinfo.com
 excellenceleisureescapes.com
 excelmaxtech.comiu.co1.qualtrics.com
-excelonline.nel.measure.office.net.homeonair.net
 excelsior.qualtrics.com
 exceptionless.io
 exceptions-na2.hubspot.com
@@ -106057,6 +106064,7 @@ fdyqre.pormadeonline.com.br
 fdzfaciylb.duckdns.org
 fdzrgyjkwc.duckdns.org
 fdztfrpani.duckdns.org
+fe-monitor.halara.com
 fe-perf-assets.freshworks.com
 fe-static-config.drift.com
 fe.alajarin.duckdns.org
@@ -108786,6 +108794,7 @@ fofghvmdgn.duckdns.org
 fofitwwukn.duckdns.org
 fofo7xd.duckdns.org
 fofofotri.duckdns.org
+fog-external-reporting-entries.fogproject.us
 fog.c0m3d1an.duckdns.org
 fog.gongxiangyun.360.cn
 fog.pixual.co
@@ -114572,6 +114581,7 @@ getsystechone.com
 gettally.com
 getthematic.com
 gettime.r10s.jp
+gettixel.com
 gettoknow.skookum.com
 gettomycloud2.duckdns.org
 gettraff.com
@@ -115163,7 +115173,6 @@ giftplanning.westmont.edu
 giftscom.122.2o7.net
 gifuebolid.duckdns.org
 giga.logs.roku.com
-giga.logs.staging.roku.com
 giga22.duckdns.org
 giga4all.duckdns.org
 giga4k.duckdns.org
@@ -140086,6 +140095,7 @@ hyperdest.com
 hyperdisk.actonservice.com
 hyperdrive666.duckdns.org
 hyperduck.duckdns.org
+hyperdx.io
 hyperfrost.net
 hypergrowth.drift.com
 hyperion-home.duckdns.org
@@ -140316,6 +140326,7 @@ i.poker2u.app
 i.pokerbros.net
 i.pokernews.com
 i.polldaddy.com
+i.poshpeanut.com
 i.prosaweb.duckdns.org
 i.raise.me
 i.resilio.com
@@ -141141,7 +141152,6 @@ identity.ads.roku.com
 identity.browserapps.amazon.de
 identity.cheatmyvegas.com
 identity.nel.measure.office.net.cardano.com
-identity.nel.measure.office.net.intern.schreinereistumpf.de
 identity.netlify.com
 identity.oee-prod.duckdns.org
 identity.prod.platform.ext.mobilityware.com
@@ -153055,6 +153065,7 @@ judgetom.duckdns.org
 judi-home.duckdns.org
 judi-vpn-us.duckdns.org
 judice-htpc.duckdns.org
+judigratis.top
 judithabusufaitdyg.duckdns.org
 judoka.duckdns.org
 judovec.duckdns.org
@@ -155252,6 +155263,7 @@ kg-apt.kgapt.duckdns.org
 kg-info-lgsmartad-com.aws-prd.net
 kg-legacy-analytics.servicebus.windows.net
 kg-logagent-st.kingsgroupgames.com
+kg-rdx2-lgtvsdp-com.aws-prd.net
 kg.ad.lgsmartad.com
 kg.getdtoxed.com
 kg.lgsmartad.com
@@ -170989,6 +171001,7 @@ located-app.anonserver.duckdns.org
 locately.com
 locateskill.com
 location-api.hdhomerun.com
+location-i18n.tiktok.com
 location-i18n.tiktokv.com
 location-ie.tiktokv.eu
 location-live.anonserver.duckdns.org
@@ -170997,7 +171010,6 @@ location-server-useast-1131963147.us-east-1.elb.amazonaws.com
 location-services-measurements.s3-external-1.amazonaws.com
 location-services-prd.tesla.com
 location-sg.tiktokv.com
-location-ttp2.tiktokv.eu
 location-ttp2.tiktokv.us
 location-ttp2.tiktokw.eu
 location-ttp2.tiktokw.us
@@ -171272,7 +171284,6 @@ log-synchrony.gomoxie.solutions
 log-synnex.uk.gomoxie.solutions
 log-tb.isnssdk.com
 log-tb.sgsnssdk.com
-log-tiktok.byteoversea.net
 log-upload-os.hoyolab.com
 log-upload-os.hoyoverse.com
 log-us.vicohome.io
@@ -171599,6 +171610,7 @@ log19-applog-useast1a.tiktokv.com
 log19-applog-useast2a.tiktokv.com
 log19-applog-useast5.us.tiktokv.com
 log19-normal-alisg.tiktokv.com
+log19-normal-alisg.tiktokv.com.www.sterenwifi.com
 log19-normal-no1a.tiktokv.eu
 log19-normal-useast1a.tiktokv.com
 log19-normal-useast2a.tiktokv.com
@@ -171626,10 +171638,6 @@ log22-normal-zr-useast1a.tiktokv.com
 log22-normal-zr.tiktokv.com
 log22-normal.capcutapi.com
 log22-normal.tiktokv.com
-log3-normal-c-alisg.tiktokv.com
-log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com
-log3-normal-c-useast1a.tiktokv.com
-log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com
 log3.radiko.jp
 log30.makeshop.co.kr
 log31-normal-alisg.tiktokv.com
@@ -171960,6 +171968,7 @@ logs.sa-east-1.amazonaws.com
 logs.spilgames.com
 logs.spyhuman.com
 logs.sr.roku.com
+logs.staging.roku.com
 logs.surnateum.com
 logs.surveygizmo.com
 logs.theccaa.com
@@ -174337,7 +174346,6 @@ m33how.duckdns.org
 m344ybg8-android.mobile-sdk-api.intercom.io
 m344ybg8-ios.mobile-sdk-api.intercom.io
 m365cdn.nel.measure.office.net.cardano.com
-m365cdn.nel.measure.office.net.homeonair.net
 m3d1afireviral2022.duckdns.org
 m3ds.subarumetropolitain.com
 m3f.prosaweb.duckdns.org
@@ -181014,6 +181022,7 @@ manumatty.duckdns.org
 manunited.duckdns.org
 manuportal.duckdns.org
 manuportal2.duckdns.org
+manus-analytics.com
 manus-cloud.duckdns.org
 manweb.duckdns.org
 manwlas.duckdns.org
@@ -188176,6 +188185,7 @@ matomo.xiongpeng.top
 matomo.xiongxin.io
 matomo.xitehosting.be
 matomo.xm.vn.ua
+matomo.xn--fjqvcw5t.com
 matomo.xn--rber-loa.services
 matomo.xpertscouncil.com
 matomo.xsshopify.com
@@ -189327,7 +189337,6 @@ mcs-i18n.tiktok.com
 mcs-ie.tiktokw.eu
 mcs-ie2.tiktokw.eu
 mcs-normal-sg.capcutapi.com
-mcs-tiktok.byteoversea.net
 mcs-ttp2.tiktokv.us
 mcs-ttp2.us.tiktok.com
 mcs-v2-boot.capcutapi.com
@@ -190038,6 +190047,8 @@ measure.office.com
 measure.office.com.akamaized.net
 measure.office.net
 measure.office.net.edgesuite.net
+measure.office.net.homeonair.net
+measure.office.net.intern.schreinereistumpf.de
 measure.office365.cn
 measure.orrefors.se
 measure.oway.com
@@ -191170,6 +191181,7 @@ merwol.duckdns.org
 merylfood.duckdns.org
 meryluhuub.duckdns.org
 mes.ergowerken.nl
+mes.newsbreak.com
 mes.previo.cz
 mesa-simulation.timmay54.duckdns.org
 mesa.casaantonio.com
@@ -209432,7 +209444,6 @@ monitor-api-public-pdx.amazon.com
 monitor-api.blackcrow.ai
 monitor-frontend-collector.a.bybit-aws.com
 monitor-s1inap.providesupport.com
-monitor-stsdk.vivoglobal.com
 monitor.agenedia.com
 monitor.alainperez.duckdns.org
 monitor.alenet.duckdns.org
@@ -220628,6 +220639,7 @@ nictreui-com.duckdns.org
 nicwalle.duckdns.org
 nid.barrons.com
 nid.biblegateway.com
+nid.datafw.io
 nid.decider.com
 nid.dreamteamfc.com
 nid.mansionglobal.com
@@ -225134,6 +225146,7 @@ obs.greencolumnblog.com
 obs.jollyoutdoorjogger.com
 obs.protoroundprince.com
 obs.sd4823.spglobal.com
+obs.sd570856.cheq.kellanova.com
 obs.system1onesource.com
 obscenesidewalk.com
 obscure.stomp-nutrition.com
@@ -227624,7 +227637,6 @@ onemarketnetwork.com
 onemorebump.com
 onenet.gakujutsu.com
 onenightnative.duckdns.org
-onenoteonline.nel.measure.office.net.homeonair.net
 onenr.io
 oneoak.duckdns.org
 oneofficedriveoa.duckdns.org
@@ -229903,7 +229915,6 @@ onresearch.com
 onrklpcyhg.duckdns.org
 onrlkpjzir.duckdns.org
 onrptoui.barlife.no
-onrt-stsdk.vivoglobal.com
 ons.duckdns.org
 ons.tickets.com
 onscabalo.duckdns.org
@@ -231117,7 +231128,6 @@ orsmuvow-android.mobile-sdk-api.intercom.io
 orsplc.di.runestone.samsung.com
 orst.qualtrics.com
 orsystem.duckdns.org
-ort-stsdk.vivoglobal.com
 ort.wellsfargo.com
 ortbreeeak.duckdns.org
 ortecadscience.com
@@ -233621,7 +233631,6 @@ partnerboost.com
 partnerdev.classpass.com
 partnerdev.extasy.com
 partnerfeed.itsfogo.com
-partnerfraudevents.trafficmanager.net
 partnerhub-tracker.onrender.com
 partnerhut.com
 partnerize.com
@@ -242445,6 +242454,7 @@ pixelgtm.daianemachado.com
 pixelguild.com
 pixelhere.com
 pixelinstall.xyz
+pixelio.app
 pixellot.tv
 pixelmoonstudio.com
 pixels.afcdn.com
@@ -245427,7 +245437,6 @@ pnqyjbhblh.duckdns.org
 pnrjhsxfkt.duckdns.org
 pnrltdujse.duckdns.org
 pnrpxztkoh.duckdns.org
-pnrt-stsdk.vivoglobal.com
 pnsiva.duckdns.org
 pnsscewoqq.duckdns.org
 pnsst.prinovia.com
@@ -248729,7 +248738,6 @@ prsmtrcks.com
 prstz.eddiebauer.com
 prsvqvddbi.duckdns.org
 prszgsdruc.duckdns.org
-prt-stsdk.vivoglobal.com
 prt.beakzilla.duckdns.org
 prtech.cstaudigl.duckdns.org
 prtg-longri.duckdns.org
@@ -255476,6 +255484,7 @@ recording.360game.360.cn
 recordnetcom.112.2o7.net
 recordonlinecom.112.2o7.net
 recosenselabs.com
+recoup-production.up.railway.app
 recover-instancia103215554.duckdns.org
 recoveredhistories.org
 recovermycart.com
@@ -257092,6 +257101,7 @@ retdsqijnj.duckdns.org
 retdube.net
 retency.com
 retention.ankidecks.com
+retention.com
 retentioneering.com
 retentionscience.com
 reteste.duckdns.org
@@ -279211,6 +279221,7 @@ sli.financebuzz.com
 sli.flipboard.com
 sli.goodreads.com
 sli.greatergood.com
+sli.laurageller.com
 sli.nautil.us
 sli.wlky.com
 slicas42lo.duckdns.org
@@ -289842,7 +289853,6 @@ spn9htwtrk.com
 spnette.duckdns.org
 spngybob.com
 spo.nel.measure.office.net.cardano.com
-spo.nel.measure.office.net.homeonair.net
 spo1.duckdns.org
 spobtfesfr.duckdns.org
 spock.olegtarasov.me
@@ -289879,23 +289889,17 @@ sponsored-ads-eu.jobs.amazon.co.za
 sponsored-ads-euc-1.amazon-adsystem.com
 sponsored-ads-fe.amazon-adsystem.com
 sponsored-ads-na.amazon-adsystem.com
-sponsored-ads.amazon.ae
 sponsored-ads.amazon.ca
 sponsored-ads.amazon.co.jp
 sponsored-ads.amazon.co.uk
-sponsored-ads.amazon.co.za
 sponsored-ads.amazon.com
 sponsored-ads.amazon.com.au
 sponsored-ads.amazon.com.br
 sponsored-ads.amazon.com.mx
-sponsored-ads.amazon.com.tr
-sponsored-ads.amazon.de
-sponsored-ads.amazon.eg
 sponsored-ads.amazon.es
 sponsored-ads.amazon.fr
 sponsored-ads.amazon.in
 sponsored-ads.amazon.it
-sponsored-ads.amazon.sa
 sponsored-ads.amazon.sg
 spontagent.duckdns.org
 spook42.duckdns.org
@@ -316233,6 +316237,7 @@ sv.digitale.com.br
 sv.drapaulasarmento.com.br
 sv.drataianaaraujo.com.br
 sv.duolifewave.ro
+sv.eloquii.com
 sv.eskim.duckdns.org
 sv.fidelity.com
 sv.floralervasdobrasil.com.br
@@ -318185,6 +318190,7 @@ t.habibiny.com
 t.hagebau.de
 t.haha.me
 t.hailstate.com
+t.halara.com
 t.hamptonpirates.com
 t.hattonlabs.com
 t.haven.hn
@@ -321605,7 +321611,6 @@ teamran.duckdns.org
 teams-events-data.trafficmanager.net
 teams.events.data.microsoft.com
 teams.nel.measure.office.net.cardano.com
-teams.nel.measure.office.net.homeonair.net
 teams.vk.com
 teams.yovu.ca
 teamspeak.gonzcid.duckdns.org
@@ -321906,6 +321911,7 @@ telemetry.bydata.com
 telemetry.canva.com
 telemetry.cell-0.ca-central-1.prod.tangerinebox.console.aws.a2z.com
 telemetry.cell-0.us-east-2.prod.tangerinebox.console.aws.a2z.com
+telemetry.cevoid.com
 telemetry.cfraresearch.com
 telemetry.chrobinson.com
 telemetry.cloud.com
@@ -329496,6 +329502,7 @@ track.g6cred.com.br
 track.gabriel-offres.fr
 track.gacorway27.com
 track.gainz.co
+track.galaglp1.com
 track.galiano-zenews.fr
 track.gardeniaherbalshop.com
 track.gariguettes.fr
@@ -330306,6 +330313,7 @@ track.vercapas.com.br
 track.verdadera-conexion.com
 track.verifprofil.site
 track.vertoeducation.org
+track.verve.net
 track.verywellhealth.com
 track.vidroeste.ind.br
 track.visin.ch
@@ -331574,6 +331582,7 @@ tracking.komo.dk
 tracking.komputer.no
 tracking.kpwebben.se
 tracking.kristianstadsbladet.se
+tracking.kroll.com
 tracking.krone.at
 tracking.kubikfoto.de
 tracking.kubota.ca
@@ -342388,6 +342397,7 @@ venohvn.duckdns.org
 venomcra25.duckdns.org
 venomcra3.duckdns.org
 venomousvessel.com
+venon.io
 venon25700.duckdns.org
 venor006.duckdns.org
 venoveli.duckdns.org
@@ -342680,6 +342690,7 @@ verisy.duckdns.org
 veritivcorp.qualtrics.com
 veritone-ce.com
 veritonic.com
+veritonicmetrics.com
 verityanalytics.org
 verityresearchpanel.com
 verityresearchpanel.net
@@ -343030,7 +343041,6 @@ vhqyuyvija.duckdns.org
 vhrbxb.vidaxl.nl
 vhs.videoschangereality.com
 vhs.wwstat.com
-vhs.wwstat.com.ctdns.cn
 vhs.wwstat.com.eo.dnse0.com
 vhs.wwstat.com.eo.unicomcdn.com.cn
 vhscloud.duckdns.org
@@ -347933,6 +347943,7 @@ web-ondesino.duckdns.org
 web-paypalsummary.duckdns.org
 web-perf.booking.com
 web-phising003.duckdns.org
+web-pixel-ingestor.pdqprod.link
 web-resmi-2022.duckdns.org
 web-secure.duckdns.org
 web-security-reports.services.atlassian.com

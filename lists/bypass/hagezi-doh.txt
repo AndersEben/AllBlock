@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Encrypted DNS Servers
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh.txt
-# Last modified: 2026-12-08 17:31 UTC
-# Entries: 3591
+# Last modified: 2026-12-12 19:31 UTC
+# Entries: 3593
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh.txt
@@ -544,7 +544,6 @@ archie-vps.ddns.net
 arcticstorm.ru
 area51.mywire.org
 argus1.jcconnell.com
-aridia.ru
 arm.adblocker.eu.org
 armjp.chungyu.com
 armm.duckdns.org
@@ -716,7 +715,6 @@ crypto.sx
 cryptostorm.is
 cryptroute.com
 cube.neubsi.at
-cubedns.com
 curser.dev
 cvt-ic-us-adns-001.clearviewtechnology.net
 cvt01.dnscry.pt
@@ -1097,6 +1095,7 @@ dns.edc-pws.com
 dns.eddi.net
 dns.edgeburnmedia.com
 dns.edgeworkssystems.ca
+dns.edgy.network
 dns.edison42.dev
 dns.efficientdocuments.com
 dns.ekinao.com
@@ -1575,7 +1574,6 @@ dns.rkjha.com.np
 dns.rl-analytix.de
 dns.roedel.cloud
 dns.rogpurs.com
-dns.romain.tech
 dns.ronc.ru
 dns.rotunneling.net
 dns.rubyfish.cn
@@ -1624,6 +1622,7 @@ dns.sinhrofazotron.de
 dns.skous.dedyn.io
 dns.skrep.eu
 dns.skrep.in
+dns.sktr.com.tr
 dns.skuy.co.id
 dns.sky-plex.com
 dns.sledge.cc
@@ -1898,6 +1897,7 @@ dns5.home-albrecht.com
 dns6.web.id
 dns8.org
 dns9.quad9.net
+dns9999.duckdns.org
 dnsadguard.destaafif.my.id
 dnsbk.wns.watch
 dnsblock.grisumedia.de
@@ -2245,6 +2245,7 @@ familyshield.opendns.com
 fanscloud.net
 faradns.net
 faradns2.net
+farewellkou.click
 fargos2.dns.army
 fauran-dns.duckdns.org
 fdns1.dismail.de
@@ -2599,6 +2600,7 @@ kiv01.dnscry.pt
 kiwifunke.duckdns.org
 kjmserwis.pl
 knight1.de
+ko-18948-tr.xyz
 kokesh.se
 kombaina.com
 komo4ek.ru

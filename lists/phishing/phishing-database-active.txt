@@ -1,7 +1,7 @@
 # Title: AllBlock – Phishing.Database – aktive Domains
 # Description: Phishing – normalisierte Kopie von https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt
-# Last modified: 2026-12-08 17:31 UTC
-# Entries: 387674
+# Last modified: 2026-12-12 19:31 UTC
+# Entries: 387678
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt
@@ -373154,12 +373154,15 @@ sportfiskepryl.voetbalshop.it.com
 sportfiskeprylar-sale.shop
 sportfiskeprylar.finestore-ro.com
 sportfiskeprylar.shop
+sportisimo-store.shop
 sportisimo.annacorinet.sbs
 sportisimo.click
 sportisimo.ddeichmann-de.com
 sportisimo.flyingtiger-dk.shop
 sportisimo.hoferrat.sbs
 sportisimo.iiifinestore-rocccc.sbs
+sportisimo.jyssk.sbs
+sportisimo.jyssk.shop
 sportisimo.manorswiss.sbs
 sportisimo.mrwonderful-esvasfafs.sbs
 sportisimo.outlcsale.com
@@ -373176,6 +373179,7 @@ sportisimooutletssk.shop
 sportisimos-cz.shop
 sportisimoshop.com
 sportisimoskonline.shop
+sportisimostore.shop
 sportisimotop-cz.shop
 sportmovementcentre.com
 sportoutletsonlinesk.com

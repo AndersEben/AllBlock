@@ -1,7 +1,7 @@
 # Title: AllBlock – ShadowWhisperer Tracking
 # Description: Tracking & Telemetrie – normalisierte Kopie von https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking
-# Last modified: 2026-12-08 17:31 UTC
-# Entries: 134543
+# Last modified: 2026-12-12 19:31 UTC
+# Entries: 134577
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking
@@ -1097,6 +1097,7 @@ a483k.badsectorlabs.com
 a4hyd98h.com
 a5.ogt.jp
 a592.lehighvalleylive.com
+a6.pinterest.com
 a6ttl3trk.com
 a7s.kemper.buzz
 a7s.pistrol.com
@@ -19640,6 +19641,7 @@ appdynamics.net
 appdynamics.org
 appdynamics.us
 apped.site
+appedge.net
 appeq.ai
 apperio.com
 appfigures.com
@@ -20581,6 +20583,7 @@ azcpz.ordolife.com
 azdvq.igkhair.com
 azera-s014.com
 azfld.trykepos.com
+azfun-usw1-pxldtacpt-prd.azurewebsites.net
 azgzc.alexjonesbanned.com
 azhmv.francesvalentine.com
 azjik.shophigh.co.uk
@@ -21091,6 +21094,7 @@ beam.bereach.ai
 beam.ecomms.beamconnect.com.au
 beam.lonelyplanet.com
 beam.thepointsguy.com
+beamimpact.com
 beamimpactlogs.com
 beamincrease.com
 beampulse.com
@@ -21231,6 +21235,7 @@ better-replay.com
 better.bettersteps.pl
 betterandfix.com
 bettermetrics.co
+betterstackdata.com
 betterup.gainful.com
 beugel.spandoekgigant.nl
 beugels.badeschuhebedrucken.de
@@ -22175,6 +22180,7 @@ brcbr.trutechtools.com
 brcdn.com
 brcvhf7tf.com
 brdja.creatorluck.io
+brdrm.poshpeanut.com
 breadbalance.com
 breadcrumb.3d-printmaster.de
 breadcrumb.bausinger.de
@@ -22253,6 +22259,7 @@ bruhtrk.com
 bruisebaseball.com
 bruleemedia.com
 brvdn.thornbridgebrewery.co.uk
+brwskit.com
 brwsrfrm.com
 brzzj.mondaine.com
 bs.bienestar100.com
@@ -24363,6 +24370,7 @@ claranet-logger1.dginfra.net
 clarice.streema.com
 clarifyhealth.com
 clarifyverse.com
+clario.eloquii.com
 clario.swimsuitsforall.com
 clario360.com
 clarioanalytics.com
@@ -29112,6 +29120,7 @@ d41.co
 d4csyj5g2a4cg.cloudfront.net
 d4insight.com
 d4u.best4u.nl
+d5yoctgpv4cpx.cloudfront.net
 d6eka7.vandouglashout.com
 d6ju393c5m.hawlik-vitalpilze.de
 d6rak4b14t5gp.cloudfront.net
@@ -37813,6 +37822,7 @@ fdp.arenacanada.ca
 fdv77tcm.bsteuern.com
 fdyellownode580.top
 fdyqre.pormadeonline.com.br
+fe-monitor.halara.com
 fe-perf-assets.freshworks.com
 fe.faisco.cn
 fe.sitedataprocessing.com
@@ -38405,6 +38415,7 @@ focus.exampleconfig.com
 focusmatic.com
 focusvision.com
 foffz.cameraintelligence.com
+fog-external-reporting-entries.fogproject.us
 fogoj33.com
 fogrm.macduggal.com
 fohfaj.grfarm.co.kr
@@ -39883,6 +39894,7 @@ getsyngas-ss.offeroshop.com
 getsystechone.com
 getthematic.com
 gettime.r10s.jp
+gettixel.com
 gettubr.com
 getui.cn
 getui.com
@@ -46238,6 +46250,7 @@ hymjlc.360cashmere.com
 hynjc.spacecampwellness.com
 hyos-trk.mymarky.ai
 hyperdest.com
+hyperdx.io
 hypers.com
 hypers.com.cn
 hypertracker.com
@@ -46303,6 +46316,7 @@ i.justblinds.com
 i.kath.ch
 i.paypal.com
 i.plug.it
+i.poshpeanut.com
 i.resilio.com
 i.ridge.com
 i.seznam.cz
@@ -48893,6 +48907,7 @@ jubilantcanyon.com
 jubilantglimmer.com
 jubilanttempest.com
 jubilantwhisper.com
+judigratis.top
 judypoo.com
 jugrebfi.g-heat.de
 jugvl.transformationprotein.com
@@ -58605,6 +58620,7 @@ manthan.com
 manthansystems.com
 mantis-intelligence.com
 mantra-analytics.com
+manus-analytics.com
 many-eyes.com
 manydest.com
 map-d.com
@@ -63473,6 +63489,7 @@ matomo.xiongpeng.top
 matomo.xiongxin.io
 matomo.xitehosting.be
 matomo.xm.vn.ua
+matomo.xn--fjqvcw5t.com
 matomo.xn--rber-loa.services
 matomo.xpertscouncil.com
 matomo.xsshopify.com
@@ -64065,14 +64082,12 @@ measureadv.com
 measurecaption.com
 measuremap.com
 measuremen.io
-measurement-lab.org
 measurement.caplyta.com
 measurement.infiniti.ca
 measurement.kilamobler.se
 measurement.muuuh.de
 measurement.nissan.ca
 measurementapi.com
-measurementlab.net
 measures.carmehome.com
 measuresgtm.gotorq.com
 meat.midanmarketing.com
@@ -64359,6 +64374,7 @@ meroip.com
 merpm.sokolovelaw.com
 merve.directstoves.com
 mes.ergowerken.nl
+mes.newsbreak.com
 mes.previo.cz
 mesa.casaantonio.com
 meshbio.com
@@ -73806,6 +73822,7 @@ nick.flexed-foods.com
 nicksetup.davidbedrick.com
 nickwerbung.zenmovement.ch
 nid.barrons.com
+nid.datafw.io
 nid.decider.com
 nid.dreamteamfc.com
 nid.mansionglobal.com
@@ -74477,6 +74494,7 @@ obra.obraelucro.com.br
 obra.obramaster.pro
 obs.fishrobotflower.com
 obs.protoroundprince.com
+obs.sd570856.cheq.kellanova.com
 obscenesidewalk.com
 obscure.stomp-nutrition.com
 observability.target.com
@@ -75102,6 +75120,7 @@ onnnn.vievebeauty.com
 onrcx.com
 onresearch.com
 onrptoui.barlife.no
+onsitestats.bluecore.com
 onsolve.com
 onstats.de
 ontajdu3js.com
@@ -81272,6 +81291,7 @@ pixel.marketingcomdigital.com.br
 pixel.marketsformakers.com
 pixel.markusmedia.fi
 pixel.markuswaldl.at
+pixel.marqo-ep.ai
 pixel.mastersoul.com.br
 pixel.maternalab.com
 pixel.mecanicorei.com.br
@@ -81355,6 +81375,7 @@ pixelgtm.daianemachado.com
 pixelguild.com
 pixelhere.com
 pixelinstall.xyz
+pixelio.app
 pixellot.tv
 pixels.afcdn.com
 pixels.dsp.theadtech.com
@@ -84920,6 +84941,7 @@ recordbutter.com
 recorded-email.com
 recorded.learnwithseam.com
 recosenselabs.com
+recoup-production.up.railway.app
 recoveredhistories.org
 recovermycart.com
 recp.mail.salliemae.com
@@ -85333,6 +85355,7 @@ retargettracker.com
 retcode-us-west-1.arms.aliyuncs.com
 retcode.alicdn.com
 retency.com
+retention.com
 retentioneering.com
 retentionscience.com
 retirementliving.actsretirement.org
@@ -95976,6 +95999,7 @@ slg.secretlab.sg
 sli.financebuzz.com
 sli.goodreads.com
 sli.greatergood.com
+sli.laurageller.com
 sli.nautil.us
 sli.wlky.com
 slice.vanilla.futurecdn.net
@@ -121564,6 +121588,7 @@ sv.digitale.com.br
 sv.drapaulasarmento.com.br
 sv.drataianaaraujo.com.br
 sv.duolifewave.ro
+sv.eloquii.com
 sv.fidelity.com
 sv.floralervasdobrasil.com.br
 sv.headspaportugal.pt
@@ -122149,6 +122174,7 @@ t.bruil.nl
 t.brunaebody.com
 t.bselfie.it
 t.bubblegumcasting.com.au
+t.bucky.uwbadgers.com
 t.budgetdogacademy.com
 t.bulldoghandtools.co.uk
 t.businessnettoyage.com
@@ -122360,6 +122386,7 @@ t.guided-marketing.com
 t.gusads.me
 t.habibiny.com
 t.haha.me
+t.halara.com
 t.hattonlabs.com
 t.haven.hn
 t.haw-weiterbildung.de
@@ -124295,6 +124322,7 @@ telemetry.business.githubcopilot.com
 telemetry.canva.com
 telemetry.cell-0.ca-central-1.prod.tangerinebox.console.aws.a2z.com
 telemetry.cell-0.us-east-2.prod.tangerinebox.console.aws.a2z.com
+telemetry.cevoid.com
 telemetry.cfraresearch.com
 telemetry.chrobinson.com
 telemetry.cloud.com
@@ -126097,6 +126125,7 @@ track.futureshop.ca
 track.g6cred.com.br
 track.gacorway27.com
 track.gainz.co
+track.galaglp1.com
 track.gardeniaherbalshop.com
 track.gariguettes.fr
 track.gayatristore.co.uk
@@ -126714,6 +126743,7 @@ track.venturecontrolsestats.com
 track.vercapas.com.br
 track.verdadera-conexion.com
 track.verifprofil.site
+track.verve.net
 track.verywellhealth.com
 track.vidroeste.ind.br
 track.visin.ch
@@ -127487,6 +127517,7 @@ tracking.komo.dk
 tracking.komputer.no
 tracking.kpwebben.se
 tracking.kristianstadsbladet.se
+tracking.kroll.com
 tracking.kubikfoto.de
 tracking.kultfrau.de
 tracking.kutego.cloud
@@ -130855,6 +130886,7 @@ vengefulgrass.com
 venjocoin.io
 vennli.com
 venomousvessel.com
+venon.io
 venusgloria.com
 venusrevival.com
 veocq.essenzshop.at
@@ -130885,6 +130917,7 @@ verisk.com
 veriskhealth.com
 veritone-ce.com
 veritonic.com
+veritonicmetrics.com
 verityanalytics.org
 vermiip.es
 verry.rest
@@ -131918,6 +131951,7 @@ web-logger.pdffiller.com
 web-matomo-analytics.aphp.fr
 web-monitor.labor-limbach-lehrte.de
 web-perf.booking.com
+web-pixel-ingestor.pdqprod.link
 web-security-reports.services.atlassian.com
 web-shape-analytics.co.uk
 web-stat.com

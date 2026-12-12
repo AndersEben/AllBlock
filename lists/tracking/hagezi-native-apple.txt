@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Native Tracker – Apple
 # Description: Tracking & Telemetrie – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.apple.txt
-# Last modified: 2026-12-08 17:31 UTC
-# Entries: 99
+# Last modified: 2026-12-12 19:31 UTC
+# Entries: 98
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.apple.txt
@@ -13,7 +13,6 @@ advp.apple.com
 aios-otel-collector.g.apple.com
 api-adservices.apple.com
 app-events.infoapps.apple.com
-applemediaservices.com
 beacon.shazam.com
 books-analytics-events.apple.com
 cdn-xp-ingest-ab.v.aaplimg.com
