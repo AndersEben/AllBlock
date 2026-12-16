@@ -1,7 +1,7 @@
 # Title: AllBlock – Tracking & Telemetrie
 # Description: Tracker, Analytics, Session-Replay, Geräte-/Betriebssystem-Telemetrie
-# Last modified: 2026-12-12 19:31 UTC
-# Entries: 379188
+# Last modified: 2026-12-16 15:59 UTC
+# Entries: 379454
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - EasyPrivacy (Firebog) (https://v.firebog.net/hosts/Easyprivacy.txt)
@@ -4294,6 +4294,7 @@
 7dtdjvserver.duckdns.org
 7dtdserver.7dtdserver.robstore.duckdns.org
 7dtdserver.robstore.duckdns.org
+7e193164-1570-4f3d-bfd3-ac4d0e3d2d93.snippet.anjcdn.org
 7e591ee6.duckdns.org
 7e9agui.duckdns.org
 7eb6110d371f5d914878eefdf0cc5565.duckdns.org
@@ -4428,7 +4429,6 @@
 84123.duckdns.org
 84172-22.chat.api.drift.com
 84172-22.live.api.drift.com
-842359050480299.mateti.net
 842359050480299.wt-eu02.net
 843-async.olark.com
 84417-17.chat.api.drift.com
@@ -11567,7 +11567,6 @@ adbutter.net
 adc-js.nine.com.au
 adc-srv.net
 adc.ohmynews.com
-adc.xxxlshop.de
 adc3-launch.adcolony.com
 adcalls.nl
 adcash.com
@@ -13783,6 +13782,7 @@ agar.duckdns.org
 agaso.de
 agates-btcpay.duckdns.org
 agatha-io.duckdns.org
+agb60wl.com
 agbmcom.112.2o7.net
 agcjee.sklep-nasiona.pl
 agcmtb.nameit.com
@@ -21967,6 +21967,7 @@ analytics.fiixstg.com
 analytics.fiken.no
 analytics.file.cm
 analytics.file.org.br
+analytics.filefactory.com
 analytics.fileflow.nl
 analytics.filemail.com
 analytics.filen.io
@@ -29372,6 +29373,7 @@ analytics.stevewalesch.lu
 analytics.stg.online.xl.pt
 analytics.sti-stiftung.ch
 analytics.stickup.bg
+analytics.stickysites.ch
 analytics.stifter-haus.at
 analytics.stifter-haus.eu
 analytics.stifter-haus.org
@@ -36173,6 +36175,7 @@ appservices.adorapos.net
 appsflyer.co
 appsflyer.com
 appsflyersdk.com
+appsgtm.ikea.com
 appsheld.duckdns.org
 appsignaccount2022.duckdns.org
 appsitemsuggest-pa.googleapis.com
@@ -49299,6 +49302,7 @@ budapest.imprenditore-vero.com
 buddanet.duckdns.org
 buddaoro.duckdns.org
 buddy-mqtt.duckdns.org
+buddy-shops.com
 buddy.jcarregui.duckdns.org
 buddy.skipbuddy.com.au
 buddycanvas.com
@@ -49755,6 +49759,7 @@ butterfly.dharsh.dev
 butterfly.rfortherestofus.com
 butterhund.duckdns.org
 buttervn.duckdns.org
+button.click
 buttonladybug.com
 buttpi.duckdns.org
 buttz.duckdns.org
@@ -50773,6 +50778,7 @@ c6lc.pandasuite.io
 c6lzax5n-android-4-3-7.mobile-sdk-api.intercom.io
 c6lzax5n-android.mobile-sdk-api.intercom.io
 c6orlterk.com
+c6rjclk.com
 c7.rle.duckdns.org
 c7.ugc.bazaarvoice.com
 c705.trentonian.com
@@ -55671,6 +55677,7 @@ cgu.co1.qualtrics.com
 cgu.qualtrics.com
 cgu.us.qualtrics.com
 cguti1985.duckdns.org
+cgwa.gamned.com
 cgwebmetrics.capgroup.com
 cgwkavvfpb.duckdns.org
 cgwmlx.storesalute.com
@@ -57468,6 +57475,7 @@ cialamo.duckdns.org
 ciam-login-1.white-lions-den.duckdns.org
 ciam-sample-1.white-lions-den.duckdns.org
 ciandro.duckdns.org
+ciao.eataly.com
 ciaocom.122.2o7.net
 ciaoshopcouk.122.2o7.net
 ciaoshopit.122.2o7.net
@@ -58058,6 +58066,7 @@ ck.zzipps.com
 ck0sllerac0c.duckdns.org
 ck123.io
 ck4hkyq3myt6.com
+ck8a6iad.com
 ck9u1r6v-android.mobile-sdk-api.intercom.io
 ckabkseory.duckdns.org
 ckaglqrsdw.duckdns.org
@@ -60471,7 +60480,6 @@ cm.lianmeng.360.cn
 cm.lotlinx.com
 cm.maep.duckdns.org
 cm.nextlgsdp.com
-cm.nhnace.com
 cm.nordpass.com
 cm.nordvpn.com
 cm.prodo.com
@@ -63466,7 +63474,6 @@ compare.easyviajar.com
 compare.flightmapper.net
 compare.flightsfrom.com
 compare.hotelplanner.com
-compare.jetcost.com
 compare.mapcarta.com
 compare.meteoservice.ru
 compare.petitfute.com
@@ -78985,6 +78992,7 @@ ct.capterra.com
 ct.cariitti.fi
 ct.clectiq.com
 ct.corpusapp.com
+ct.ddc.venmo.com
 ct.fastpasslearning.com
 ct.imagine.io
 ct.inkkari.net
@@ -81210,6 +81218,7 @@ d2mjzob2nc713b.cloudfront.net
 d2n92a4bi8klzf.cloudfront.net
 d2na2p72vtqyok.cloudfront.net
 d2nj2idkddbtuj.cloudfront.net
+d2nysvt2e2u12u.cloudfront.net
 d2o5idwacg3gyw.cloudfront.net
 d2o67tzzxkqap2.cloudfront.net
 d2o9p5vky89u4e.cloudfront.net
@@ -86730,6 +86739,7 @@ datasphere-sbsvc.sharethis.com
 datastape.hometexbd.com
 datastape.institutoexaltere.com.br
 datastape.macronadlan.co.il
+datastat.me
 datastoried.com
 datastormhome.duckdns.org
 datastp.pymnts.com
@@ -86795,6 +86805,7 @@ datorum.wb-fernstudium.de
 datos.internationalcoverpool.es
 datos.miaudifono.com
 datos.squilpue.duckdns.org
+datosly.com
 datosmeg.qualtrics.com
 datpyuucdv.duckdns.org
 datum.appfleet.com
@@ -87070,6 +87081,7 @@ db5-eap.settings-win.data.microsoft.com.akadns.net
 db5.settings-win.data.microsoft.com.akadns.net
 db5.settings.data.microsoft.com.akadns.net
 db5.vortex.data.microsoft.com.akadns.net
+db5po4lk.com
 db60.mta.exacttarget.com
 db64.filerun64.homelic.duckdns.org
 db68.mta.exacttarget.com
@@ -87776,6 +87788,7 @@ de.mspy.com
 de.mywd.com
 de.nextlgsdp.com
 de.pandora.xiaomi.com
+de.sgtm.viking.de
 de.sharpmarketing.eu
 de.stanleyblackanddecker.com
 de.tv.global.mi.com
@@ -104602,6 +104615,7 @@ eztvtoaqim.duckdns.org
 ezuhbd.industrialdiscount.it
 ezuhymjmsg.duckdns.org
 ezvjys.belezanaweb.com.br
+ezwheels.com
 ezwinvjpvi.duckdns.org
 ezwvrgvoxc.duckdns.org
 ezxgqzeqaj.duckdns.org
@@ -111646,7 +111660,6 @@ fvzva.frankandeileen.com
 fvzztntdsg.duckdns.org
 fw-am5.criteo.com
 fw-cdn.com
-fw-par.criteo.com
 fw-quarantine1.qualtrics.com
 fw.athddns.duckdns.org
 fw.f.360.cn
@@ -113860,6 +113873,7 @@ geo-assets.tedcdn.com
 geo-chk.prod.snackly.co
 geo-dc-lookup.egnyte.com
 geo-dc.adobe.com
+geo-firefly.adobe.com
 geo-ip.canonminiprint.com
 geo-location-api.gx.nvidia.com
 geo-location.appjetty.com
@@ -113876,6 +113890,7 @@ geo.bluedot.io
 geo.brobible.com
 geo.clients.config.office.akadns.net
 geo.cnbc.com
+geo.ddc.venmo.com
 geo.dealsontips.com
 geo.digitalpoint.com
 geo.emol.cl
@@ -119525,7 +119540,6 @@ go.campkesem.org
 go.campus.edu
 go.canadalifecentre.ca
 go.capgeminigroup.com
-go.capital.org
 go.capitolservices.com
 go.captivate.com
 go.capture2.com
@@ -120172,6 +120186,7 @@ go.milanlaser.com
 go.milestek.com
 go.millwardbrown.com
 go.mindfi.co
+go.mineraltree.com
 go.missionbio.com
 go.mitchell1.com
 go.mitesp.com
@@ -130322,6 +130337,7 @@ gw.picturethisai.com
 gw.pro-alarm.nl
 gw.regalitos.com
 gw.trade.how
+gw.tune720.com
 gw0udm.duckdns.org
 gw1.brownie2-home.duckdns.org
 gw100-10.com
@@ -139244,6 +139260,7 @@ httr.redskins.com
 httracing.duckdns.org
 httrack.vesetas.duckdns.org
 htttp-2022-link.duckdns.org
+htttrack.com
 httyd.scoobnet.duckdns.org
 htuhlymanz.duckdns.org
 htullfowtj.duckdns.org
@@ -143180,6 +143197,7 @@ in-ftd-282.sg1.vip.prod.criteo.com
 in-ftd-282.us5.vip.prod.criteo.com
 in-ftd-298.fr3.vip.prod.criteo.com
 in-ftd-298.nl3.vip.prod.criteo.com
+in-ftd-298.us5.vip.prod.criteo.com
 in-ftd-317.da1.vip.prod.criteo.com
 in-ftd-317.fr3.vip.prod.criteo.com
 in-ftd-317.jp2.vip.prod.criteo.com
@@ -158943,7 +158961,6 @@ la.nextlgsdp.com
 la.zonme.duckdns.org
 la18o1.i1izo1.xyz
 la2.vnecdn.net
-la7-italia01.webtrekk.net
 la72.duckdns.org
 laaboourr.duckdns.org
 laagtorrent.duckdns.org
@@ -171049,6 +171066,7 @@ location.us.tiktokv.com
 location.w1l.duckdns.org
 location.wynk.in
 location16-normal-useastred.tiktokw.eu
+locationdevoiture01.wt-eu02.net
 locationhistory-pa.googleapis.com
 locationhistoryaggregates-pa.googleapis.com
 locationhistoryplacedetails-pa.googleapis.com
@@ -217444,6 +217462,7 @@ ncrode.duckdns.org
 ncsailfishes.duckdns.org
 ncsbn.qualtrics.com
 ncsc2.iad1.qualtrics.com
+ncsecu.tt.omtrdc.net
 ncsecureverify.duckdns.org
 ncsm-home.duckdns.org
 ncspfslfxe.duckdns.org
@@ -218838,6 +218857,7 @@ news.dev.ppefashion.duckdns.org
 news.djcoregon.com
 news.dockermon.raulibi.duckdns.org
 news.doitrei.duckdns.org
+news.eataly.net
 news.ename.duckdns.org
 news.endesa.preprod.duckdns.org
 news.enelenergy.preprod.duckdns.org
@@ -224342,6 +224362,7 @@ ob230.aoscufe.com
 ob231.aoscufe.com
 ob232.aoscufe.com
 ob233.aoscufe.com
+ob234.aoscufe.com
 ob235.aoscufe.com
 ob236.aoscufe.com
 ob237.aoscufe.com
@@ -224442,6 +224463,7 @@ ob91.aoscufe.com
 ob92.aoscufe.com
 ob93.aoscufe.com
 ob94.aoscufe.com
+ob95.aoscufe.com
 ob96.aoscufe.com
 ob97.aoscufe.com
 ob98.aoscufe.com
@@ -224556,7 +224578,6 @@ obm13.aosag.net
 obm13.aoscufe.com
 obm130.aoscufe.com
 obm131.aoscufe.com
-obm132.aoscufe.com
 obm133.aoscufe.com
 obm134.aoscufe.com
 obm135.aoscufe.com
@@ -227661,6 +227682,7 @@ onestat.com
 onestatfree.com
 onestoolslives.com
 onetag-sys.com
+onetag.co.kr
 onetag.com
 onetag.net
 onetech.qualtrics.com
@@ -235151,6 +235173,7 @@ personalisation.ai
 personalive.ai
 personalizado.caicobrindes.net.br
 personalization-api.delta.com
+personalization-speedtest.omega.maestra.io
 personalization-web-stable.mindbox.ru
 personalization.bloomberg.com
 personalization.centech.glulive.com
@@ -246634,6 +246657,7 @@ postgres.planka.moonlightsigns.duckdns.org
 postgresql.mayanedms.constellation.duckdns.org
 posthog.com
 posthog.greeks.live
+posthog.hydralauncher.gg
 posthog.populix.co
 posthog.queen.one
 posting.api.qa.pd.jobtarget.comgit.exobol.dezw.sts.detmer.duckdns.org
@@ -246819,7 +246843,6 @@ pp-co02.sg1.as.criteo.net
 pp-co02.us5.us.criteo.net
 pp-re01.jp2.as.criteo.net
 pp-re01.sg1.as.criteo.net
-pp-re02.jp2.as.criteo.net
 pp-re02.sg1.as.criteo.net
 pp-recover-idaccount455166545.duckdns.org
 pp-stats.up.railway.app
@@ -261250,6 +261273,7 @@ s-as1.stripcdn.com
 s-as2.stripcdn.com
 s-c07a1c-i.edu.surveygizmo.com
 s-cd6b81-i.edu.surveygizmo.com
+s-cdn.anthropic.com
 s-cg-jel.duckdns.org
 s-cs.rmp.rakuten.com
 s-data-home360.home360.lt
@@ -262217,6 +262241,7 @@ s3t0r.duckdns.org
 s3ure-verify0.duckdns.org
 s3xified.com
 s4-my-verifi07.duckdns.org
+s4.centrumparkeren.nl
 s4.electricstate.duckdns.org
 s4.exacttarget.com
 s4.login.exacttarget.com
@@ -264798,7 +264823,6 @@ sblia16.duckdns.org
 sbliempde.duckdns.org
 sbm.eulerian.net
 sbm01.eulerian.net
-sbm02.eulerian.net
 sbm03.eulerian.net
 sbm04.eulerian.net
 sbmsbm20.duckdns.org
@@ -273078,10 +273102,12 @@ sgtm.360gradfitness.de
 sgtm.365.bank
 sgtm.365jersey.com
 sgtm.3cretail.dk
+sgtm.3wacademy.fr
 sgtm.4pointfashion.com
 sgtm.80marketing.com
 sgtm.8northumberland.co.uk
 sgtm.8ttomarket.com
+sgtm.aanhuis.be
 sgtm.aanhuis.nl
 sgtm.aarhusbadogfliser.dk
 sgtm.aarkcollective.com
@@ -273136,6 +273162,7 @@ sgtm.africka.cz
 sgtm.afrikiri.com
 sgtm.agathaswelt.de
 sgtm.agatinsvet.cz
+sgtm.agatinsvijet.hr
 sgtm.agencelb.ca
 sgtm.agencyfondocasa.it
 sgtm.agentetopproducer.it
@@ -273183,6 +273210,7 @@ sgtm.alleop.gr
 sgtm.alleop.ro
 sgtm.allertravel.no
 sgtm.allfoodproject.com
+sgtm.allnutrition.hu
 sgtm.alltidopplett.no
 sgtm.alomoves.com
 sgtm.alphaimoveisbh.com.br
@@ -273226,28 +273254,37 @@ sgtm.animeportraits.us
 sgtm.animosi.it
 sgtm.animusassessoria.com.br
 sgtm.anita.com
+sgtm.ankerjapan.com
 sgtm.antalis.at
+sgtm.antalis.be
 sgtm.antalis.ch
+sgtm.antalis.cl
 sgtm.antalis.co.uk
 sgtm.antalis.dk
 sgtm.antalis.ee
 sgtm.antalis.es
+sgtm.antalis.fi
 sgtm.antalis.fr
+sgtm.antalis.hu
+sgtm.antalis.it
 sgtm.antalis.lv
 sgtm.antalis.no
 sgtm.antalis.pl
 sgtm.antalis.ro
 sgtm.antalis.se
+sgtm.antalis.sk
 sgtm.antonia.it
 sgtm.antonymorato.com
 sgtm.apetit.fi
 sgtm.apolo.npro21.com
 sgtm.apotheken-umschau.de
+sgtm.app-tuboleta.com
 sgtm.appiotti.com
 sgtm.aptaclub.at
 sgtm.aptaclub.ch
 sgtm.aquaflowfilter.com
 sgtm.aquahairextensions.com
+sgtm.ar.lookfantastic.ae
 sgtm.arabescu.ro
 sgtm.aranet.com
 sgtm.arca.dk
@@ -273259,6 +273296,7 @@ sgtm.arconaturaleclub.it
 sgtm.ardon.cz
 sgtm.ardon.pl
 sgtm.ardonsk.sk
+sgtm.arduino.cc
 sgtm.arenbee.com
 sgtm.arensbach.dk
 sgtm.ariannacavina.net
@@ -273275,11 +273313,13 @@ sgtm.artedeltessuto.com
 sgtm.artelmanila.com
 sgtm.ashrynatural.sa
 sgtm.asiaflame.com
+sgtm.asics.com
 sgtm.aspirastore.com
 sgtm.atacadao.com.br
 sgtm.atag.be
 sgtm.atag.nl
 sgtm.atc.co.nz
+sgtm.atgtickets.com
 sgtm.athena.eu
 sgtm.athenagenai.com
 sgtm.aton.fi
@@ -273308,9 +273348,14 @@ sgtm.autods.com
 sgtm.autorentals.com
 sgtm.autumn-blu.co.uk
 sgtm.avabelrose.com
+sgtm.avenberg.cz
+sgtm.avenberg.hu
+sgtm.avenberg.sk
 sgtm.aveno-deutschland.com
 sgtm.avente.pro
 sgtm.avepoint.com
+sgtm.avery.fr
+sgtm.avery.se
 sgtm.aviavollenhoven.nl
 sgtm.avidalia.com
 sgtm.avon.uk.com
@@ -273335,11 +273380,13 @@ sgtm.baad-motor.dk
 sgtm.babycollege.co.uk
 sgtm.babydocshop.ie
 sgtm.babyoutlet.ee
+sgtm.backroads.com
 sgtm.backyarddejvice.cz
 sgtm.badstugutta.no
 sgtm.bahezbarbershop.dk
 sgtm.baileyflooringsupplies.com
 sgtm.balancebreens.com
+sgtm.baldwinfilters.com
 sgtm.balletvaerket.dk
 sgtm.bambusudsalg.dk
 sgtm.bancacredifarma.it
@@ -273369,12 +273416,14 @@ sgtm.bbox.club
 sgtm.bbs-industrie.com
 sgtm.bdzoon.com
 sgtm.beaa.eu
+sgtm.beauty.hotpepper.jp
 sgtm.beautyoneshop.ro
 sgtm.bebitalia.com
 sgtm.beddfy.pl
 sgtm.beefactor.ae
 sgtm.befluegeltplus.de
 sgtm.begautos.com
+sgtm.behtarino.com
 sgtm.bekkerdans.dk
 sgtm.belamax.de
 sgtm.belavital.com
@@ -273399,17 +273448,20 @@ sgtm.berufungsfindung.com
 sgtm.beshikhushi.com
 sgtm.besmith.com
 sgtm.best4juniors.nl
+sgtm.bestsecret.com
 sgtm.betinhobet.com
 sgtm.betmgm.bet.br
 sgtm.betmgm.co.uk
 sgtm.betmgm.nl
 sgtm.betmgm.se
+sgtm.betpontobet.bet.br
 sgtm.bewit.love
 sgtm.beyondexhibitions.com
 sgtm.bezednamiska.cz
 sgtm.bezednamiska.sk
 sgtm.bezfrazi.cz
 sgtm.bezrealitky.cz
+sgtm.bhf.org.uk
 sgtm.bi.no
 sgtm.bi.uizard.io
 sgtm.biazzi.co
@@ -273450,11 +273502,13 @@ sgtm.blubwater.com.br
 sgtm.bluebeni.com.br
 sgtm.bluewhale.dk
 sgtm.blume2000.de
+sgtm.blundstone.com
 sgtm.blurbmedia.co
 sgtm.bmzadvogados.com
 sgtm.bnbspecialistconveronica.it
 sgtm.boardsox.com.au
 sgtm.bobgerace.com
+sgtm.bobvila.com
 sgtm.boconcept.com
 sgtm.boekuwzending.com
 sgtm.boletea.com.mx
@@ -273497,6 +273551,7 @@ sgtm.brainlab.com
 sgtm.brake.co.uk
 sgtm.brandsome.dk
 sgtm.braschikiev.com
+sgtm.braunhousehold.com
 sgtm.brazucabet.net
 sgtm.breakthroughgolftech.com
 sgtm.breathalyzer.com
@@ -273523,17 +273578,22 @@ sgtm.bull-proof.be
 sgtm.bullymax.com
 sgtm.bulova.it
 sgtm.burgerstein.ch
+sgtm.business.currys.co.uk
 sgtm.butik24.dk
 sgtm.buurtkadoos.nl
 sgtm.buy-dropdesk.com.br
 sgtm.buyawarranty.co.uk
+sgtm.bwinstal.ro
+sgtm.bwinstall.eu
 sgtm.bydlenihanusova.cz
 sgtm.bydlenineklanova.cz
 sgtm.bydleniupekaren.cz
 sgtm.byg-total.dk
+sgtm.bynv.com.br
 sgtm.bytylevan.sk
 sgtm.c3cursosonline.com.br
 sgtm.caddiegolfrejser.dk
+sgtm.cainz.com
 sgtm.cajouparis.com
 sgtm.calgaryroughnecks.com
 sgtm.calgarywranglers.com
@@ -273644,6 +273704,7 @@ sgtm.clinicarobertobacarreza.com
 sgtm.cliniquelambertlevesque.ca
 sgtm.clinrol.com
 sgtm.clipbee.ai
+sgtm.cllink.jp
 sgtm.clogau.co.uk
 sgtm.clorofillaerboristeria.bio
 sgtm.cloud86.io
@@ -273654,6 +273715,7 @@ sgtm.clubefii.com.br
 sgtm.cmmcturismo.com
 sgtm.cmoa.jp
 sgtm.cn.growgorgeous.com
+sgtm.cobrief.com
 sgtm.coccioficial.com.br
 sgtm.cocoture.dk
 sgtm.codicemassimo.com
@@ -273695,6 +273757,7 @@ sgtm.contingenciamaxima.com.br
 sgtm.continu.nl
 sgtm.convini.se
 sgtm.coolblue.nl
+sgtm.coop.se
 sgtm.copangroup.com
 sgtm.coppermountaintraders.com
 sgtm.coqueta.com.br
@@ -273715,6 +273778,7 @@ sgtm.coursathome.lu
 sgtm.coworkingsmart.com.br
 sgtm.craftcollection.bg
 sgtm.craftforart.com
+sgtm.cread.fr
 sgtm.creamole.de
 sgtm.creandojuntos.com
 sgtm.creandojuntos.com.ar
@@ -273743,8 +273807,20 @@ sgtm.cultbeauty.co.uk
 sgtm.cultbeauty.com
 sgtm.cultboutique.com.ua
 sgtm.cultofficial.com
+sgtm.culturalcare.co.za
 sgtm.culturalcare.com
+sgtm.culturalcare.com.ar
+sgtm.culturalcare.com.co
+sgtm.culturalcare.com.mx
+sgtm.culturalcare.de
+sgtm.culturalcare.es
+sgtm.culturalcare.fi
+sgtm.culturalcare.fr
+sgtm.culturalcare.it
+sgtm.culturalcare.pl
+sgtm.culturalcare.world
 sgtm.curapet.dk
+sgtm.cutabove.ac.nz
 sgtm.cyclista.it
 sgtm.cypresshemp.com
 sgtm.dacforniture.com
@@ -273770,10 +273846,19 @@ sgtm.davidminkin.com
 sgtm.daytodate.com
 sgtm.daytona-park.com
 sgtm.daytrip.com
+sgtm.dayuse.ae
+sgtm.dayuse.at
 sgtm.dayuse.be
 sgtm.dayuse.ch
+sgtm.dayuse.co.uk
 sgtm.dayuse.com.hk
+sgtm.dayuse.de
+sgtm.dayuse.es
+sgtm.dayuse.fr
+sgtm.dayuse.ie
 sgtm.dayuse.net.br
+sgtm.dayuse.nl
+sgtm.dayuse.sg
 sgtm.db-parket.be
 sgtm.db.nl
 sgtm.dbramante1928.com
@@ -273813,6 +273898,7 @@ sgtm.dicetheater.com
 sgtm.dietaflessibile.education
 sgtm.difech.com
 sgtm.digimax.it
+sgtm.digital.rema1000.dk
 sgtm.digitalimpulse.com
 sgtm.digitalmarketinggroup.com
 sgtm.digitalmedicalaid.com
@@ -273822,6 +273908,9 @@ sgtm.dilitrust.com
 sgtm.dimsstudio.dk
 sgtm.dipy.io
 sgtm.direttorevenditainaffitto.it
+sgtm.discountlens.ch
+sgtm.discountlens.fr
+sgtm.discountlens.it
 sgtm.dishboard.cz
 sgtm.disuribeauty.com
 sgtm.divotiusa.com
@@ -273831,6 +273920,7 @@ sgtm.dm-line.be
 sgtm.dmamart.com
 sgtm.dmedicalaid.com
 sgtm.dnv.com
+sgtm.dobryanjel.sk
 sgtm.docedeleiteoficial.com.br
 sgtm.docpeter.it
 sgtm.dogmamasbeta.com
@@ -273853,6 +273943,7 @@ sgtm.drambroziak.com
 sgtm.drinkbrez.com
 sgtm.drippo.com
 sgtm.dritto.it
+sgtm.driveway.com
 sgtm.drluiszavala.com
 sgtm.dronline.ie
 sgtm.dronline.pt
@@ -273911,6 +274002,7 @@ sgtm.elborsagya.com
 sgtm.elclubimpacto.com
 sgtm.electricfiresuperstore.ie
 sgtm.elenaglaser.dk
+sgtm.elfcosmetics.com
 sgtm.elgiganten.dk
 sgtm.elgiganten.se
 sgtm.elipse.eu
@@ -273934,6 +274026,7 @@ sgtm.emmasismejeri.dk
 sgtm.emos-shop.de
 sgtm.emos.cz
 sgtm.employmenthero.com
+sgtm.en-hyouban.com
 sgtm.encofa.cz
 sgtm.endogenesi.com
 sgtm.energatto.com
@@ -273958,6 +274051,7 @@ sgtm.esetnod32.lv
 sgtm.esn.com
 sgtm.espevia.it
 sgtm.estime.com.br
+sgtm.esure.vn
 sgtm.etabletka.sk
 sgtm.etaitaly.com
 sgtm.etco.co.nz
@@ -273965,6 +274059,7 @@ sgtm.etec.ac.nz
 sgtm.ethical-nutrition.com
 sgtm.etna.nl
 sgtm.eurekapaint.com
+sgtm.eurocamp.at
 sgtm.eurocamp.co.uk
 sgtm.eurocamp.nl
 sgtm.eurocircuits.com
@@ -273993,6 +274088,7 @@ sgtm.evolve.es
 sgtm.evolvsports.com
 sgtm.evorafit.site
 sgtm.evoriahealth.com
+sgtm.evri.com
 sgtm.exclusivecoversusa.com
 sgtm.exclusiveitalytours.com
 sgtm.exodus.co.uk
@@ -274025,6 +274121,7 @@ sgtm.fairpayforall.co.uk
 sgtm.fairytrees.de
 sgtm.faithjourneybd.com
 sgtm.falierosarti.com
+sgtm.falnic.com
 sgtm.falseeyelashes.co.uk
 sgtm.familiar.com.py
 sgtm.fangenepafortet.no
@@ -274036,6 +274133,7 @@ sgtm.farmacistipreparatori.it
 sgtm.farmanita.com.br
 sgtm.farmasoler.com
 sgtm.farmrio.com
+sgtm.farmrio.com.br
 sgtm.fashionchoa.com
 sgtm.fattureincloud.it
 sgtm.fdsportsusa.com
@@ -274048,6 +274146,7 @@ sgtm.feelreformed.com
 sgtm.feinewerkzeuge.de
 sgtm.feldluft.de
 sgtm.feltest.com
+sgtm.femexcel.com
 sgtm.fernandotorresprobikes.com
 sgtm.ferragamo.com
 sgtm.ferticare.eu
@@ -274065,6 +274164,7 @@ sgtm.fiets.nl
 sgtm.fifty-five.com
 sgtm.fightclubstore.com
 sgtm.file-tax.net
+sgtm.filetaxextension.com
 sgtm.filibabba.com
 sgtm.finan.mx
 sgtm.financialfanatics.com
@@ -274085,7 +274185,9 @@ sgtm.fix-shop.fr
 sgtm.fixcal.io
 sgtm.fixshop.at
 sgtm.fixshop.bg
+sgtm.fixshop.hr
 sgtm.fixshop.pl
+sgtm.fixshop.si
 sgtm.flagandbanner.com
 sgtm.flagstang.dk
 sgtm.flashcalistenia.site
@@ -274107,6 +274209,7 @@ sgtm.fornituresanitarieats.com
 sgtm.forprof.fr
 sgtm.fourrosesbourbon.com
 sgtm.fourwinds-fotovoltaico.it
+sgtm.foxdealer.com
 sgtm.fppd.com.ua
 sgtm.fr.myprotein.com
 sgtm.framsport.dk
@@ -274183,6 +274286,7 @@ sgtm.globalvita.com.br
 sgtm.globesystems.net
 sgtm.globetrekimmigration.com
 sgtm.globuline.ca
+sgtm.globusonline.cz
 sgtm.glossybox.co.uk
 sgtm.glossybox.com
 sgtm.glossybox.de
@@ -274197,6 +274301,7 @@ sgtm.goldenshiny.com
 sgtm.goldfieldandbanks.com
 sgtm.goldfish.ie
 sgtm.goldofirida.com
+sgtm.golfdigest.co.jp
 sgtm.golfnetworkdenmark.dk
 sgtm.golman.dk
 sgtm.good-natured.com
@@ -274251,6 +274356,7 @@ sgtm.halleausommeil.fr
 sgtm.halsoresurs.se
 sgtm.hametum.de
 sgtm.handyhuellen.de
+sgtm.hannes.cool
 sgtm.hansreitzel.dk
 sgtm.happylifebdlan.xyz
 sgtm.happynessmart.com
@@ -274263,6 +274369,7 @@ sgtm.hbelvedere.it
 sgtm.hdcasa.it
 sgtm.hdsalento.com
 sgtm.headfirsthelmets.com
+sgtm.healthcareacademy.ac.nz
 sgtm.healthscientist.org
 sgtm.heatlets.dk
 sgtm.hegn.as
@@ -274292,6 +274399,7 @@ sgtm.hogeschoolrotterdam.nl
 sgtm.hojskolerne.dk
 sgtm.holidayhomes.com
 sgtm.holisticpethealthcoach.com
+sgtm.hollandandbarrett.com
 sgtm.holmesplace.co.il
 sgtm.holyart.co.uk
 sgtm.holyart.com
@@ -274311,10 +274419,17 @@ sgtm.hometogo.co.uk
 sgtm.hometogo.com
 sgtm.hometogo.de
 sgtm.hometogo.es
+sgtm.hometogo.fi
 sgtm.hometogo.fr
+sgtm.hometogo.gr
+sgtm.hometogo.hr
+sgtm.hometogo.hu
+sgtm.hometogo.in
 sgtm.hometogo.it
 sgtm.hometogo.nl
 sgtm.hometogo.pt
+sgtm.hometogo.si
+sgtm.hometogo.sk
 sgtm.hopeinternational.org
 sgtm.hoppa.com
 sgtm.hordabrand.com
@@ -274335,6 +274450,7 @@ sgtm.hotelsportinglivigno.com
 sgtm.hotelstmichael.it
 sgtm.hotelucidelfaro.com
 sgtm.hotelvillaricci.it
+sgtm.houseify.com
 sgtm.houseofdragbingo.com
 sgtm.houseofmarley.co.il
 sgtm.houseofmassagechairs.com
@@ -274392,6 +274508,7 @@ sgtm.improvcomedy.eu
 sgtm.inayah.com
 sgtm.incantodilunahotel.it
 sgtm.incentivemoda.com.br
+sgtm.includdy.com
 sgtm.indeed.com
 sgtm.indena.com
 sgtm.inet.se
@@ -274422,6 +274539,7 @@ sgtm.intuitibrix.ch
 sgtm.intuitibrix.com
 sgtm.inursecoach.com
 sgtm.investichiaro.it
+sgtm.investire.club
 sgtm.investmentslimited.com
 sgtm.investown.cz
 sgtm.ionix.io
@@ -274466,11 +274584,14 @@ sgtm.jardiniimoveis.com.br
 sgtm.jarifaleather.com
 sgtm.jarrettscottford.com
 sgtm.jarzish.com
+sgtm.jcb.co.jp
 sgtm.jdwilliams.co.uk
+sgtm.jeannebaret.com
 sgtm.jef.dk
 sgtm.jeitoprofessoradeser.com.br
 sgtm.jeseniova93.cz
 sgtm.jet2holidays.com
+sgtm.jetbrains.com
 sgtm.jh-profishop.at
 sgtm.jh-profishop.de
 sgtm.jinaanbd.com
@@ -274487,7 +274608,9 @@ sgtm.joiavegan-shop.com
 sgtm.joinamble.com
 sgtm.joinluminous.com
 sgtm.joostenwatersport.nl
+sgtm.journeys.com
 sgtm.joyspringvitamins.com
+sgtm.jtb.co.jp
 sgtm.juliqshop.com
 sgtm.junglejuicebrewing.com
 sgtm.jydsktagteknik.dk
@@ -274506,6 +274629,7 @@ sgtm.kava.cz
 sgtm.kdeco.ro
 sgtm.kebeiserramenti.it
 sgtm.kellek.com
+sgtm.kendrascott.com
 sgtm.kensingtonphysiobox.co.uk
 sgtm.kentrikiagoraxrysou.gr
 sgtm.kentstrapper.com
@@ -274533,6 +274657,7 @@ sgtm.kiste.com.br
 sgtm.klafs.at
 sgtm.klafs.com
 sgtm.klafs.de
+sgtm.klarhome.com
 sgtm.kleaning.es
 sgtm.kleaning.fr
 sgtm.kleer.se
@@ -274545,8 +274670,10 @@ sgtm.knindustrie.it
 sgtm.knowyourneighbor.com
 sgtm.kokkeloren.no
 sgtm.koku.bg
+sgtm.koku.ee
 sgtm.koku.gr
 sgtm.koku.hr
+sgtm.koku.lv
 sgtm.koku.pl
 sgtm.koku.si
 sgtm.koku.sk
@@ -274578,6 +274705,7 @@ sgtm.kururesort.com
 sgtm.kuxocashmere.com
 sgtm.kvalitetsbiler.dk
 sgtm.kvicklyvejle.dk
+sgtm.kvk.nl
 sgtm.kz.myprotein.com
 sgtm.labeka.de
 sgtm.labonnesante.ae
@@ -274587,6 +274715,7 @@ sgtm.lagunacoastresort.com
 sgtm.lakehotellapieve.it
 sgtm.lambiente.it
 sgtm.lampcommerce.com
+sgtm.lampify.de
 sgtm.lamunt.com
 sgtm.lancel.com
 sgtm.landal.nl
@@ -274604,6 +274733,7 @@ sgtm.latidreams.com
 sgtm.lavie-paris.com
 sgtm.ldr.co.il
 sgtm.leadtime.dk
+sgtm.learntec.de
 sgtm.learnwithatiqur.com
 sgtm.leasecom.co.il
 sgtm.leasy.dk
@@ -274611,6 +274741,8 @@ sgtm.leather-doc.com
 sgtm.leav.com
 sgtm.lebouquet.co
 sgtm.ledisons.de
+sgtm.ledverden.dk
+sgtm.leform.ru
 sgtm.legacypointeatucf.com
 sgtm.legadelfilodoro.it
 sgtm.legohouse.com
@@ -274624,6 +274756,7 @@ sgtm.lericard.com.br
 sgtm.leuze.com
 sgtm.levelaccess.com
 sgtm.lewagon.com
+sgtm.leyhoeve.nl
 sgtm.libor-matejka.cz
 sgtm.licensel.com
 sgtm.lifecarepharmacykw.com
@@ -274634,6 +274767,7 @@ sgtm.likedatclothing.com
 sgtm.lilihair.com.br
 sgtm.limitless.inc
 sgtm.lindtusa.com
+sgtm.lineasnella.si
 sgtm.lineaverdesrl.com
 sgtm.lingusta.com.tr
 sgtm.listroma.com
@@ -274641,6 +274775,7 @@ sgtm.littlehoney.co.nz
 sgtm.littlesprouties.com
 sgtm.livaraaesthetics.co.uk
 sgtm.liveplayrock.com
+sgtm.livesport.cz
 sgtm.livevirtualguide.com
 sgtm.lizensa.com
 sgtm.lkw-teile24.de
@@ -274655,10 +274790,18 @@ sgtm.lokdanmarketing.com
 sgtm.longevityreviewed.com
 sgtm.lookfantastic.at
 sgtm.lookfantastic.com
+sgtm.lookfantastic.de
+sgtm.lookfantastic.es
+sgtm.lookfantastic.fr
+sgtm.lookfantastic.ie
+sgtm.lookfantastic.it
+sgtm.lookfantastic.nl
 sgtm.lookfantastic.pl
 sgtm.loreleynyc.com
 sgtm.lost.com.br
 sgtm.lotsofgoodies.nl
+sgtm.loupignada.com
+sgtm.lousoulei.com
 sgtm.love.patricialohan.com
 sgtm.lovemedia.digital
 sgtm.lovi.fi
@@ -274671,12 +274814,19 @@ sgtm.lucaslocopremiacoes.com
 sgtm.luciacare.com
 sgtm.lucovitaal.nl
 sgtm.luigisbox.com
+sgtm.lumine.tv
 sgtm.lumiyre.com.lumiyre.com
 sgtm.lumme-energia.fi
 sgtm.lumyraenergy.com
 sgtm.lunalandcasino.com
 sgtm.luny.com.au
+sgtm.lunzo.be
 sgtm.lunzo.cz
+sgtm.lunzo.dk
+sgtm.lunzo.fi
+sgtm.lunzo.ie
+sgtm.lunzo.it
+sgtm.lunzo.nl
 sgtm.lusby.it
 sgtm.lustr.fr
 sgtm.luthermazda.com
@@ -274749,6 +274899,7 @@ sgtm.mcdbrasil.com
 sgtm.mct-usa.com
 sgtm.measurebit.com
 sgtm.measuremindsgroup.com
+sgtm.mecca.com
 sgtm.mecshopping.it
 sgtm.medi-market.be
 sgtm.medi-market.fr
@@ -274836,11 +274987,13 @@ sgtm.moteuretsens.com
 sgtm.moto-privee.com
 sgtm.mountainbased.com
 sgtm.mountainfalls.co.za
+sgtm.movares.com
 sgtm.movementworld.se
 sgtm.movetohappiness.com
 sgtm.mr-panache.com
 sgtm.mrakodrapostrava.cz
 sgtm.mrhoreca.sk
+sgtm.mroom.com
 sgtm.mrserramenti.it
 sgtm.mtbmechanical.com
 sgtm.mtronicsaudio.co.ke
@@ -274960,6 +275113,7 @@ sgtm.next-estate.de
 sgtm.nextlevel.global
 sgtm.nfnatcane.es
 sgtm.nh-hotels.com
+sgtm.nhoelektro.no
 sgtm.nicapur.com
 sgtm.nichefragrance.com
 sgtm.nicolaiteglskov.dk
@@ -274983,6 +275137,7 @@ sgtm.nordicoatelie.com.br
 sgtm.nordicpeakhealth.lt
 sgtm.nordicroom.de
 sgtm.nordicskincollege.dk
+sgtm.norstat.co
 sgtm.northfinder.at
 sgtm.northfinder.bg
 sgtm.northfinder.com
@@ -275007,6 +275162,8 @@ sgtm.nutsman.cz
 sgtm.nyas.org
 sgtm.nyhavn.dk
 sgtm.nyxturart.com
+sgtm.nzis.co.nz
+sgtm.nzma.ac.nz
 sgtm.o16.dk
 sgtm.oak-budget.com
 sgtm.obuvzona.cz
@@ -275060,7 +275217,9 @@ sgtm.omwb.nl
 sgtm.on720.com
 sgtm.onecall.no
 sgtm.onepiecetw88.fit
+sgtm.oneqrew.com
 sgtm.online-gravsten.dk
+sgtm.onlineuddannelse.dk
 sgtm.only.com
 sgtm.onno.com
 sgtm.ontdek-utrecht.nl
@@ -275081,6 +275240,7 @@ sgtm.origgo.com.br
 sgtm.originalmate.fr
 sgtm.originals-c.shop
 sgtm.orionbatchingplants.com
+sgtm.orlplus.ro
 sgtm.orn.com
 sgtm.ornoirtattoogallery.ch
 sgtm.ornusbike.com
@@ -275090,9 +275250,12 @@ sgtm.oseamalibu.com
 sgtm.osoma.kr
 sgtm.osteoarthritisresearch.com.au
 sgtm.ostrovit.com
+sgtm.osw.be
+sgtm.otut.xyz
 sgtm.outletkantoormeubels.nl
 sgtm.overlandirelandtours.com
 sgtm.ovocnytrh2.cz
+sgtm.ovumia.com
 sgtm.owcollection.com
 sgtm.pa-community.com
 sgtm.paardekooper.nl
@@ -275192,18 +275355,21 @@ sgtm.piqki.com
 sgtm.piquadro.com
 sgtm.piuchepuoi.it
 sgtm.pixizoo.dk
+sgtm.pixverse.ai
 sgtm.pkokstore.com
 sgtm.placierenergie.fr
 sgtm.plantekoeb.dk
 sgtm.plateform.app
 sgtm.platinumpeptides.com
 sgtm.play.pl
+sgtm.plein.be
 sgtm.plottersachen.de
 sgtm.pmpwithray.com
 sgtm.pnb-shop.com.ua
 sgtm.pntworld.gr
 sgtm.pod-drinopolem.cz
 sgtm.podovida.cl
+sgtm.pods.com
 sgtm.polyworks.com
 sgtm.pompdelux.ch
 sgtm.pompdelux.com
@@ -275212,6 +275378,7 @@ sgtm.pompdelux.dk
 sgtm.pompdelux.nl
 sgtm.poolfencediy.com
 sgtm.popl.co
+sgtm.poporostem.cz
 sgtm.popuptextil.ro
 sgtm.positibeuniformes.cl
 sgtm.positiveprints.com
@@ -275237,6 +275404,7 @@ sgtm.prezzemoloevitale.com
 sgtm.prezzemoloevitale.it
 sgtm.pricevent.com
 sgtm.primadonnacollection.com
+sgtm.primaloft.com
 sgtm.primemart.com.bd
 sgtm.primigi.it
 sgtm.prium.ca
@@ -275253,7 +275421,9 @@ sgtm.promaistor.com
 sgtm.promiflash.de
 sgtm.promo.venttur.com
 sgtm.prompts.ai
+sgtm.promuse.ai
 sgtm.pronet.com.tr
+sgtm.propqa.ai
 sgtm.prosciuttosandaniele.it
 sgtm.proterrasancta.org
 sgtm.prtvisual.it
@@ -275264,6 +275434,11 @@ sgtm.psnkupuje.cz
 sgtm.psoriasisandeczema.com.au
 sgtm.psykiatrifonden.dk
 sgtm.publiq.app
+sgtm.puellaillatok.hu
+sgtm.puellaparfumuri.ro
+sgtm.puellavonjave.si
+sgtm.puellazapachy.pl
+sgtm.puertoricancookbooks.com
 sgtm.pungebutikken.dk
 sgtm.pupetcouture.com
 sgtm.pure-barista.com
@@ -275277,6 +275452,7 @@ sgtm.qcare.nl
 sgtm.qconcursos.com
 sgtm.qeld.com
 sgtm.qeld.nl
+sgtm.qfeeds.com
 sgtm.qiblahbd.com
 sgtm.qmrfashion.com
 sgtm.qqenglish.com.br
@@ -275489,6 +275665,7 @@ sgtm.service-juridique.ch
 sgtm.servotecnica.com
 sgtm.sessioficial.com.br
 sgtm.setri.sk
+sgtm.setupgame.ma
 sgtm.seventyvenezia.com
 sgtm.sgprogram.it
 sgtm.shackshine.com
@@ -275665,20 +275842,27 @@ sgtm.stihl.com.br
 sgtm.stihl.com.co
 sgtm.stihl.com.cy
 sgtm.stihl.com.fj
+sgtm.stihl.com.mx
 sgtm.stihl.cz
 sgtm.stihl.de
+sgtm.stihl.dk
 sgtm.stihl.es
+sgtm.stihl.fi
 sgtm.stihl.fr
 sgtm.stihl.gr
 sgtm.stihl.hu
 sgtm.stihl.in
+sgtm.stihl.it
 sgtm.stihl.lu
 sgtm.stihl.nl
+sgtm.stihl.no
+sgtm.stihl.pe
 sgtm.stihl.pl
 sgtm.stihl.pt
 sgtm.stihl.ro
 sgtm.stihl.rs
 sgtm.stihl.ru
+sgtm.stihl.se
 sgtm.stihl.ua
 sgtm.stihldealer.net
 sgtm.stihlusa.com
@@ -275771,8 +275955,10 @@ sgtm.technikboerse.com
 sgtm.teg.london
 sgtm.tekt.hu
 sgtm.telegramsignalcopier.com
+sgtm.telia.no
 sgtm.telsy.com
 sgtm.telunasresorts.com
+sgtm.temperance.sk
 sgtm.tenbythree.org
 sgtm.tenhaag.com
 sgtm.tennis-point.at
@@ -275923,7 +276109,11 @@ sgtm.tryeden.com
 sgtm.trymoin.de
 sgtm.tryviralvault.com
 sgtm.tubaplus.com.br
+sgtm.tui.cz
+sgtm.tui.pl
+sgtm.tui.ro
 sgtm.tuiss.co.jp
+sgtm.tukas.cz
 sgtm.tulemond.com
 sgtm.tuningkauppa.com
 sgtm.turatti.digital
@@ -275933,6 +276123,7 @@ sgtm.tusarova41.cz
 sgtm.tvaksjonen.no
 sgtm.tvelina.com.ua
 sgtm.twiddles.in
+sgtm.twil.fr
 sgtm.twinclips.io
 sgtm.twinings.co.uk
 sgtm.tychebank.it
@@ -275998,10 +276189,30 @@ sgtm.velcon.sk
 sgtm.veldhuiszonwering.nl
 sgtm.vellor.co.il
 sgtm.veloretti.com
+sgtm.velux.ca
+sgtm.velux.co.jp
 sgtm.velux.com
 sgtm.velux.fr
 sgtm.velux.pl
 sgtm.veluxshop.at
+sgtm.veluxshop.ba
+sgtm.veluxshop.bg
+sgtm.veluxshop.ch
+sgtm.veluxshop.dk
+sgtm.veluxshop.ee
+sgtm.veluxshop.es
+sgtm.veluxshop.hr
+sgtm.veluxshop.hu
+sgtm.veluxshop.ie
+sgtm.veluxshop.it
+sgtm.veluxshop.lt
+sgtm.veluxshop.lv
+sgtm.veluxshop.no
+sgtm.veluxshop.pl
+sgtm.veluxshop.pt
+sgtm.veluxshop.ro
+sgtm.veluxshop.rs
+sgtm.veluxshop.se
 sgtm.velvit.de
 sgtm.venderbys.dk
 sgtm.vendo.at
@@ -276069,6 +276280,7 @@ sgtm.vonk-appartementen.be
 sgtm.voorkappers.be
 sgtm.vora.io
 sgtm.vorauerfriends.com
+sgtm.votrecalendrier.com
 sgtm.vpv.de
 sgtm.vrengenmaritime.no
 sgtm.vrsovicke-jitro.cz
@@ -276083,6 +276295,7 @@ sgtm.wallsandfloors.co.uk
 sgtm.walmark.cz
 sgtm.walurinal.hu
 sgtm.wanderesim.com
+sgtm.wardenaar.com
 sgtm.warnersafari.com
 sgtm.waterboy.com
 sgtm.watermart.gr
@@ -276090,6 +276303,8 @@ sgtm.wavemotor.fi
 sgtm.wealthywomanlawyer.com
 sgtm.wearecosmico.com
 sgtm.web.clickup.com
+sgtm.wedsociety.com
+sgtm.wefly.aero
 sgtm.weforgreen.it
 sgtm.weightmeds.com
 sgtm.welbeck.com
@@ -276104,6 +276319,8 @@ sgtm.werkenbijasito.nl
 sgtm.werkenbijtopaz.nl
 sgtm.westcoastwindows.se
 sgtm.wetarseel.ai
+sgtm.wetona.de
+sgtm.wetona.eu
 sgtm.wflow.com
 sgtm.whaleclicks.com
 sgtm.whatagraph.com
@@ -276188,6 +276405,7 @@ sgtm.zonweringstunter.nl
 sgtm.zooexpert.it
 sgtm.zuluacademy.digital
 sgtm.zuplexestate.co.uk
+sgtm.zuvees.ae
 sgtm.zwitserleven.nl
 sgtm.zzpdaily.nl
 sgtm2.bionike.it
@@ -278058,6 +278276,7 @@ sinkportal.com
 sinks.duckdns.org
 sinmo.chasecenter.com
 sinndrin-matomo-app.cdd.sinndrin.ch
+sinoclick-test.oss-cn-hongkong.aliyuncs.com
 sinoclick.com
 sinolnas.duckdns.org
 sinosoft.duckdns.org
@@ -286270,6 +286489,7 @@ smtp.mardelplata.bluehornet.com
 smtp.mardin.bluehornet.com
 smtp.marfa.bluehornet.com
 smtp.maribor.bluehornet.com
+smtp.marietta.bluehornet.com
 smtp.marina.bluehornet.com
 smtp.marion.bluehornet.com
 smtp.mariposa.bluehornet.com
@@ -286293,7 +286513,6 @@ smtp.massena.bluehornet.com
 smtp.masset.bluehornet.com
 smtp.matagami.bluehornet.com
 smtp.matam.bluehornet.com
-smtp.matamoros.bluehornet.com
 smtp.matane.bluehornet.com
 smtp.maxchessis.bluehornet.com
 smtp.maxton.bluehornet.com
@@ -286515,6 +286734,7 @@ smtp.norilsk.bluehornet.com
 smtp.northbend.bluehornet.com
 smtp.northmyrtlebeach.bluehornet.com
 smtp.northplatte.bluehornet.com
+smtp.norton.bluehornet.com
 smtp.norwayhouse.bluehornet.com
 smtp.norwich.bluehornet.com
 smtp.norwood.bluehornet.com
@@ -287042,7 +287262,6 @@ smtp.westminster.bluehornet.com
 smtp.westpalmbeach.bluehornet.com
 smtp.westpoint.bluehornet.com
 smtp.westport.bluehornet.com
-smtp.westwyalong.bluehornet.com
 smtp.westyorkshire.bluehornet.com
 smtp.wheatland.bluehornet.com
 smtp.wheeling.bluehornet.com
@@ -293708,6 +293927,7 @@ ssc.budgetair.co.uk
 ssc.budgetair.fr
 ssc.budgetair.nl
 ssc.cc.com
+ssc.cedars-sinai.org
 ssc.cleancarboncenters.com
 ssc.cmt.com
 ssc.comedycentral.la
@@ -294018,12 +294238,18 @@ ssgt.personalcheck.co.uk
 ssgtm.1rebel.com
 ssgtm.21century.co.za
 ssgtm.365finance.ie
+ssgtm.adv-slsprd.momentum.co.za
 ssgtm.astkern.de
+ssgtm.azariangrowthagency.com
+ssgtm.beira.com.mx
 ssgtm.bercinda.com
 ssgtm.bloxxbanana.com.br
 ssgtm.blueeye.it
 ssgtm.boweryandgrove.com
+ssgtm.bpmn.io
 ssgtm.brotherbeeshoney.com
+ssgtm.cakedefi.com
+ssgtm.careers.epam.com
 ssgtm.caremaid.net
 ssgtm.cariuma.fr
 ssgtm.centrepatronal.ch
@@ -294033,11 +294259,14 @@ ssgtm.ciovita.com
 ssgtm.citideveloper.com
 ssgtm.clevermartbd.shop
 ssgtm.clip-lok.co.za
+ssgtm.connectionsacademy.com
 ssgtm.corbettlightinglights.com
 ssgtm.craftmadelightinglights.com
 ssgtm.crystoramalightinglights.com
 ssgtm.dahlsgravering.dk
+ssgtm.danfil.cz
 ssgtm.das-handelsregisterauszugportal.de
+ssgtm.debijenkorf.nl
 ssgtm.designersfountainlightinglights.com
 ssgtm.digiexpert.at
 ssgtm.digiexpert.bg
@@ -294069,7 +294298,10 @@ ssgtm.eoriportal.de
 ssgtm.et2lightinglights.com
 ssgtm.exponensia.com
 ssgtm.eznamka24.sk
+ssgtm.fjallraven.com
 ssgtm.foldabox.co.uk
+ssgtm.freeje.com
+ssgtm.futurism.com
 ssgtm.getaffordableinsurance.com
 ssgtm.gewerbeanmeldung-portal.de
 ssgtm.golden-lighting-lights.com
@@ -294077,31 +294309,44 @@ ssgtm.groupbuyservice.com
 ssgtm.grundbuchplattform.de
 ssgtm.hi-tec.co.za
 ssgtm.houseoftones.nl
+ssgtm.iaai.com
 ssgtm.infineon.com
 ssgtm.infobus.eu
+ssgtm.ironplanet.com
 ssgtm.isimtescil.net
+ssgtm.istockphoto.com
+ssgtm.jbl.com.br
+ssgtm.johnsonoutdoors.com
+ssgtm.juku.ameba.jp
 ssgtm.justicedesignlightinglights.com
 ssgtm.kalcolightinglights.com
 ssgtm.kichlerlightinglights.com
 ssgtm.kostuempalast.de
 ssgtm.lebarashop.nl
+ssgtm.lecturas.com
 ssgtm.legalese.co.za
 ssgtm.lifsonlinen.co.za
 ssgtm.lightingnewyork-modernforms.com
 ssgtm.lightingnewyork.com
 ssgtm.livexlightinglights.com
+ssgtm.lonestarlandpartners.com
 ssgtm.lsbu.ac.uk
 ssgtm.maximlightinglights.com
 ssgtm.maxus.hu
 ssgtm.medicard-assistant.com
 ssgtm.mycardbd.app
 ssgtm.mylerzsupplychain.com
+ssgtm.newlook.com
+ssgtm.nlpofnorthtexas.com
 ssgtm.nuvolightinglights.com
 ssgtm.officestation.io
+ssgtm.outdoorlife.com
 ssgtm.parcel2go.com
 ssgtm.paxassistance.com
 ssgtm.paylogic.com
+ssgtm.pindj.dk
 ssgtm.polvoracomunicacao.com.br
+ssgtm.popsci.com
 ssgtm.portalniss.pt
 ssgtm.primusdanmark.dk
 ssgtm.printexplore.shop
@@ -294110,7 +294355,10 @@ ssgtm.purepeckbd.com
 ssgtm.quickcoatingquote.com
 ssgtm.quoizellightinglights.com
 ssgtm.quorumlightinglights.com
+ssgtm.rbauction.com
+ssgtm.reaktor.com
 ssgtm.riverford.co.uk
+ssgtm.rorkjop.no
 ssgtm.rundfunkbeitragportal.de
 ssgtm.sacramentoweddingportraits.com
 ssgtm.sacweddingphotography.com
@@ -294119,27 +294367,36 @@ ssgtm.schoolyogainstitute.com
 ssgtm.searchcompany.co.uk
 ssgtm.shopping4africa.com
 ssgtm.skoncosmetics.com
+ssgtm.skyzone.com
 ssgtm.sonicourses.com
 ssgtm.sportfactory.hu
 ssgtm.sstg.co.za
+ssgtm.stampasi.de
+ssgtm.stampasi.fr
 ssgtm.store.fieldbee.com
 ssgtm.swederm.pl
 ssgtm.techsmith.com
+ssgtm.thedrive.com
 ssgtm.thefishassistant.com
+ssgtm.timberviewpreserve.com
 ssgtm.topfaceegypt.com
 ssgtm.topodesigns.eu
 ssgtm.torokbalazs.com
 ssgtm.troylightinglights.com
 ssgtm.tudomanyosstandup.hu
 ssgtm.tufthappy.com
+ssgtm.twz.com
 ssgtm.ultrabeehealth.co.uk
 ssgtm.uptimeitalia.it
 ssgtm.urbanstems.com
 ssgtm.usafishassistant.com
 ssgtm.veveritaverde.ro
 ssgtm.vidavida.de
+ssgtm.virginmedia.com
 ssgtm.waclightinglights.com
 ssgtm.waddaa.com
+ssgtm.wizards.com
+ssgtm.wwf.ch
 ssgtm.zefirchat.com
 ssgtm.zhar.om
 ssgtm.zlitelightinglights.com
@@ -302871,6 +303128,7 @@ starsvipp.duckdns.org
 start-1.olark.com
 start-2.olark.com
 start.adelaide.edu.au
+start.aftersell.app
 start.conorob.duckdns.org
 start.dahausdigital.com
 start.digitaltext.rtl.de
@@ -317151,6 +317409,7 @@ syn667.duckdns.org
 synacor.112.2o7.net
 synametrics.com
 synap.duckdns.org
+synapoe.com
 synapse-admin.augugusto.duckdns.org
 synapse-da.actonservice.com
 synapse-matrix.duckdns.org
@@ -321657,6 +321916,7 @@ techcenter.duckdns.org
 techclady.duckdns.org
 techcntrl.com
 techconverter.com
+techd-api.cedars-sinai.org
 techdrivethru.com
 techfargosupport3.duckdns.org
 techfenix.duckdns.org
@@ -326877,6 +327137,7 @@ topline.co1.qualtrics.com
 topline.col.qualtrics.com
 toplist.cz
 toplist.eu
+toplist.sk
 toplockvault.duckdns.org
 topmav.duckdns.org
 topmodrol.duckdns.org
@@ -329808,6 +330069,7 @@ track.mrgugu.com
 track.mrjet.se
 track.mspmagtracking.com
 track.mtasrv.net
+track.muddymats.com
 track.mueen-mkh.com
 track.muhammod.com
 track.multicrediario.com.br
@@ -330694,6 +330956,7 @@ tracker.tubecj.com
 tracker.unbxdapi.com
 tracker.unibase.ru
 tracker.v3.speedis.money
+tracker.videomaker.me
 tracker.vinsight.de
 tracker.vitasure.nl
 tracker.waelderhosting.at
@@ -339237,6 +339500,7 @@ up.nytimes.com
 up.rhcc.duckdns.org
 up.rttshop.com.br
 up.soft.360.cn
+up.swordflake.com
 up.upficient.com
 up.vesetas.duckdns.org
 up.wrap.co
@@ -359151,6 +359415,7 @@ wonkden.duckdns.org
 wonkymonkey.duckdns.org
 wonnpdaqya.duckdns.org
 wonnwekflq.duckdns.org
+wonprises.com
 woocashd.duckdns.org
 wood.theoakbedstore.co.uk
 woodahsha.duckdns.org
@@ -371064,6 +371329,7 @@ www2.2ndgear.com
 www2.360visualizer.com
 www2.6fusion.com
 www2.a-counter.kiev.ua
+www2.accedo.tv
 www2.acclivet.com
 www2.acsvalves.com
 www2.acuitybrands.com

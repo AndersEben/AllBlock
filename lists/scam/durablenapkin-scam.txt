@@ -1,7 +1,7 @@
 # Title: AllBlock – durablenapkin Scam Blocklist
 # Description: Scam & Betrug – normalisierte Kopie von https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
-# Last modified: 2026-12-12 19:31 UTC
-# Entries: 2179
+# Last modified: 2026-12-16 15:59 UTC
+# Entries: 2157
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
@@ -212,6 +212,7 @@ ecomicrolab.com
 ecs-online.ffm.to
 edgeupgrade.com
 edwardjhutley107375938786edwardjrhutley70205433153583usps.com
+eksofy.com
 emberio.com
 enchantestore.myshopify.com
 envisiongear.com
@@ -388,7 +389,6 @@ infinityto.com
 info-flirtme.com
 info-milfroom.com
 infosystemsllc.com
-injustice.site
 instant-e-app-for-campaign.github.io
 iphone.quiztionnaire.biz
 iqcreditcheck.com
@@ -412,7 +412,6 @@ kinomaniak.cc
 kinonline.pl
 kisserine.com
 klasykavod.pl
-klelnanzeigen-deutch.confirm542351.info
 kms-pc.com
 kms-tool.com
 kmsauto.info
@@ -602,6 +601,7 @@ onlinefilmy.pl
 onlinekino.pl
 onlinevisa.com
 onlinewideo.pl
+onlyfanstake.pro
 onrunningshop.com
 ontario-energy.com
 oschad.easypayment.me
@@ -614,7 +614,6 @@ padsims.com
 pages.tempisite.com
 paradisevs.com
 path2zillion.com
-pay.avito.avito.avito.www.booking.com-id20341.info
 peekpok.com
 penguinnow.com
 peppatees.com
@@ -672,9 +671,6 @@ rustdesk.pl
 rustdesk.secure-box.de
 sakuradate.com
 saveeeee.myshopify.com
-sber.www.booking.com-id23901.info
-sberbank.pay.avito.avito.avito.avito.com-id02349.info
-sberbank.sber.avito.booking.com-id02349.info
 seagulltee.com
 seans24.com.pl
 seasonsofficial.com
@@ -858,7 +854,6 @@ store.get-kmspico.com
 store.gimp.zendesk.com
 store.glitchy.go2cloud.org
 store.goglle.com
-store.gonedewcopy.live
 store.gtlinfrastructurelimited.com
 store.helpnanacenter.helpscoutdocs.com
 store.heukmsactivator.com
@@ -873,7 +868,6 @@ store.ikiha.com
 store.india.travisa.com
 store.indianetouristvisacoin.wordpress.com
 store.indiavisa.org
-store.injustice.site
 store.instant-e-app-for-campaign.github.io
 store.iphone.quiztionnaire.biz
 store.iqcreditcheck.com
@@ -962,7 +956,6 @@ store.nowefilmyonline.pl
 store.obejrzyj-to.pl
 store.official.olymptrade-my.com
 store.oflike.com
-store.ojlkimed.vip
 store.oldcube.com
 store.olive121407.studio.site
 store.olymptrade-qid.com
@@ -1001,10 +994,6 @@ store.rozomii.info
 store.rsaonlinenow.com.au
 store.rustdesk.secure-box.de
 store.saveeeee.myshopify.com
-store.sberbank.avito.avito.booking.com-id20341.info
-store.sberbank.pay.avito.avito.avito.www.booking.com-id02349.info
-store.sberbank.pay.sber.booking.com-id20341.info
-store.sberbank.pay.www.booking.com-id20341.info
 store.seasonsofficial.com
 store.securevault.top
 store.security-meta.pages.app.br
@@ -1047,7 +1036,6 @@ store.traveldocs.com
 store.travisa.com
 store.trendsharks.com
 store.treverschmelerkris18.myshopify.com
-store.tripinpremiumsnacks.com
 store.trumpsupport.help
 store.turtleclient.xyz
 store.twinsbio.com
@@ -1083,7 +1071,6 @@ store.uschse04.my03.com
 store.vanced-official.com
 store.vessisdeutschland.com
 store.vider-pl.pl
-store.vider.cc
 store.vip100.cc
 store.virustoal.com
 store.visacentral.com
@@ -1103,7 +1090,6 @@ store.webvod.pl
 store.wp3.xyz
 store.wpad.ru
 store.ww25.utilify.me
-store.www.base-vod.pl
 store.xcartpro.com
 store.xvid.social-previews.top
 store.yahhhoo.com
@@ -1337,7 +1323,6 @@ www.bajeczki.org.pl
 www.baltic-pipe-finansowy.blogspot.com
 www.baltic79.wordpress.com
 www.balticpipe.wordpress.com
-www.base-vod.pl
 www.beautysolution24.com
 www.beautyt.shop
 www.beeaar.com
@@ -1428,7 +1413,6 @@ www.crackedpc.org
 www.cracksway.com
 www.cryptot.net
 www.customizerbox.com
-www.cutty.app
 www.cycle100percent.com
 www.czasnakino.pl
 www.czwcvfbc.page.link
@@ -1470,6 +1454,7 @@ www.ecomicrolab.com
 www.ecs-online.ffm.to
 www.edgeupgrade.com
 www.edwardjhutley107375938786edwardjrhutley70205433153583usps.com
+www.eksofy.com
 www.emberio.com
 www.enchantestore.myshopify.com
 www.envisiongear.com
@@ -1634,7 +1619,6 @@ www.infinityto.com
 www.info-flirtme.com
 www.info-milfroom.com
 www.infosystemsllc.com
-www.injustice.site
 www.instant-e-app-for-campaign.github.io
 www.iphone.quiztionnaire.biz
 www.iqcreditcheck.com
@@ -1836,6 +1820,7 @@ www.onlinefilmy.pl
 www.onlinekino.pl
 www.onlinevisa.com
 www.onlinewideo.pl
+www.onlyfanstake.pro
 www.onrunningshop.com
 www.ontario-energy.com
 www.oschad.easypayment.me
@@ -1846,7 +1831,6 @@ www.padsims.com
 www.pages.tempisite.com
 www.pandzee.com
 www.paradisevs.com
-www.pay.avito.avito.avito.avito.com-id20341.info
 www.peekpok.com
 www.penguinnow.com
 www.peppatees.com
@@ -1904,9 +1888,6 @@ www.rustdesk.pl
 www.rustdesk.secure-box.de
 www.sakuradate.com
 www.saveeeee.myshopify.com
-www.sberbank.avito.avito.avito.www.booking.com-id02349.info
-www.sberbank.avito.avito.com-id15421.info
-www.sberbank.avito.com-id23901.info
 www.seagulltee.com
 www.seans24.com.pl
 www.seasonsofficial.com
@@ -2102,13 +2083,11 @@ www.wp3.xyz
 www.wpad.casa
 www.wpad.ru
 www.ww25.utilify.me
-www.www.base-vod.pl
 www.x2em.com
 www.xcartpro.com
 www.xunlei.it
 www.xvid.social-previews.top
 www.yahhhoo.com
-www.yandex.avito.avito.avito.sber.avito.booking.com-id02349.info
 www.yasir252.com
 www.yeswevibe.com
 www.yeyvibe.com
@@ -2149,7 +2128,6 @@ xcartpro.com
 xunlei.it
 xvid.social-previews.top
 yahhhoo.com
-yandex.pay.booking.com-id20341.info
 yasir252.com
 yeswevibe.com
 yeyvibe.com

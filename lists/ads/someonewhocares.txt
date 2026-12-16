@@ -1,7 +1,7 @@
 # Title: AllBlock – Dan Pollock's hosts (someonewhocares)
 # Description: Werbung – normalisierte Kopie von https://someonewhocares.org/hosts/zero/hosts
-# Last modified: 2026-12-12 19:31 UTC
-# Entries: 13117
+# Last modified: 2026-12-16 15:58 UTC
+# Entries: 13118
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://someonewhocares.org/hosts/zero/hosts
@@ -9045,6 +9045,7 @@ social.bidsystem.com
 societegernerale.fr
 societergenerale.fr
 socom.es
+socrepes.shop
 sofaglobal.best
 sofia.whatcaniseeinkiev.info
 softcore.xxxcounter.com

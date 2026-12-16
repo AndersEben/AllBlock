@@ -1,7 +1,7 @@
 # Title: AllBlock – AdAway default blocklist
 # Description: Werbung – normalisierte Kopie von https://adaway.org/hosts.txt
-# Last modified: 2026-12-12 19:31 UTC
-# Entries: 6540
+# Last modified: 2026-12-16 15:58 UTC
+# Entries: 6538
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://adaway.org/hosts.txt
@@ -1877,7 +1877,6 @@ cdn.ayads.co
 cdn.bannersnack.com
 cdn.bizible.com
 cdn.blisspointmedia.com
-cdn.bluebillywig.com
 cdn.blueconic.net
 cdn.bluecore.com
 cdn.boomtrain.com
@@ -6477,7 +6476,6 @@ www.tamgrt.com
 www.tapresearch.com
 www.tns-counter.ru
 www.ugdturner.com
-www.usefomo.com
 www.zergnet.com
 www9.smartadserver.com
 wzrkt.com

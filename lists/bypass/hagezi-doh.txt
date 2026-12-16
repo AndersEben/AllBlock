@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Encrypted DNS Servers
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh.txt
-# Last modified: 2026-12-12 19:31 UTC
-# Entries: 3593
+# Last modified: 2026-12-16 15:59 UTC
+# Entries: 3566
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh.txt
@@ -321,7 +321,6 @@ adguard.tcpu.io
 adguard.tetnet.net
 adguard.theil.dev
 adguard.tiags.fr
-adguard.timoz.fr
 adguard.titov.es
 adguard.treexhd.me
 adguard.trevorpease.me
@@ -411,9 +410,6 @@ adsl.viettel.vn
 aduhai.caksono.com
 adult-filter-dot.dnswarden.com
 ae-agh1.dns.cryptroute.net
-ae-fuj-w-p-1.nashkan.net
-ae-fuj-w-p-2.nashkan.net
-ae-fuj-w-p-3.nashkan.net
 aesop8824.duckdns.org
 affsoft.cc
 africadns1.liquidtelecom.net
@@ -561,7 +557,6 @@ atlantic.dyn1.de
 atris.cyou
 atsilva.link
 au-syd-w-f-1.nashkan.net
-au-syd-w-p-1.nashkan.net
 au.rslvr.eu
 austim.cloud
 aveekay.ddns.net
@@ -757,10 +752,6 @@ ddns.martinmore.online
 ddrneckk1.asuscomm.com
 dds.wpme.pl
 de-adguard.dr3ff1c13nt.com
-de-fra-w-f-1.nashkan.net
-de-fra-w-f-2.nashkan.net
-de-fra-w-f-3.nashkan.net
-de-fra-w-p-1.nashkan.net
 de-fsn-w-p-1.nashkan.net
 de-passage.9273082020.ru
 de.deghy.ir
@@ -1056,13 +1047,13 @@ dns.demon-inc.tw
 dns.dev-umbrellagov.com
 dns.dewei.dev
 dns.dgea.fr
+dns.dget.top
 dns.dhemant.observer
 dns.diarbagus.id
 dns.digitale-gesellschaft.ch
 dns.digitalsize.net
 dns.dimantus.com
 dns.dionperera.com
-dns.dlinders.nl
 dns.dns-53.com
 dns.dns-53.uk
 dns.dns-53.us
@@ -1565,6 +1556,7 @@ dns.resoft.org
 dns.retakecs.com
 dns.reveliq.ai
 dns.rewire.bd
+dns.reytech.web.id
 dns.rgnv.dev
 dns.rhscz.eu
 dns.rin.sh
@@ -1632,7 +1624,6 @@ dns.snaketech.com.br
 dns.sneakypanda.org
 dns.sogemoge.art
 dns.soldier.terumi.club
-dns.spil.co.id
 dns.spirio.fr
 dns.srinivasrao.co.in
 dns.sshub.win
@@ -1758,6 +1749,7 @@ dns.workx.dev
 dns.wryhf.com
 dns.xcapenet.ru
 dns.xdefense.in
+dns.xdp.es
 dns.xhost.tw
 dns.xinwujiang.cn
 dns.xiumu.org
@@ -1791,6 +1783,7 @@ dns.yyaan.com
 dns.yyaan.top
 dns.zarchbox.fr
 dns.zemows.industries
+dns.zfysora.com
 dns.zky666.fun
 dns.zmobiletech.com
 dns.zombire.ru
@@ -1881,7 +1874,6 @@ dns2.sarak.as
 dns2.sarakas.net
 dns2.sillav.dev
 dns2.slowb.ro
-dns2.srv-home.fr
 dns2.st4rs.net
 dns2.thylacine.co.nz
 dns2.vinc.me
@@ -1906,7 +1898,6 @@ dnscache0.ns71.net
 dnscdn.bai0012.com
 dnscloud.pp.ua
 dnsdoh.art
-dnsenc.com
 dnses.alekberg.net
 dnsforfamily.com
 dnsforge.de
@@ -2049,7 +2040,6 @@ doh.kosein.dev
 doh.lacontrevoie.fr
 doh.li
 doh.libredns.gr
-doh.libredns.org
 doh.luigi.nexific.it
 doh.lujiacai.top
 doh.lv
@@ -2295,12 +2285,6 @@ galileo.math.unipd.it
 gamdns.duckdns.org
 gatepro.duckdns.org
 gateway.fomichev.cloud
-gb-cov-w-f-1.nashkan.net
-gb-cov-w-f-2.nashkan.net
-gb-cov-w-p-1.nashkan.net
-gb-lon-w-f-1.nashkan.net
-gb-lon-w-p-1.nashkan.net
-gb-lon-w-p-2.nashkan.net
 gc.cyberbeta.cn
 gcpddns.duckdns.org
 gdn01.dnscry.pt
@@ -2482,6 +2466,7 @@ httpdnsmultiapi.meituan.com
 httpdnsmultiapivip.meituan.com
 httpdnsvip.meituan.com
 httpsdns.baidu.com
+hungary.privacy-dns.pw
 huntllcx.cn
 huv01.dnscry.pt
 hydra.plan9-ns1.com
@@ -2502,6 +2487,7 @@ immich.rokian.net
 inadsware.ddns.net
 incaseineeditoneday.com
 ind01.dnscry.pt
+india.privacy-dns.pw
 ines.zfn.uni-bremen.de
 inpssh.online
 internetfilterpayson.duckdns.org
@@ -2654,6 +2640,7 @@ lion.dns.qwer.pw
 lion.yazilimatolye.com
 lis01.dnscry.pt
 lis02.dnscry.pt
+lite.xdp.es
 llk01.dnscry.pt
 loadlow.me
 logs.danamas.net
@@ -2809,9 +2796,6 @@ nikita-dns.duckdns.org
 nilfheim.asguardian.de
 ningyan.top
 nitter.ujwie.co
-nl-ams-w-p-1.nashkan.net
-nl-dro-w-f-1.nashkan.net
-nl-dro-w-p-1.nashkan.net
 nl.berov.ru
 nl.dns.privex.io
 nl.dns.shx.su
@@ -2846,7 +2830,6 @@ ns.kubiskap.eu
 ns.mtsoln.com
 ns.net.kg
 ns.ral9005.org
-ns.solutics.ec
 ns.solutionsbest.de
 ns.trcnet.fi
 ns0.fdn.fr
@@ -3112,8 +3095,6 @@ rix01.dnscry.pt
 rjaldorau.com
 rmdns26.co.uk
 ro-bu.foxyfy.net
-ro-buc-w-f-1.nashkan.net
-ro-buc-w-p-1.nashkan.net
 roadesdyn.go.ro
 rockstars.netphoenix.ru
 rockwell.website
@@ -3183,8 +3164,6 @@ service.broe.ru
 servis4u.top
 setayou.home.kg
 sg-119.cattery.work
-sg-w-f-1.nashkan.net
-sg-w-p-1.nashkan.net
 sg.101818.xyz
 sg.rslvr.eu
 sg.yepdns.com
@@ -3274,6 +3253,7 @@ svg33.eu
 sw1.cloud-test.ru
 swagatosikdar.in
 swe.try-dns.com
+sweden.privacy-dns.pw
 sweethome.in.eu.org
 switzerland.privacy-dns.pw
 syd.adfilter.net
@@ -3385,16 +3365,9 @@ ur.hytec.org
 uranus.plonknet.com
 urology.wiki
 us-ash-w-f-1.nashkan.net
-us-chi-w-f-1.nashkan.net
-us-chi-w-p-1.nashkan.net
 us-dal-w-p-1.nashkan.net
 us-hil-w-f-1.nashkan.net
 us-hil-w-p-1.nashkan.net
-us-jac-w-f-1.nashkan.net
-us-jac-w-p-1.nashkan.net
-us-kan-w-f-1.nashkan.net
-us-kan-w-p-1.nashkan.net
-us-lax-w-f-1.nashkan.net
 us-ny.foxyfy.net
 us-nyc-w-f-1.nashkan.net
 us-nyc-w-p-1.nashkan.net
