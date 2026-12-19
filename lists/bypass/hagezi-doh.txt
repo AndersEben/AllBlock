@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Encrypted DNS Servers
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh.txt
-# Last modified: 2026-12-16 15:59 UTC
-# Entries: 3566
+# Last modified: 2026-12-19 09:32 UTC
+# Entries: 3561
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh.txt
@@ -1086,7 +1086,6 @@ dns.edc-pws.com
 dns.eddi.net
 dns.edgeburnmedia.com
 dns.edgeworkssystems.ca
-dns.edgy.network
 dns.edison42.dev
 dns.efficientdocuments.com
 dns.ekinao.com
@@ -2536,7 +2535,6 @@ jonzalvo.duckdns.org
 josephfamily.org
 joshberg.org
 jp-to.foxyfy.net
-jp-tyo-w-p-1.nashkan.net
 jp.559299366.xyz
 jp.95576.app
 jp.dns.bliod.eu.org
@@ -2557,7 +2555,6 @@ jxzn.172896.xyz
 k03.dedyn.io
 k3n.pw
 ka4tmb.duckdns.org
-kaandikec.com
 kaiser.int.eu.org
 kaiwu.xyz
 kakawka05.duckdns.org
@@ -2796,6 +2793,7 @@ nikita-dns.duckdns.org
 nilfheim.asguardian.de
 ningyan.top
 nitter.ujwie.co
+nl-nod2.mineweb.cc
 nl.berov.ru
 nl.dns.privex.io
 nl.dns.shx.su
@@ -3111,7 +3109,6 @@ rpz-public-resolver1.rrdns.pch.net
 rsanchez88.duckdns.org
 rudolphdesigns.com
 rumpelsepp.org
-russia5992.duckdns.org
 rwkdwpwsyv48.mikopono.nl
 rx.techomespace.com
 s.hd440.de
@@ -3369,8 +3366,6 @@ us-dal-w-p-1.nashkan.net
 us-hil-w-f-1.nashkan.net
 us-hil-w-p-1.nashkan.net
 us-ny.foxyfy.net
-us-nyc-w-f-1.nashkan.net
-us-nyc-w-p-1.nashkan.net
 us-saj-w-f-1.nashkan.net
 us-saj-w-p-1.nashkan.net
 us-sj.foxyfy.net

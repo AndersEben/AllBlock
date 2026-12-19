@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Native Tracker – Apple
 # Description: Tracking & Telemetrie – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.apple.txt
-# Last modified: 2026-12-16 15:59 UTC
-# Entries: 98
+# Last modified: 2026-12-19 09:32 UTC
+# Entries: 97
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.apple.txt
@@ -44,7 +44,6 @@ iadcontent.apple.com
 iadmoo.apple.com
 iadsdk.apple.com
 iadsdk.apple.com.akadns.net
-iadsdk.apple.com.edgekey.net
 iadworkbench.apple.com
 idiagnostics-mdn1.apple.com
 idiagnostics.apple.com

@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Native Tracker – OPPO/Realme
 # Description: Tracking & Telemetrie – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.oppo-realme.txt
-# Last modified: 2026-12-16 15:59 UTC
-# Entries: 514
+# Last modified: 2026-12-19 09:32 UTC
+# Entries: 512
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.oppo-realme.txt
@@ -55,8 +55,6 @@ appconf-ocs-sgp.heytapdl.com
 appconf-ocs-us.heytapdl.com
 appconf-sgp.heytapdl.com
 appconf.heytapdownload.com
-bdapi-ads-in.heytapmobile.com
-bdapi-ads-sg.heytapmobile.com
 br.ekatox.com
 browser-api-au.heytapmobile.com
 browser-api-br.heytapmobile.com

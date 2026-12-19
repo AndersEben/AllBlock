@@ -1,7 +1,7 @@
 # Title: AllBlock – AdGuard Mobile Ads (r-a-y)
 # Description: Werbung – normalisierte Kopie von https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileAds.txt
-# Last modified: 2026-12-16 15:58 UTC
-# Entries: 911
+# Last modified: 2026-12-19 09:32 UTC
+# Entries: 922
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileAds.txt
@@ -263,7 +263,9 @@ api.appnxt.net
 api.bridgeoos.com
 api.brs.intl.miui.com
 api.cloudmobi.net
+api.fanzz.tech
 api.fusepowered.com
+api.haobird.site
 api.itpub.cloud
 api.kickoffo.site
 api.mediation.amberweather.com
@@ -346,6 +348,7 @@ blogads.com
 blueduckredapple.com
 boostads.net
 brealtime.com
+bridge.beteen.tech
 bstgms4y.com
 bstream.channelcom.tech
 bu1.duba.com
@@ -578,6 +581,7 @@ mad.mobisky.pl
 madnet.ru
 mads.amazon.com
 manage.com
+manartrol.online
 marketing.mangacopy.com
 maticooads.com
 matrix.dailyinnovation.biz
@@ -590,6 +594,7 @@ medialand.ru
 mediation.goog
 mediation.unity3d.com
 meendocash.com
+meta.rtb.hurelax.com
 metamx.com
 mgage.com
 mi.gdt.qq.com
@@ -660,6 +665,8 @@ nkis.nikkei.com
 novostimira.biz
 noxagile.duapp.com
 numbers.md
+nuyila-nvp.maraz.tech
+nvskydaro.run
 nycp-hlb.dvgtm.akadns.net
 ob.leap.app
 oclasrv.com
@@ -669,6 +676,7 @@ offerwall-adnative.com
 offerwall.yandex.net
 ogads-pa.clients6.google.com
 onlineapi.youappi.com
+ontontors.com
 open.e.kuaishou.cn
 open.e.kuaishou.com
 open.isnssdk.com
@@ -691,6 +699,7 @@ pangolin16.sgsnssdk.com
 parrot-flow.com
 partnerearning.com
 pasta.esfile.duapps.com
+pavirobe.run
 pavoshare.com
 perf-events.cloud.unity3d.com
 pflexads.com
@@ -741,6 +750,7 @@ rainmaker4.production-public.tubi.io
 rayjump.com
 redtram.com
 reqde.sooplive.com
+res.xmoky.tech
 restartad.com
 reward-api.csjplatform.com
 richlifeads.ru
@@ -787,6 +797,7 @@ skadnetwork.singular.net
 skadsdk.appsflyer.com
 skt-asum.com
 smilered.com
+sober.hely.tech
 socdm.com
 sonicsads.com
 sonobi.com

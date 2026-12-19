@@ -1,7 +1,7 @@
 # Title: AllBlock – ShadowWhisperer Tracking
 # Description: Tracking & Telemetrie – normalisierte Kopie von https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking
-# Last modified: 2026-12-16 15:59 UTC
-# Entries: 134842
+# Last modified: 2026-12-19 09:32 UTC
+# Entries: 134840
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking
@@ -21990,7 +21990,6 @@ boar.indieweb.org
 board.de
 boavista.ondec.com.br
 bob.budgetthing.nl
-bob.dmpxs.com
 bobcat.pronounce.technology
 bobcat.snapshooter.io
 bobcat.wdng-fotograf.de
@@ -92198,6 +92197,7 @@ setup.dcu.dk
 sev.seevilla.at
 seva.sevasatkar.com
 seven.com
+sevenlytics.com
 sever.clodoaldopinho.com.br
 sever.shilpomoy.com
 severspate.jhonizini.com.br
@@ -112021,8 +112021,6 @@ starget.airmiles.ca
 starget.beneplace.com
 starget.bestoforlando.com
 starget.bestofvegas.com
-starget.dev15plumbenefits.ebgaffiliates.com
-starget.dev8plumbenefits.ebgaffiliates.com
 starget.huntington.com
 starget.ladbrokes.be
 starget.latrobe.edu.au
@@ -123236,7 +123234,6 @@ t.zukr.co.uk
 t066.anwb.nl
 t0wrp0ob.com
 t1.edm.greencrossvets.com.au
-t1.gstatic.com
 t1.tacdn.com
 t1.wodboard.com
 t11.identity.aikyam.com
@@ -123262,7 +123259,6 @@ t13.thetravel.com
 t13.upworthy.com
 t13.venturebeat.com
 t133.sun-sentinel.com
-t2.gstatic.com
 t2.hulu.com
 t2.huluim.com
 t2.plino.ai
@@ -127988,6 +127984,7 @@ tracking.psecu.com
 tracking.psychicoz.com
 tracking.puglia.network
 tracking.pulsehealth.tech
+tracking.punt.com
 tracking.puredigitalmarketing.com
 tracking.rabbits.world
 tracking.rainrebel.de
@@ -133317,6 +133314,7 @@ wowoferty.pl
 wowoffers24.com
 wowpromo.pl
 wowpromo24.com
+wowtraffic.pl
 wowtrendy.pl
 wowxmedia.com
 wowzi.co

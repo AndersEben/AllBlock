@@ -1,7 +1,7 @@
 # Title: AllBlock – Peter Lowe's Ad and tracking server list
 # Description: Werbung – normalisierte Kopie von https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext
-# Last modified: 2026-12-16 15:58 UTC
-# Entries: 3581
+# Last modified: 2026-12-19 09:32 UTC
+# Entries: 3579
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext
@@ -601,6 +601,7 @@ ads1.msn.com
 ads1.virtual-nights.com
 ads10.speedbit.com
 ads180.com
+ads2-adnow.com
 ads2.contentabc.com
 ads2.femmefab.nl
 ads2.gamecity.net
@@ -694,6 +695,7 @@ adserverxxl.de
 adservice.google.com
 adservice.google.com.mt
 adserving.unibet.com
+adservingfactory.com
 adservingfront.com
 adservrs.com
 adservrs.com.edgekey.net
@@ -858,7 +860,6 @@ als-svc.nytimes.com
 amazingcounters.com
 amazon-adsystem.com
 americash.com
-ampscamp.net
 amung.us
 analytics-fe.digital-cloud-prem.medallia.eu
 analytics-production.hapyak.com
@@ -893,7 +894,6 @@ analytics.tempy.email
 analytics.tiktok.com
 analytics.xelondigital.com
 analytics.yahoo.com
-analyticsapi.happypancake.net
 ancientact.com
 androiddownload.net
 aniview.com
@@ -1347,6 +1347,7 @@ communications.melitaltd.com
 compactbanner.com
 comparereaction.com
 compilework.com
+comprabanner.it
 conditionchange.com
 conductrics.com
 confiant-integrations.net
@@ -1396,7 +1397,6 @@ counter.snackly.co
 counter.yadro.ru
 counting.kmindex.ru
 coupling-media.de
-cowbelltime.com
 coxmt.com
 cozyhillside.com
 cpalead.com
@@ -1508,7 +1508,6 @@ dockdigestion.com
 dogcollarfavourbluff.com
 domaining.in
 domdex.com
-doqpm.click
 dotmetrics.net
 dotomi.com
 doubleclick.com
@@ -1606,6 +1605,7 @@ evadavdsp.pro
 evencoating.com
 eventexistence.com
 events-eu.freshsuccess.com
+events-temp.artlist.io
 events-us.freshsuccess.com
 events.hotjar.io
 everestads.net
@@ -1893,7 +1893,6 @@ iad.anm.co.uk
 iadnet.com
 ibillboard.com
 icptrack.com
-icywinter.com
 id5-sync.com
 idealadvertising.net
 idevaffiliate.com
@@ -1912,7 +1911,6 @@ imagecash.net
 images-pw.secureserver.net
 img.prohardver.hu
 imgpromo.easyrencontre.com
-immensehoney.com
 imonomy.com
 imp.i312864.net
 impchkdsp.com
@@ -1960,7 +1958,6 @@ internalcondition.com
 internetfuel.com
 interreklame.de
 ioam.de
-ip.ro
 iperceptions.com
 ipredictive.com
 ipstack.com
@@ -2362,6 +2359,7 @@ neudesicmediagroup.com
 newads.bangbros.com
 newnet.qsrch.com
 newnudecash.com
+news-bobeho.com
 news-cdn.site
 newsadsppush.com
 newsbotnet.com
@@ -2409,7 +2407,6 @@ offer.sponsorpay.com
 offerforge.com
 offermatica.com
 offers.gateway-lts450.com
-offers.ltsc-has.com
 offshoregeology.com
 ogads-pa.googleapis.com
 oglasi.posjetnica.com
@@ -2821,6 +2818,7 @@ s.adroll.com
 s.appreports.net
 s.click.aliexpress.com
 s.dmmew.com
+s.ocado.com
 s.onlinharshmadia.com
 s.uuidksinc.net
 s20dh7e9dh.com
@@ -2871,7 +2869,6 @@ sedotracker.com
 segment-cdn.producthunt.com
 selectivesummer.com
 semasio.net
-sendmepixel.com
 seraphichorizon.com
 serendipityecho.com
 serv0.com
@@ -2962,7 +2959,6 @@ soicos.com
 sombersea.com
 sombersquirrel.com
 sombersurprise.com
-somniture.stuff.co.nz
 somoaudience.com
 sonobi.com
 sourcepoint.vice.com
@@ -3270,6 +3266,7 @@ trackedlink.net
 trackedweb.net
 tracker.bannerflow.com
 tracker.cdnbye.com
+tracker.clawodoo.com
 tracker.colatv88xb.cc
 tracker.icerocket.com
 tracker.metricool.com
@@ -3363,6 +3360,7 @@ tubemogul.com
 tumbleicicle.com
 turboadv.com
 turn.com
+tvscipixel.com
 twelvedawn.com
 twisty.net
 twittad.com

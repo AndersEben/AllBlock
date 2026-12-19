@@ -1,7 +1,7 @@
 # Title: AllBlock – Fabrice Prigent – Ads (Firebog)
 # Description: Werbung – normalisierte Kopie von https://v.firebog.net/hosts/Prigent-Ads.txt
-# Last modified: 2026-12-16 15:58 UTC
-# Entries: 4269
+# Last modified: 2026-12-19 09:32 UTC
+# Entries: 4270
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://v.firebog.net/hosts/Prigent-Ads.txt
@@ -1692,6 +1692,7 @@ captainbicycle.com
 carambo.la
 carbonads.com
 carbonads.net
+cargrasp.com
 cartsrv.com
 carwatchonline.info
 casalemedia.com
