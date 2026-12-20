@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Native Tracker – Xiaomi
 # Description: Tracking & Telemetrie – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.xiaomi.txt
-# Last modified: 2026-12-19 09:32 UTC
-# Entries: 364
+# Last modified: 2026-12-20 08:18 UTC
+# Entries: 365
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.xiaomi.txt
@@ -246,6 +246,7 @@ nginx.34.sec.miui.com
 nl.rcd.ptqy.gitv.tv
 nl.tv.global.mi.com
 notice.game.xiaomi.com
+nr.mi.com
 o2o.api.xiaomi.com
 openapi.vip.ptqy.gitv.tv
 ota.cdn.pandora.xiaomi.com

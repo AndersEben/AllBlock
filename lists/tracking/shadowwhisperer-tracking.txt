@@ -1,7 +1,7 @@
 # Title: AllBlock – ShadowWhisperer Tracking
 # Description: Tracking & Telemetrie – normalisierte Kopie von https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking
-# Last modified: 2026-12-19 09:32 UTC
-# Entries: 134840
+# Last modified: 2026-12-20 08:18 UTC
+# Entries: 134842
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking
@@ -38040,7 +38040,6 @@ financialservices.nada.org
 financialservices.teranet.ca
 finch.condita.co.uk
 find-ip.net
-findfiles.net
 findmydevice-pa.googleapis.com
 findmyip.org
 findologic.com
@@ -131021,6 +131020,7 @@ vampirebat.jake8n.com
 vampirebat.tinamrak.com
 vampiresqu.minimanaged.com
 vampn.calpaktravel.com
+vandorise.com
 vandra.ai
 vanfireworks.com
 vanillaforums.com
@@ -133375,8 +133375,10 @@ ws4rfx8hjk.com
 ws5cujkl.com
 wsainc.com
 wsassets.sincrod.com
+wsd5sn5p.com
 wsgeoip.pdf-suite.com
 wsknow.net
+wslqob32asi.com
 wss.hrs.de
 wss.media
 wsstm.4gvn.com

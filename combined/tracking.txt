@@ -1,7 +1,7 @@
 # Title: AllBlock – Tracking & Telemetrie
 # Description: Tracker, Analytics, Session-Replay, Geräte-/Betriebssystem-Telemetrie
-# Last modified: 2026-12-19 09:32 UTC
-# Entries: 379722
+# Last modified: 2026-12-20 08:18 UTC
+# Entries: 379726
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - EasyPrivacy (Firebog) (https://v.firebog.net/hosts/Easyprivacy.txt)
@@ -222747,6 +222747,7 @@ nr.jarvis3.duckdns.org
 nr.kominov.duckdns.org
 nr.max-home-dash.duckdns.org
 nr.mberube.duckdns.org
+nr.mi.com
 nr.mirrmurr.duckdns.org
 nr.nextlgsdp.com
 nr.noelleeming.co.nz
@@ -342116,6 +342117,7 @@ vanderstelt.duckdns.org
 vandijkkoopman.duckdns.org
 vandiver.duckdns.org
 vandiver21.duckdns.org
+vandorise.com
 vandra.ai
 vandras.duckdns.org
 vandy.duckdns.org
@@ -360344,6 +360346,7 @@ wscaraxytol.duckdns.org
 wschulerag.duckdns.org
 wscloud.duckdns.org
 wscxzs.duckdns.org
+wsd5sn5p.com
 wsdqdcayji.duckdns.org
 wsdrf.duckdns.org
 wsdy6pksnpcoperategovernmenttgpdagentx.duckdns.org
@@ -360372,6 +360375,7 @@ wskkefjagk.duckdns.org
 wsknow.net
 wskor.duckdns.org
 wslbc.duckdns.org
+wslqob32asi.com
 wsmcdn.audioeye.com
 wsmdocnaeo.duckdns.org
 wsmgyilpze.duckdns.org

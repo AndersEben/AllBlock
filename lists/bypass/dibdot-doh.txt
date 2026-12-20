@@ -1,6 +1,6 @@
 # Title: AllBlock – dibdot DoH Domains
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/dibdot/DoH-IP-blocklists/master/doh-domains.txt
-# Last modified: 2026-12-19 09:32 UTC
+# Last modified: 2026-12-20 08:18 UTC
 # Entries: 1407
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
@@ -66,7 +66,6 @@ adguard.kantinyoyok.xyz
 adguard.kasbot.net
 adguard.kiboko.it
 adguard.lege.despagne.net
-adguard.londonwebnerd.cloud
 adguard.maison.gifino.fr
 adguard.meddy94.de
 adguard.neon0404.space
@@ -127,6 +126,7 @@ armorrush.eu.org
 asia.tri-dns.net
 at.pzhg.me
 atl01.dnscry.pt
+atris.cyou
 au-syd-w-f-1.nashkan.net
 au-syd.doh.sb
 au01.dns4me.net
@@ -208,6 +208,7 @@ de-fra.doh.sb
 de-fsn-w-p-1.nashkan.net
 de.dns.privex.io
 de01.dns4me.net
+deep-henchman-excuse.cfd
 deic-lgb.anycast.censurfridns.dk
 deic-lgb.anycast.uncensoreddns.org
 deic-ore.anycast.censurfridns.dk
@@ -878,7 +879,6 @@ dot1.appliedprivacy.net
 dotdns.cryptroute.com
 doth.huque.com
 draco.plan9-ns2.com
-droyd.top
 dtw01.dnscry.pt
 dub01.dnscry.pt
 dukun.de
@@ -1070,7 +1070,6 @@ mask.icloud.com
 masters-of-cloud.de
 max.rethinkdns.com
 mci01.dnscry.pt
-meganerd.nl
 megumin.is.my.waifu.cz
 mel01.dnscry.pt
 mia01.dnscry.pt
@@ -1087,6 +1086,7 @@ muc01.dnscry.pt
 muli.stusta.mhn.de
 multi.dns.marbledfennec.net
 muxyuji.ru
+myatris.sbs
 n5.lsasss.com
 najiakeji.top
 nanopi.cybergroove.net

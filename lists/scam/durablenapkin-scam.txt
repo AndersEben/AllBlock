@@ -1,7 +1,7 @@
 # Title: AllBlock – durablenapkin Scam Blocklist
 # Description: Scam & Betrug – normalisierte Kopie von https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
-# Last modified: 2026-12-19 09:32 UTC
-# Entries: 2148
+# Last modified: 2026-12-20 08:18 UTC
+# Entries: 2149
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
@@ -43,7 +43,6 @@ allergyfl.com
 allstarshirt.com
 allupdatenow.com
 altruetech.com
-altwi-zgs.com
 amlbot.request.report
 amorpulse.com
 animeshoppers.com
@@ -165,6 +164,7 @@ crackedpc.org
 cracksway.com
 cryptot.net
 customizerbox.com
+cutty.app
 cycle100percent.com
 czasnakino.pl
 czwcvfbc.page.link
@@ -362,6 +362,7 @@ india-visa-online.com
 india-visas.org
 india.travisa.com
 indiae-visa.com
+indiaeta.com
 indiaevisas.org
 indiaevisaservice.com
 indiaimmigration.org
@@ -598,6 +599,7 @@ onlinefilmy.pl
 onlinekino.pl
 onlinevisa.com
 onlinewideo.pl
+onlyfanstake.pro
 onrunningshop.com
 ontario-energy.com
 oschad.easypayment.me
@@ -667,10 +669,8 @@ rustdesk.pl
 rustdesk.secure-box.de
 sakuradate.com
 saveeeee.myshopify.com
-seagulltee.com
 seans24.com.pl
 seasonsofficial.com
-securevault.top
 security-meta.pages.app.br
 sedark.com
 selamatpinjam.space
@@ -990,11 +990,11 @@ store.rsaonlinenow.com.au
 store.rustdesk.secure-box.de
 store.saveeeee.myshopify.com
 store.seasonsofficial.com
+store.securevault.top
 store.security-meta.pages.app.br
 store.serialefilmy.pl
 store.showapparels.com
 store.shy-boat-90ce.jiko728928922.workers.dev
-store.signpify.com
 store.skincheap.com
 store.smartuniswap.xyz
 store.softgetpc.com
@@ -1239,6 +1239,7 @@ voucheras.com
 w0-eg-d12-de-yd-nka-ne-rklkyazwo0.vercel.app
 wadahlapak.top
 wallpaperflare.com
+wareeb.pk
 watchmark.shop
 wavetshirt.com
 wazofurniture.com
@@ -1404,6 +1405,7 @@ www.crackedpc.org
 www.cracksway.com
 www.cryptot.net
 www.customizerbox.com
+www.cutty.app
 www.cycle100percent.com
 www.czasnakino.pl
 www.czwcvfbc.page.link
@@ -1879,10 +1881,8 @@ www.rustdesk.pl
 www.rustdesk.secure-box.de
 www.sakuradate.com
 www.saveeeee.myshopify.com
-www.seagulltee.com
 www.seans24.com.pl
 www.seasonsofficial.com
-www.securevault.top
 www.security-meta.pages.app.br
 www.sedark.com
 www.selamatpinjam.space
@@ -2060,6 +2060,7 @@ www.voucheras.com
 www.w0-eg-d12-de-yd-nka-ne-rklkyazwo0.vercel.app
 www.wadahlapak.top
 www.wallpaperflare.com
+www.wareeb.pk
 www.watchmark.shop
 www.wavetshirt.com
 www.wazofurniture.com

@@ -1,7 +1,7 @@
 ! Title: AllBlock – Scam & Betrug
 ! Description: Fake-Shops, Betrugsseiten, Spam, Redirect-Fallen
-! Last modified: 2026-12-19 09:32 UTC
-! Entries: 888339
+! Last modified: 2026-12-20 08:18 UTC
+! Entries: 888353
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - HaGeZi Fake (Fake-Shops, Scam) (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt)
@@ -2574,7 +2574,6 @@
 ||1-q.asia^
 ||1-qhelicopter.tk^
 ||1-reorder.com^
-||1-rx-shop.com^
 ||1-sdvd.online^
 ||1-search-engine-marketing.net^
 ||1-taobao.vip^
@@ -60428,7 +60427,6 @@
 ||allstatetechsupport.com^
 ||allstatuswhatsapp.com^
 ||allsteroidpharmacy.com^
-||allstickers.org^
 ||allsudden.tk^
 ||allsung.shop^
 ||allsupport-llc.site^
@@ -61481,7 +61479,6 @@
 ||altus-monvexsoft.com^
 ||altusfund.com^
 ||altuswap.icu^
-||altwi-zgs.com^
 ||altybit.com^
 ||alubaba.nl^
 ||alucast.xyz^
@@ -88431,6 +88428,7 @@
 ||backfaster.tk^
 ||backfit-conquer.stream^
 ||backfit.stream^
+||backformen-onsale.com^
 ||backformen-shop.com^
 ||backformensale.com^
 ||backformset.de^
@@ -92969,6 +92967,7 @@
 ||bbq.crabdance.com^
 ||bbq.tech.com^
 ||bbq.vmibaudos.sa.com^
+||bbqaccessoriessale.com^
 ||bbqd.info^
 ||bbqfs.blogspot.is^
 ||bbqfs.blogspot.lu^
@@ -94010,6 +94009,7 @@
 ||beamedicalalertnow.live^
 ||beamedicalalertone.live^
 ||beamedicalalertrad.live^
+||beamg.de^
 ||beaming.sbs^
 ||beamingwise.com^
 ||beamingwise.net^
@@ -102137,6 +102137,7 @@
 ||beyzayagiz.online^
 ||bezahlenmitbitcoin.com^
 ||bezbab.zzz.com.ua^
+||beze.co^
 ||bezemchsell.shop^
 ||bezer.net^
 ||beziehungspersoenlichkeit.de^
@@ -146779,6 +146780,7 @@
 ||claimsbeniibibe.vercel.app^
 ||claimscustomer-ftx.com^
 ||claimservices.tk^
+||claimshub.xyz^
 ||claimsluck1.vercel.app^
 ||claimsluck10a.vercel.app^
 ||claimsluck2.vercel.app^
@@ -175721,6 +175723,7 @@
 ||cuttles.stream^
 ||cuttrispupshome.com^
 ||cuttsjoan.shop^
+||cutty.app^
 ||cutuergriff.shop^
 ||cutvqfact.life^
 ||cutworm.stream^
@@ -201655,6 +201658,7 @@
 ||dwrssneakerssale.com^
 ||dwrud.shop^
 ||dwrwbn.shop^
+||dws-international.com^
 ||dws17.com^
 ||dwsdpyhfkfq.shop^
 ||dwsepkayznvenxzm.shop^
@@ -234736,6 +234740,7 @@
 ||fewmonth.ml^
 ||fewmonth.tk^
 ||fewo-fiedler.de^
+||fewolio.de^
 ||fewspaces.com^
 ||fewuzeverify.com^
 ||fex.bvbg.dns-dynamic.net^
@@ -241529,6 +241534,7 @@
 ||fleurieuitsupport.com^
 ||fleuriste-amazonie.fr^
 ||fleuristeenligne.com^
+||fleurops.com^
 ||fleurs-remise.com^
 ||fleurschiavo.shop^
 ||fleursjardinier.com^
@@ -243459,6 +243465,7 @@
 ||folderurl.com^
 ||folderzip.com^
 ||folding-knifesale.com^
+||foldingboxesstore.com^
 ||foldingfurniturehub.shop^
 ||foldingknifeshop.com^
 ||foldinglockshop.com^
@@ -282312,7 +282319,6 @@
 ||greencrestcapitalpro.com^
 ||greencrossdelivery.net^
 ||greencrosspharmacy.online^
-||greendax.com^
 ||greendew.info^
 ||greendotsweeps.godaddysites.com^
 ||greenecotimes.com^
@@ -321006,6 +321012,7 @@
 ||indiadcdavpost.com^
 ||indiae-visa.com^
 ||indiaearningguide.com^
+||indiaeta.com^
 ||indiaevisa-application.com^
 ||indiaevisa.org^
 ||indiaevisas.org^
@@ -322393,6 +322400,7 @@
 ||infosbitcoin.com^
 ||infosbitcoin.fr^
 ||infosboxpromobile.godaddysites.com^
+||infoscrypto.com^
 ||infosdujour.info^
 ||infose9ver.weebly.com^
 ||infosecpost.com^
@@ -346074,6 +346082,7 @@
 ||karep.ru^
 ||karesiasansor.com^
 ||karfsfgxs-virus.bid^
+||karger-agentur.de^
 ||kargicakcicekci.com^
 ||kargo.ptt-gonderitakip.org^
 ||karhusklep.com^
@@ -359832,6 +359841,7 @@
 ||lasportivalink.com^
 ||lasportivaoutdoor.com^
 ||lasportivaoutlet.de^
+||lasportivas.at^
 ||lasportivaschuhe.at^
 ||lasportivasverige.com^
 ||lasportivaworld.com^
@@ -370396,7 +370406,6 @@
 ||llowll.net^
 ||llown.unrulymag.com^
 ||lloyd-australia.com^
-||lloyd.co.at^
 ||lloyd65-official.com^
 ||lloydnederland.com^
 ||lloydnlsale.com^
@@ -418419,7 +418428,6 @@
 ||mycruisecasino.info^
 ||mycrypto-com-auth.webflow.io^
 ||mycrypto.com^
-||mycrypto24.com^
 ||mycryptoalerts.info^
 ||mycryptocointrader.com^
 ||mycryptogram.blogspot.co.id^
@@ -418979,7 +418987,6 @@
 ||myhandshops.myshopify.com^
 ||myhank.hu^
 ||myhank.pl^
-||myhanna.de^
 ||myhappydelivery.com^
 ||myhappypuppys.net^
 ||myhard.info^
@@ -442971,6 +442978,7 @@
 ||officialessentialshoodie.ca^
 ||officialeurocharts.com^
 ||officialfirstbitcoinkid.com^
+||officialfixdessertchocolatier.com^
 ||officialfiyamancarts.com^
 ||officialflagpole.top^
 ||officialflashoffer.com^
@@ -449501,6 +449509,7 @@
 ||onlyfanssuccess.net^
 ||onlyfanssux.com^
 ||onlyfansswitzerland.ch^
+||onlyfanstake.pro^
 ||onlyfanstalent.co.uk^
 ||onlyfanstalent.com^
 ||onlyfanstalentos.com^
@@ -485784,7 +485793,6 @@
 ||pringcorfashion.shop^
 ||prinicnik.com^
 ||prinosibtc.live^
-||prinsale.com^
 ||prinstagram.com^
 ||print-airway.tk^
 ||print-delivery.com^
@@ -509154,6 +509162,7 @@
 ||radteilewahl.com^
 ||radtel.shop^
 ||radtraum.com^
+||radtrikotoutlet.de^
 ||radtrikottourdefrance.de^
 ||radujy.com^
 ||radulas.stream^
@@ -538056,7 +538065,6 @@
 ||seagull-shops.com^
 ||seagulls.stream^
 ||seagullshop.org^
-||seagulltee.com^
 ||seahamcorner.eu^
 ||seahawks.nfljersey.us.com^
 ||seahorseolympics.com^
@@ -540446,7 +540454,6 @@
 ||secureurweb.live^
 ||secureurweb.online^
 ||secureurweb.xyz^
-||securevault.top^
 ||secureventurecapital.com^
 ||secureverication-accountinfo.com^
 ||secureverify1.com^
@@ -554073,6 +554080,7 @@
 ||skechersphilippines.co^
 ||skecherss.shop^
 ||skechersschoeisel.com^
+||skechersschuhe.at^
 ||skechersshoesusa.net^
 ||skechersshop.us.com^
 ||skechersshopbudapest.com^
@@ -555323,6 +555331,7 @@
 ||skzm.tk^
 ||skzmadjo.vip^
 ||skzsukues.bid^
+||sl-handel.de^
 ||sl-leasinggesmbh.at^
 ||sl-navy.office-drive.live^
 ||sl.cenesea.com^
@@ -574696,12 +574705,12 @@
 ||store.ryanleacn.workers.dev^
 ||store.saveeeee.myshopify.com^
 ||store.seasonsofficial.com^
+||store.securevault.top^
 ||store.security-meta.pages.app.br^
 ||store.serialefilmy.pl^
 ||store.seuramoe.biz.id^
 ||store.showapparels.com^
 ||store.shy-boat-90ce.jiko728928922.workers.dev^
-||store.signpify.com^
 ||store.skincheap.com^
 ||store.smartuniswap.xyz^
 ||store.sneakermart.us^
@@ -636686,6 +636695,7 @@
 ||trivialproxy.com^
 ||trivialside.tk^
 ||triviaproxies.cz.cc^
+||trivio-handel.de^
 ||trivisocie.cyou^
 ||trivo.uk^
 ||trivostyle.com^
@@ -677371,6 +677381,7 @@
 ||wareair.cf^
 ||wareair.ga^
 ||wareair.ml^
+||wareeb.pk^
 ||warefqxc.biz^
 ||warehousale-us.shop^
 ||warehouse-applet.top^
@@ -687256,6 +687267,7 @@
 ||werkzeugefurprofis.com^
 ||werkzeugeholz.de^
 ||werkzeugeneu.com^
+||werkzeugerasenmaher.de^
 ||werkzeuggude.com^
 ||werkzeugheld24.de^
 ||werkzeugkammer.com^
@@ -732922,6 +732934,7 @@
 ||www.cutguru.com^
 ||www.cuttforcongress.com^
 ||www.cuttlefishandcorals.com^
+||www.cutty.app^
 ||www.cuvera-group.com^
 ||www.cuwixae.com^
 ||www.cuztomerssupports.info^
@@ -792783,7 +792796,6 @@
 ||www.seafdec.org^
 ||www.seagate.support^
 ||www.seagoldsupply.pro^
-||www.seagulltee.com^
 ||www.seahamcorner.eu^
 ||www.seahorizon-pasirrisec.com^
 ||www.seal-technologie.com^
@@ -793064,7 +793076,6 @@
 ||www.securetactics.com^
 ||www.secureupdate-account.com^
 ||www.secureupgrade-helpdesk.com^
-||www.securevault.top^
 ||www.secureverication-accountinfo.com^
 ||www.secureverify1.com^
 ||www.secureverifyacc.com^
@@ -816820,6 +816831,7 @@
 ||www.wardgear.com^
 ||www.wardmleodi.cyou^
 ||www.wardpropertysolutions.com^
+||www.wareeb.pk^
 ||www.waren-markt.de^
 ||www.warenplatz.shop^
 ||www.warez4u.info^
@@ -833454,6 +833466,7 @@
 ||xcoin-crypto.xyz^
 ||xcoin-sales.io^
 ||xcoin-traders.com^
+||xcoinbroker.com^
 ||xcoincore.org^
 ||xcoinkucoquinlogin.webflow.io^
 ||xcoins.io^
@@ -873559,6 +873572,7 @@
 ||yeti-japan.jp^
 ||yeti-polska.pl^
 ||yeti-southafrica.co.za^
+||yeti.com.de^
 ||yetiaustralia.com.au^
 ||yeticolombia.com.co^
 ||yeticupjapan.co^
