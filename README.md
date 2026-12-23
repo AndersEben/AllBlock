@@ -2,7 +2,7 @@
 
 Alle bekannten DNS-Blocklisten für **AdGuard Home** und **Pi-hole**, nach Kategorien sortiert und dedupliziert.
 
-Stand: **23.12.2026 18:05 UTC** · 99 Quellen · **8,225,297** eindeutige Domains
+Stand: **23.12.2026 18:10 UTC** · 99 Quellen · **8,225,348** eindeutige Domains
 
 > **AdGuard Home:** Link der Adblock-Liste kopieren → *Filter → DNS-Sperrlisten → Sperrliste hinzufügen*  
 > **Pi-hole:** Link der Domain-Liste kopieren → *Lists / Adlists* → danach `pihole -g`
@@ -19,13 +19,13 @@ Alle Quellen einer Kategorie zusammengefasst, ohne doppelte Einträge.
 | **Phishing** | 725,453 | [phishing.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/phishing.txt) | [phishing.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/phishing.adblock.txt) |
 | **Scam & Betrug** | 888,360 | [scam.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/scam.txt) | [scam.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/scam.adblock.txt) |
 | **Cryptomining** | 12,062 | [cryptomining.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/cryptomining.txt) | [cryptomining.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/cryptomining.adblock.txt) |
-| **Erwachseneninhalte** | 1,226,936 | [adult.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/adult.txt) | [adult.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/adult.adblock.txt) |
+| **Erwachseneninhalte** | 1,226,926 | [adult.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/adult.txt) | [adult.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/adult.adblock.txt) |
 | **Glücksspiel** | 780,111 | [gambling.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/gambling.txt) | [gambling.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/gambling.adblock.txt) |
 | **Social Media** | 35,875 | [social.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/social.txt) | [social.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/social.adblock.txt) |
 | **Fake News** | 2,194 | [fakenews.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/fakenews.txt) | [fakenews.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/fakenews.adblock.txt) |
 | **Piraterie & Torrents** | 67,468 | [piracy.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/piracy.txt) | [piracy.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/piracy.adblock.txt) |
 | **DoH / VPN / Proxy-Bypass** | 15,859 | [bypass.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/bypass.txt) | [bypass.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/bypass.adblock.txt) |
-| **All-in-One** | 751,322 | [multi.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/multi.txt) | [multi.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/multi.adblock.txt) |
+| **All-in-One** | 751,381 | [multi.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/multi.txt) | [multi.adblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/combined/multi.adblock.txt) |
 
 ## Einzelne Quellen
 
@@ -150,7 +150,7 @@ Pornografie und NSFW-Inhalte
 | Quelle | Domains | Download | Original |
 |---|---:|---|---|
 | [HaGeZi NSFW](https://github.com/hagezi/dns-blocklists) | 317,541 | [hagezi-nsfw.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/adult/hagezi-nsfw.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/nsfw.txt) |
-| [OISD NSFW](https://oisd.nl) | 497,122 | [oisd-nsfw.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/adult/oisd-nsfw.txt) | [Original](https://nsfw.oisd.nl/domainswild) |
+| [OISD NSFW](https://oisd.nl) | 497,114 | [oisd-nsfw.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/adult/oisd-nsfw.txt) | [Original](https://nsfw.oisd.nl/domainswild) |
 | [Sinfonietta pornography-hosts](https://github.com/Sinfonietta/hostfiles) | 61,158 | [sinfonietta-porn.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/adult/sinfonietta-porn.txt) | [Original](https://raw.githubusercontent.com/Sinfonietta/hostfiles/master/pornography-hosts) |
 | [StevenBlack Extension – Porn](https://github.com/StevenBlack/hosts) | 76,842 | [stevenblack-porn.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/adult/stevenblack-porn.txt) | [Original](https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/porn-only/hosts) |
 | [chadmayfield Porn Top 1M](https://github.com/chadmayfield/my-pihole-blocklists) | 11,868 | [chadmayfield-porn.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/adult/chadmayfield-porn.txt) | [Original](https://raw.githubusercontent.com/chadmayfield/my-pihole-blocklists/master/lists/pi_blocklist_porn_top1m.list) |
@@ -216,7 +216,7 @@ Große kuratierte Kombi-Listen (Werbung + Tracking + Malware)
 | Quelle | Domains | Download | Original |
 |---|---:|---|---|
 | [StevenBlack Unified Hosts](https://github.com/StevenBlack/hosts) | 91,973 | [stevenblack-unified.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/multi/stevenblack-unified.txt) | [Original](https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts) |
-| [OISD Big](https://oisd.nl) | 218,097 | [oisd-big.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/multi/oisd-big.txt) | [Original](https://big.oisd.nl/domainswild) |
+| [OISD Big](https://oisd.nl) | 218,158 | [oisd-big.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/multi/oisd-big.txt) | [Original](https://big.oisd.nl/domainswild) |
 | [HaGeZi Multi PRO](https://github.com/hagezi/dns-blocklists) | 239,886 | [hagezi-pro.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/multi/hagezi-pro.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.txt) |
 | [HaGeZi Multi ULTIMATE](https://github.com/hagezi/dns-blocklists) | 293,605 | [hagezi-ultimate.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/multi/hagezi-ultimate.txt) | [Original](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/ultimate.txt) |
 | [hBlock](https://github.com/hectorm/hblock) | 508,085 | [hblock.txt](https://raw.githubusercontent.com/AndersEben/AllBlock/main/lists/multi/hblock.txt) | [Original](https://hblock.molinero.dev/hosts_domains.txt) |

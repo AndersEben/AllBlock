@@ -1,6 +1,6 @@
 # Title: AllBlock – HaGeZi Encrypted DNS Servers
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh.txt
-# Last modified: 2026-12-23 18:06 UTC
+# Last modified: 2026-12-23 18:10 UTC
 # Entries: 3588
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:

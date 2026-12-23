@@ -1,6 +1,6 @@
 ! Title: AllBlock – DoH / VPN / Proxy-Bypass
 ! Description: Verhindert das Umgehen des DNS-Filters über DoH-Resolver, VPNs, Proxies
-! Last modified: 2026-12-23 18:06 UTC
+! Last modified: 2026-12-23 18:10 UTC
 ! Entries: 15859
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
