@@ -1,7 +1,7 @@
 # Title: AllBlock – durablenapkin Scam Blocklist
 # Description: Scam & Betrug – normalisierte Kopie von https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
-# Last modified: 2026-12-20 08:18 UTC
-# Entries: 2149
+# Last modified: 2026-12-23 18:05 UTC
+# Entries: 2148
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
@@ -28,7 +28,6 @@ adflowtube.com
 adidasko.com
 adminicesm.life
 affordableforyouusa5.godaddysites.com
-afiletoget.click
 air-up-turkiye.com
 air-upfrance.com
 airteltower.com
@@ -43,6 +42,7 @@ allergyfl.com
 allstarshirt.com
 allupdatenow.com
 altruetech.com
+altwi-zgs.com
 amlbot.request.report
 amorpulse.com
 animeshoppers.com
@@ -119,6 +119,7 @@ buydubuy.com
 buzzazone.com
 bwpkizpfms.funnelish.com
 by-emmamuller.de
+byestar.com
 byeuys.shop
 c0nt4ct-me.pages.dev
 campingsurfshop.com
@@ -170,6 +171,7 @@ czasnakino.pl
 czwcvfbc.page.link
 d.slowmitter.top
 dailygiftstore.com
+danainstan.xyz
 danylevych.com
 dash.pocketuniverse.app
 dashracegear.net
@@ -391,7 +393,6 @@ infosystemsllc.com
 instant-e-app-for-campaign.github.io
 iphone.quiztionnaire.biz
 italyworldbaseballclassic.com
-iteeus.com
 itseasy.com
 ivisa.com
 j-natural.com
@@ -418,7 +419,6 @@ kmspi.co
 kmspico-official.org
 kmspico.io
 kmspicoofficial.com
-knightmods.com
 kongpixel.com
 kontribusiuang.top
 kra18.com
@@ -669,8 +669,10 @@ rustdesk.pl
 rustdesk.secure-box.de
 sakuradate.com
 saveeeee.myshopify.com
+seagulltee.com
 seans24.com.pl
 seasonsofficial.com
+securevault.top
 security-meta.pages.app.br
 sedark.com
 selamatpinjam.space
@@ -682,7 +684,6 @@ shapeden.com
 shoeaddic.com
 shopraidlight.com
 shopsyracuseonline.com
-showapparels.com
 showplax.com
 shy-boat-90ce.jiko728928922.workers.dev
 sieuto.com
@@ -702,7 +703,6 @@ smartuniswap.xyz
 smtpget.com
 smtpwire.com
 smvisa.co.il
-sodipi.com
 softgetpc.com
 software19797.blogspot.com
 softzspot.com
@@ -734,7 +734,6 @@ store.47n78xprrvp1.top
 store.adidasko.com
 store.adminicesm.life
 store.affordableforyouusa5.godaddysites.com
-store.afiletoget.click
 store.air-up-turkiye.com
 store.airteltower.com
 store.airup-romania.com
@@ -742,6 +741,7 @@ store.alindflepkaty14.pages.dev
 store.aliyaoberbrunnergreg21.myshopify.com
 store.allcars.cn
 store.allupdatenow.com
+store.altwi-zgs.com
 store.amlbot.request.report
 store.animeshoppers.com
 store.appdrive.info
@@ -785,6 +785,7 @@ store.caraci.it
 store.cheat-on.com
 store.chesssorrydescend.com
 store.cibtvisas.com
+store.cinemak.pl
 store.ckkebt.shop
 store.cluckergifts.ecwid.com
 store.cmoboy.com
@@ -799,6 +800,7 @@ store.customizerbox.com
 store.cutty.app
 store.czwcvfbc.page.link
 store.d.slowmitter.top
+store.danainstan.xyz
 store.debridlink.com
 store.desiupload.in
 store.doh-gov.ph
@@ -837,10 +839,10 @@ store.filmy24.cc
 store.filser.pl
 store.find-vod.com
 store.finnews7.wordpress.com
+store.fixpub.com
 store.flattee.com
 store.folkrbvi.pages.dev
 store.freebitcoin.pages.dev
-store.friday89.com
 store.frostgoddess.com
 store.fveco.com
 store.gearhomies.com
@@ -865,7 +867,6 @@ store.indianetouristvisacoin.wordpress.com
 store.indiavisa.org
 store.instant-e-app-for-campaign.github.io
 store.iphone.quiztionnaire.biz
-store.iteeus.com
 store.jasper-lilac-van.glitch.me
 store.jellystores.com
 store.jsdimmigration.com
@@ -875,7 +876,6 @@ store.kesug.com
 store.kinomaniak.cc
 store.klasykavod.pl
 store.kmspicoofficial.com
-store.knightmods.com
 store.leonoremanry.sa.com
 store.lesliespracklen.sa.com
 store.letteringift.com
@@ -949,7 +949,6 @@ store.norgeshoes.com
 store.notify-user-adjustments.vercel.app
 store.nowefilmyonline.pl
 store.obejrzyj-to.pl
-store.official.olymptrade-my.com
 store.oflike.com
 store.oldcube.com
 store.olive121407.studio.site
@@ -963,6 +962,7 @@ store.outel.abmarketworks.com
 store.padsims.com
 store.pages.tempisite.com
 store.penguinnow.com
+store.perlatoshoe.com
 store.phirussacmush.net
 store.pinjamanrupiah.xyz
 store.piratedrive.com
@@ -993,8 +993,8 @@ store.seasonsofficial.com
 store.securevault.top
 store.security-meta.pages.app.br
 store.serialefilmy.pl
-store.showapparels.com
 store.shy-boat-90ce.jiko728928922.workers.dev
+store.signpify.com
 store.skincheap.com
 store.smartuniswap.xyz
 store.softgetpc.com
@@ -1274,7 +1274,6 @@ www.adflowtube.com
 www.adidasko.com
 www.adminicesm.life
 www.affordableforyouusa5.godaddysites.com
-www.afiletoget.click
 www.air-up-turkiye.com
 www.air-upfrance.com
 www.airteltower.com
@@ -1289,6 +1288,7 @@ www.allergyfl.com
 www.allstarshirt.com
 www.allupdatenow.com
 www.altruetech.com
+www.altwi-zgs.com
 www.amlbot.request.report
 www.amorpulse.com
 www.animeshoppers.com
@@ -1362,6 +1362,7 @@ www.buydubuy.com
 www.buzzazone.com
 www.bwpkizpfms.funnelish.com
 www.by-emmamuller.de
+www.byestar.com
 www.byeuys.shop
 www.c0nt4ct-me.pages.dev
 www.campingsurfshop.com
@@ -1411,6 +1412,7 @@ www.czasnakino.pl
 www.czwcvfbc.page.link
 www.d.slowmitter.top
 www.dailygiftstore.com
+www.danainstan.xyz
 www.danylevych.com
 www.dashracegear.net
 www.datempire.com
@@ -1589,6 +1591,7 @@ www.inboxtext.com
 www.india-visa-online.com
 www.india.travisa.com
 www.indiae-visa.com
+www.indiaeta.com
 www.indiaevisaservice.com
 www.indiaimmigration.org
 www.indian-e-visa.com
@@ -1616,7 +1619,6 @@ www.infosystemsllc.com
 www.instant-e-app-for-campaign.github.io
 www.iphone.quiztionnaire.biz
 www.italyworldbaseballclassic.com
-www.iteeus.com
 www.itseasy.com
 www.ivisa.com
 www.j-natural.com
@@ -1643,7 +1645,6 @@ www.kmspi.co
 www.kmspico-official.org
 www.kmspico.io
 www.kmspicoofficial.com
-www.knightmods.com
 www.kongpixel.com
 www.kontribusiuang.top
 www.kopisusu.co.id
@@ -1783,7 +1784,6 @@ www.nip4.com
 www.nip46.com
 www.nip5.com
 www.nip57.com
-www.nip6.com
 www.nip7.com
 www.nip8.com
 www.nip9.com
@@ -1800,7 +1800,6 @@ www.oablages.org.br
 www.obejrzyj-to.pl
 www.ocycling.com
 www.odinpc.com
-www.official.olymptrade-my.com
 www.officialkmspico.com
 www.oflike.com
 www.okdebrid.com
@@ -1881,8 +1880,10 @@ www.rustdesk.pl
 www.rustdesk.secure-box.de
 www.sakuradate.com
 www.saveeeee.myshopify.com
+www.seagulltee.com
 www.seans24.com.pl
 www.seasonsofficial.com
+www.securevault.top
 www.security-meta.pages.app.br
 www.sedark.com
 www.selamatpinjam.space
@@ -1893,7 +1894,6 @@ www.serialefilmy.pl
 www.shoeaddic.com
 www.shopraidlight.com
 www.shopsyracuseonline.com
-www.showapparels.com
 www.showplax.com
 www.shy-boat-90ce.jiko728928922.workers.dev
 www.sieuto.com
@@ -1913,7 +1913,6 @@ www.smartuniswap.xyz
 www.smtpget.com
 www.smtpwire.com
 www.smvisa.co.il
-www.sodipi.com
 www.softgetpc.com
 www.software19797.blogspot.com
 www.softzspot.com

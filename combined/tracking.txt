@@ -1,7 +1,7 @@
 # Title: AllBlock – Tracking & Telemetrie
 # Description: Tracker, Analytics, Session-Replay, Geräte-/Betriebssystem-Telemetrie
-# Last modified: 2026-12-20 08:18 UTC
-# Entries: 379726
+# Last modified: 2026-12-23 18:05 UTC
+# Entries: 379774
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - EasyPrivacy (Firebog) (https://v.firebog.net/hosts/Easyprivacy.txt)
@@ -4428,6 +4428,7 @@
 84123.duckdns.org
 84172-22.chat.api.drift.com
 84172-22.live.api.drift.com
+842359050480299.mateti.net
 842359050480299.wt-eu02.net
 843-async.olark.com
 84417-17.chat.api.drift.com
@@ -13219,7 +13220,6 @@ aentrop.duckdns.org
 aenynludor.duckdns.org
 aeo.co1.qualtrics.com
 aeolian.prelude.duckdns.org
-aeonbankltd.tt.omtrdc.net
 aeotgu.asi-reisen.de
 aeoxi.duckdns.org
 aeoze.sewhungryhippie.com
@@ -14945,6 +14945,7 @@ alcdqk.vk.com
 alchemia.duckdns.org
 alchemistjosh.duckdns.org
 alchemy-utl.com
+alchemyjewels.com
 alchemymarketresearch.com
 alcmpn.com
 alcochete-home.duckdns.org
@@ -17527,6 +17528,7 @@ analytics-union.xunlei.com
 analytics-us.thoughtfarmer.com
 analytics-useast2a.tiktok.com
 analytics-v1.pagefly.io
+analytics-v2.eip.telegraph.co.uk
 analytics-v2.gotolstoy.com
 analytics-v2.wetransfer.com
 analytics-v6.tiktok.com
@@ -32964,6 +32966,7 @@ apehg.foxandfallow.com.au
 apellai.duckdns.org
 apemess.duckdns.org
 apenterprise.io
+apeorganics.com
 aperianglobal.drift.com
 aperio.leicabiosystems.com
 aperitto.duckdns.org
@@ -37687,6 +37690,7 @@ assoc-amazon.jp
 assoc-msdk-cn.amazon-adsystem.com
 assoc-msdk-eu.amazon-adsystem.com
 assoc-msdk-us.amazon-adsystem.com
+associate.foreclosure.com
 associatedcontent.112.2o7.net
 associatednorthcliffedigital.122.2o7.net
 association.locktonaffinity.net
@@ -38913,6 +38917,7 @@ auto.econmailer.com
 auto.goengineer.com
 auto.m.360.cn
 auto44.duckdns.org
+autoanew.com
 autoanythingcom.112.2o7.net
 autoappearancetraining.com
 autoaudience.com
@@ -39028,6 +39033,7 @@ autodiscover.wp.mktossl.com
 autodiscover.www.warz.duckdns.org
 autodiscover.www2.mktossl.com
 autodop.duckdns.org
+autoeffort.com
 autogard2.duckdns.org
 autoheino.duckdns.org
 autohome12.duckdns.org
@@ -39089,6 +39095,7 @@ autongaceng.duckdns.org
 autonomous-analytics-qffztaoryq-uc.a.run.app
 autonpcasa.duckdns.org
 autoonline-we1sfag0.duckdns.org
+autoowns.com
 autopaps.duckdns.org
 autopep.duckdns.org
 autopilothq.com
@@ -41074,6 +41081,7 @@ banyak-vidio-pinkny-terbaru123.duckdns.org
 banyak-viral.duckdns.org
 banyakin-amalbaik.duckdns.org
 banyanglobal.az1.qualtrics.com
+banyanweb.com
 baoabbtfre.duckdns.org
 baoanhmk.duckdns.org
 baobihoanganh.duckdns.org
@@ -43016,6 +43024,7 @@ bestbuy.122.2o7.net
 bestbuy.actonservice.com
 bestbuy.ugc.bazaarvoice.com
 bestbuycanada.tt.omtrdc.net
+bestcaradvice.com
 bestchoice.citimarinestore.com
 bestclimbers.net
 bestcoffeemachine.net
@@ -44020,6 +44029,7 @@ bigo.io
 bigoandlex.duckdns.org
 bigombo.duckdns.org
 bigorotto.duckdns.org
+bigpawdesigns.com
 bigpicframing.com
 bigpicture.io
 bigpnukjup.duckdns.org
@@ -44835,7 +44845,6 @@ bizible.com
 bizibly.com
 bizimagalar.duckdns.org
 bizjournals.112.2o7.net
-bizjournals.com.102.112.2o7.net
 bizkwikman.duckdns.org
 bizleads.pl
 bizlink.dinifi.com
@@ -45911,6 +45920,7 @@ bloomreach-api.haven.com
 bloomreach.co
 bloomreach.com
 bloomsend.com
+bloomsfair.com
 bloomuzn8cpg0snvaqe86xl-covid19triage.qualtrics.com
 blooshak.duckdns.org
 blossomdigitalemailstats.com
@@ -46776,6 +46786,7 @@ bogo-team.duckdns.org
 bogomezwarden2.duckdns.org
 bogstadveien.duckdns.org
 bogunda.duckdns.org
+bogusreality.com
 bogvrtubas.duckdns.org
 bogwgpcyao.duckdns.org
 bogy.duckdns.org
@@ -47403,6 +47414,7 @@ booster-db.groupon.fr
 booster-dl.groupon.fr
 booster-ind.groupon.fr
 booster.osnova.io
+boosterfunnel.com
 boostinstagram.duckdns.org
 boostlabs.com
 boostmobile.112.2o7.net
@@ -47582,6 +47594,7 @@ botiapa-bw.duckdns.org
 botio.duckdns.org
 botjeslaan94.duckdns.org
 botnic.duckdns.org
+botnot.io
 botoku.duckdns.org
 botonet78.duckdns.org
 botquakee.duckdns.org
@@ -48695,6 +48708,7 @@ brownstown.duckdns.org
 brownteeserver.duckdns.org
 browryshoes.duckdns.org
 browse4you.com
+browsecasts.com
 browsee.io
 browser-api-au.heytapmobile.com
 browser-api-br.heytapmobile.com
@@ -53885,6 +53899,7 @@ caullier.duckdns.org
 caupian.duckdns.org
 causalfunnel.com
 causecherry.com
+causeguru.com
 caussade.duckdns.org
 cautiouscamera.com
 cautiouscherries.com
@@ -56701,7 +56716,6 @@ chevereto.lacy.duckdns.org
 cheverto.comicscrip.duckdns.org
 chevli-dinesh.duckdns.org
 chevrolet.marketing
-chevronlubricants.tt.omtrdc.net
 chevsmedia.duckdns.org
 chevy-secure-21.duckdns.org
 chevyteslamate.duckdns.org
@@ -62299,6 +62313,7 @@ cohensmart.duckdns.org
 cohesion.bankrate.com
 cohesionapps.com
 cohesive.actonservice.com
+cohesivemind.com
 cohete.duckdns.org
 cohfp.chairish.com
 cohhuhfeap.duckdns.org
@@ -62486,6 +62501,7 @@ collect-v6.51.la
 collect-vsl.safetias.online
 collect.abdullahincubatorai.com
 collect.abercrombie.com
+collect.accessibilityspark.com
 collect.achieve.com
 collect.adplogger.no
 collect.aeonbank.co.jp
@@ -63419,6 +63435,7 @@ communitycounseling.co1.qualtrics.com
 communityisd.co1.qualtrics.com
 communitystaging.qualtrics.com
 commuternh.com
+commzen.com
 comnara.duckdns.org
 comnrpc.olark.com
 comoestas.juancatering.nl
@@ -63447,6 +63464,7 @@ compare.easyviajar.com
 compare.flightmapper.net
 compare.flightsfrom.com
 compare.hotelplanner.com
+compare.jetcost.com
 compare.mapcarta.com
 compare.meteoservice.ru
 compare.petitfute.com
@@ -78346,6 +78364,7 @@ cryon.duckdns.org
 cryoplex.duckdns.org
 crypt.hombox.duckdns.org
 crypt.muelleraschheim.duckdns.org
+cryptcal.com
 crypticgenius.com
 crypto-dsf-fr.allawnos.com
 crypto-dsf-in.allawnos.com
@@ -79381,6 +79400,7 @@ cuphk.ecsportsusa.com
 cupid.ad.xiaomi.com
 cupid.ptqy.gitv.tv
 cuportland.co1.qualtrics.com
+cuppadoodle.com
 cuppershigh.duckdns.org
 cupqkf.laimprentacg.com
 cups.beakzilla.duckdns.org
@@ -82101,6 +82121,7 @@ darkline-be.duckdns.org
 darklinear.net
 darkmap.duckdns.org
 darkmatterllc.duckdns.org
+darkmeteor.com
 darkmouse.duckdns.org
 darkmz.duckdns.org
 darknexus.duckdns.org
@@ -85231,6 +85252,7 @@ data.mail.thepoint.com.hk
 data.mail.tiresplus.com
 data.mail.toke.com.do
 data.mail.valkyries.com
+data.mail.voegol.com.br
 data.mail.warriors.com
 data.mail.wheelworks.net
 data.mail.yahoo.com
@@ -88328,6 +88350,7 @@ deliboun.duckdns.org
 delicatecascade.com
 delicateducks.com
 deliciousducks.com
+deliciousrev.com
 delidatax.net
 delightchat.io
 delightful.112.2o7.net
@@ -88940,6 +88963,7 @@ detailed-successful.bestcompany.com
 detailedglue.com
 detailedgovernment.com
 detailedkitten.com
+detailmgr.com
 details.pella.com
 detcory.duckdns.org
 detect.ipipgo.com
@@ -90774,6 +90798,7 @@ discovirtual.casapucela.duckdns.org
 discreetfield.com
 discreetquarter.com
 discrucio.duckdns.org
+discusfishinfo.com
 discussions.www.gnomerepublic.duckdns.org
 disczone.duckdns.org
 disemahome.duckdns.org
@@ -92266,6 +92291,7 @@ dogghouse.duckdns.org
 doggocam.laweebloc.duckdns.org
 doggyumu.duckdns.org
 doghausdnsha.duckdns.org
+doghunter.net
 dogi-hast.duckdns.org
 dogidogi.duckdns.org
 dogje.duckdns.org
@@ -93540,6 +93566,7 @@ dragonfly.filmmakerfreedom.com
 dragonfly.jala-one.com
 dragonhome.duckdns.org
 dragonking.duckdns.org
+dragonlace.net
 dragonlair200.duckdns.org
 dragonlevan.duckdns.org
 dragonos.duckdns.org
@@ -97377,6 +97404,7 @@ education.ricoh.ch
 education.ricoh.fr
 education.velocify.com
 educationalequity.co1.qualtrics.com
+educationbyte.com
 educationcar.com
 educationcenter.janrain.com
 educationhuji.qualtrics.com
@@ -104142,6 +104170,7 @@ exiles.jacobstown.duckdns.org
 eximius.epoise.com
 exio.duckdns.org
 existency.duckdns.org
+existholistic.com
 exit-x.net
 exitachieve.myre.io
 exitblocked.com
@@ -107430,6 +107459,7 @@ finance.casayanez.duckdns.org
 finance.stockwire.de
 financecategories.com
 financefear.com
+financepunch.com
 finances-wf.duckdns.org
 financialeducation-info.uchicago.edu
 financialforce.com
@@ -107871,6 +107901,7 @@ five.nexhomebd.com
 five.vipshop.nl
 five.zunezbd.com
 fivebigbooms.cashed.gg
+fivebits.net
 fiveislands.iad1.qualtrics.com
 fiveorchardclose.duckdns.org
 fiveplusthree.com
@@ -108059,6 +108090,7 @@ flagcounter.com
 flagd.docketai.com
 flagenodland.duckdns.org
 flagler.co1.qualtrics.com
+flagsflyforever.com
 flagship.io
 flagun.duckdns.org
 flair.ada.support
@@ -111677,6 +111709,7 @@ fvzva.frankandeileen.com
 fvzztntdsg.duckdns.org
 fw-am5.criteo.com
 fw-cdn.com
+fw-par.criteo.com
 fw-quarantine1.qualtrics.com
 fw.athddns.duckdns.org
 fw.f.360.cn
@@ -119559,6 +119592,7 @@ go.campkesem.org
 go.campus.edu
 go.canadalifecentre.ca
 go.capgeminigroup.com
+go.capital.org
 go.capitolservices.com
 go.captivate.com
 go.capture2.com
@@ -120787,7 +120821,6 @@ go.xhamsterlive.com
 go.xplenty.com
 go.yamada-cg.co.jp
 go.you-app.com
-go.yretirement.org
 go.zacksadvantage.com
 go.zackspro.com
 go.zakatpedia.com
@@ -143202,10 +143235,15 @@ in-ftd-248.nl3.vip.prod.criteo.com
 in-ftd-248.sg1.vip.prod.criteo.com
 in-ftd-248.us5.vip.prod.criteo.com
 in-ftd-258.da1.vip.prod.criteo.com
+in-ftd-258.fr3.v4only.vip.prod.criteo.com
 in-ftd-258.fr3.vip.prod.criteo.com
+in-ftd-258.jp2.v4only.vip.prod.criteo.com
 in-ftd-258.jp2.vip.prod.criteo.com
+in-ftd-258.nl3.v4only.vip.prod.criteo.com
 in-ftd-258.nl3.vip.prod.criteo.com
+in-ftd-258.sg1.v4only.vip.prod.criteo.com
 in-ftd-258.sg1.vip.prod.criteo.com
+in-ftd-258.us5.v4only.vip.prod.criteo.com
 in-ftd-258.us5.vip.prod.criteo.com
 in-ftd-269.da1.v4only.vip.prod.criteo.com
 in-ftd-269.da1.vip.prod.criteo.com
@@ -143284,11 +143322,16 @@ in-ftd-706.da1.vip.prod.criteo.com
 in-ftd-706.jp2.vip.prod.criteo.com
 in-ftd-706.nl3.vip.prod.criteo.com
 in-ftd-706.us5.vip.prod.criteo.com
+in-ftd-707.da1.v4only.vip.prod.criteo.com
 in-ftd-707.da1.vip.prod.criteo.com
+in-ftd-707.fr3.v4only.vip.prod.criteo.com
 in-ftd-707.fr3.vip.prod.criteo.com
+in-ftd-707.jp2.v4only.vip.prod.criteo.com
 in-ftd-707.jp2.vip.prod.criteo.com
+in-ftd-707.nl3.v4only.vip.prod.criteo.com
 in-ftd-707.nl3.vip.prod.criteo.com
 in-ftd-707.sg1.vip.prod.criteo.com
+in-ftd-707.us5.v4only.vip.prod.criteo.com
 in-ftd-707.us5.vip.prod.criteo.com
 in-ftd-730.fr3.vip.prod.criteo.com
 in-ftd-90.da1.vip.prod.criteo.com
@@ -143586,6 +143629,7 @@ infinityview.duckdns.org
 infisecure.com
 infitwassapevosnotnot-2.duckdns.org
 infix.duckdns.org
+inflection.io
 inflektioncdn.com
 inflektiondirect.com
 inflektionpartnerships.com
@@ -145114,6 +145158,7 @@ innersky.duckdns.org
 innertrends.com
 inniowaukesha.qualtrics.com
 innjfbpwwu.duckdns.org
+innkeepr.ai
 innlog.app
 innlog.fr
 inno-software.duckdns.org
@@ -159019,6 +159064,7 @@ la.nextlgsdp.com
 la.zonme.duckdns.org
 la18o1.i1izo1.xyz
 la2.vnecdn.net
+la7-italia01.webtrekk.net
 la72.duckdns.org
 laaboourr.duckdns.org
 laagtorrent.duckdns.org
@@ -174066,6 +174112,7 @@ lystloc.com
 lytcs.makerz.me
 lytcs.welcome-erzgebirge.de
 lytcs.wfe-erzgebirge.de
+lytics.com
 lytics.findairpods.com
 lytics.io
 lytics.minty.com
@@ -194738,6 +194785,7 @@ metrics.trellix.com
 metrics.trendmicro.co.jp
 metrics.trendmicro.com
 metrics.trendyol.com
+metrics.tresorit.com
 metrics.treudelberg-resort.com
 metrics.trihair.com.br
 metrics.trillium.de
@@ -224685,6 +224733,7 @@ obm13.aosag.net
 obm13.aoscufe.com
 obm130.aoscufe.com
 obm131.aoscufe.com
+obm132.aoscufe.com
 obm133.aoscufe.com
 obm134.aoscufe.com
 obm135.aoscufe.com
@@ -224963,7 +225012,6 @@ obm8.aosag.net
 obm8.aoscufe.com
 obm80.aoscufe.com
 obm81.aoscufe.com
-obm82.aoscufe.com
 obm83.aoscufe.com
 obm84.aoscufe.com
 obm85.aoscufe.com
@@ -225178,7 +225226,6 @@ obmmx39.aoscufe.com
 obmmx4.aoscufe.com
 obmmx40.aoscufe.com
 obmmx41.aoscufe.com
-obmmx42.aoscufe.com
 obmmx43.aoscufe.com
 obmmx44.aoscufe.com
 obmmx45.aoscufe.com
@@ -235300,6 +235347,7 @@ personalization-web-stable.mindbox.ru
 personalization.bloomberg.com
 personalization.centech.glulive.com
 personalization.dell.com
+personalize-edge.contentstack.com
 personalize.hindustantimes.com
 personalize.ml.dhx.autodesk.com
 personalizedappsequencer.com
@@ -245457,7 +245505,6 @@ pmgqajmuge.duckdns.org
 pmha.duckdns.org
 pmhfxkmhye.duckdns.org
 pmi.flowplayer.com
-pmi.tt.omtrdc.net
 pmiller.duckdns.org
 pminstitute.iad1.qualtrics.com
 pmipc.eu.qualtrics.com
@@ -246794,6 +246841,7 @@ postgres.maxrh2.duckdns.org
 postgres.planka.moonlightsigns.duckdns.org
 postgresql.mayanedms.constellation.duckdns.org
 posthog.com
+posthog.discovercarhire.com
 posthog.greeks.live
 posthog.hydralauncher.gg
 posthog.populix.co
@@ -246974,19 +247022,15 @@ pp-co01.jp2.as.criteo.net
 pp-co01.nl3.eu.criteo.net
 pp-co01.sg1.as.criteo.net
 pp-co01.us5.us.criteo.net
-pp-co02.da1.us.criteo.net
 pp-co02.fr3.eu.criteo.net
-pp-co02.jp2.as.criteo.net
 pp-co02.nl3.eu.criteo.net
 pp-co02.sg1.as.criteo.net
 pp-co02.us5.us.criteo.net
-pp-re01.jp2.as.criteo.net
 pp-re01.sg1.as.criteo.net
 pp-re02.sg1.as.criteo.net
 pp-recover-idaccount455166545.duckdns.org
 pp-stats.up.railway.app
 pp-ta01.jp2.as.criteo.net
-pp-ta01.sg1.as.criteo.net
 pp-ta02.jp2.as.criteo.net
 pp-ta02.sg1.as.criteo.net
 pp-za01.da1.us.criteo.net
@@ -256004,6 +256048,7 @@ refer.tatcha.com
 refer.taxact.com
 refer.thecompanystore.com
 refer.udemy.com
+refer.wine.com
 refer.wordpress.com
 refer.xero.com
 refer.yotoplay.com
@@ -268418,6 +268463,7 @@ sender.verifychaseonline.duckdns.org
 sendergen.com
 sendgrid.employeelinkapp.com
 sendgrid.me
+sendhark.com
 sendinblast.com
 sendingpanel.com
 sendingspire.com
@@ -286707,6 +286753,7 @@ smtp.massena.bluehornet.com
 smtp.masset.bluehornet.com
 smtp.matagami.bluehornet.com
 smtp.matam.bluehornet.com
+smtp.matamoros.bluehornet.com
 smtp.matane.bluehornet.com
 smtp.maxchessis.bluehornet.com
 smtp.maxton.bluehornet.com
@@ -287456,6 +287503,7 @@ smtp.westminster.bluehornet.com
 smtp.westpalmbeach.bluehornet.com
 smtp.westpoint.bluehornet.com
 smtp.westport.bluehornet.com
+smtp.westwyalong.bluehornet.com
 smtp.westyorkshire.bluehornet.com
 smtp.wheatland.bluehornet.com
 smtp.wheeling.bluehornet.com

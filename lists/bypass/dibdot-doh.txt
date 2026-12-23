@@ -1,7 +1,7 @@
 # Title: AllBlock – dibdot DoH Domains
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/dibdot/DoH-IP-blocklists/master/doh-domains.txt
-# Last modified: 2026-12-20 08:18 UTC
-# Entries: 1407
+# Last modified: 2026-12-23 18:06 UTC
+# Entries: 1387
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/dibdot/DoH-IP-blocklists/master/doh-domains.txt
@@ -85,7 +85,6 @@ adguard1.jsanagustin.net
 adguard1.leadmon.net
 adguardhome.atakorah.com
 adl.adfilter.net
-adl01.dnscry.pt
 ads.hunga1k47.com
 adult-filter-dns.cleanbrowsing.org
 affsoft.cc
@@ -138,7 +137,6 @@ basic.bravedns.com
 basic.rethinkdns.com
 bazooki-infra.dev
 beatquantum.com
-bei01.dnscry.pt
 blackhole.myon.lu
 blank.dnsforge.de
 blitz-setup.ahadns.com
@@ -148,7 +146,6 @@ blockerads.multimediaconcept.fr
 blog.kimiblock.top
 blr01.dnscry.pt
 bluemood.me
-bne01.dnscry.pt
 bom02.dnscry.pt
 bravedns.com
 bre01.dnscry.pt
@@ -366,7 +363,6 @@ dns.dyn1.de
 dns.dynx.pro
 dns.easyhns.com
 dns.eddi.net
-dns.edgeburnmedia.com
 dns.edison42.dev
 dns.efficientdocuments.com
 dns.ekinao.com
@@ -415,7 +411,6 @@ dns.google
 dns.google.com
 dns.grqu.de
 dns.guard.io
-dns.guardmydns.com
 dns.gutwe.in
 dns.ha-dvin.pp.ua
 dns.hahnjo.de
@@ -559,7 +554,6 @@ dns.pierzchlewicz.pl
 dns.pizzari.me
 dns.pnh.my.id
 dns.porteii.com
-dns.practicallyunhackable.com
 dns.psociety.de
 dns.pub
 dns.pumpkinvrar.com
@@ -633,7 +627,6 @@ dns.thebuckners.org
 dns.therifleman.name
 dns.tipsy.coffee
 dns.tls-data.de
-dns.tracker.ink
 dns.tryk.app
 dns.tuna.tsinghua.edu.cn
 dns.twnic.tw
@@ -806,7 +799,6 @@ doh.max.net.id
 doh.mmmalia.com
 doh.mullvad.net
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.northeu.pi-dns.com
 doh.ntu.ssooss.win
@@ -879,6 +871,7 @@ dot1.appliedprivacy.net
 dotdns.cryptroute.com
 doth.huque.com
 draco.plan9-ns2.com
+droyd.top
 dtw01.dnscry.pt
 dub01.dnscry.pt
 dukun.de
@@ -920,7 +913,6 @@ fezgate.ovh
 fi-hel-w-f-2.nashkan.net
 filter.dns.yunzheng.space
 firefox.dns.nextdns.io
-fnt01.dnscry.pt
 fr-dns1.bancuh.com
 fr1.dnswarden.com
 fra-dns.bitdefender.net
@@ -935,19 +927,15 @@ frog.dns.qwer.pw
 fuchur.pentament.de
 fwgw.orangepipc.mywire.org
 galileo.math.unipd.it
-gdn01.dnscry.pt
 geg01.dnscry.pt
-getdnsapi.net
 google-public-dns-a.google.com
 google-public-dns-b.google.com
 goose.buckyfan.net
 greatideasforlife.lol
 grr01.dnscry.pt
 gustamadh.dynv6.net
-gva01.dnscry.pt
 gztech.me
 h.gjrick.tw
-haf01.dnscry.pt
 han01.dnscry.pt
 hard.dnsforge.de
 hel01.dnscry.pt
@@ -999,7 +987,6 @@ jax01.dnscry.pt
 jcdns.fun
 jhb01.dnscry.pt
 jkdns.me
-jkt01.dnscry.pt
 jnb01.dnscry.pt
 jnb02.dnscry.pt
 johneldenring.lol
@@ -1034,6 +1021,7 @@ lax01.dnscry.pt
 lax02.dnscry.pt
 ledns.eu
 lelux.fi
+lesuo.top
 lewsha.lol
 lifeisa.live
 lindung.pp.ua
@@ -1074,7 +1062,6 @@ megumin.is.my.waifu.cz
 mel01.dnscry.pt
 mia01.dnscry.pt
 mickedi.isgood.host
-mil01.dnscry.pt
 moamao.shop
 moe01.dnscry.pt
 morbitzer.de
@@ -1162,10 +1149,8 @@ paulo.nom.za
 pdns.faelix.net
 pdns.itxe.net
 pdx01.dnscry.pt
-ped01.dnscry.pt
 pepetio.xyz
 per.adfilter.net
-per01.dnscry.pt
 performance.gosami.xyz
 phx01.dnscry.pt
 pidoh.mapledns.net
@@ -1237,7 +1222,6 @@ rgnet-iad.anycast.censurfridns.dk
 rgnet-iad.anycast.uncensoreddns.org
 ric.openbld.net
 ricko.is
-rix01.dnscry.pt
 ro-bu.foxyfy.net
 rockwell.website
 romania.privacy-dns.pw
@@ -1283,9 +1267,6 @@ sin02.dnscry.pt
 sin03.dnscry.pt
 sink.nolo.ltd
 sitdns.com
-sjc01.dnscry.pt
-sjc02.dnscry.pt
-skg01.dnscry.pt
 sky.rethinkdns.com
 skydragoness.com
 slc01.dnscry.pt
@@ -1306,7 +1287,6 @@ switzerland.privacy-dns.pw
 syd.adfilter.net
 syd02.dnscry.pt
 takhtakh.domyah.net
-tbs01.dnscry.pt
 testaghome.meshkov.info
 testguard.meexx.de
 tia01.dnscry.pt
@@ -1326,7 +1306,6 @@ trf01.dnscry.pt
 tri-dns.net
 tributh.net
 truta.org
-tsm01.dnscry.pt
 tsr01.dnscry.pt
 ttag.dns.nomu.pw
 tuandns.duckdns.org
@@ -1394,6 +1373,7 @@ www.unasw.eu
 wyx.cloud
 xbcpb668.com
 xenergy.cc
+xholgm.top
 xn--durhre-yxa.de
 xyz01-srv.unrulycitizen.com
 yhz01.dnscry.pt

@@ -1,7 +1,7 @@
 # Title: AllBlock – Admiral anti-adblock (Firebog)
 # Description: Werbung – normalisierte Kopie von https://v.firebog.net/hosts/Admiral.txt
-# Last modified: 2026-12-20 08:18 UTC
-# Entries: 1621
+# Last modified: 2026-12-23 18:05 UTC
+# Entries: 1622
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://v.firebog.net/hosts/Admiral.txt
@@ -37,6 +37,7 @@ admiral.network
 admiral.support
 admiral.website
 admiralcdn.com
+admiralexternal.com
 admlcdn.com
 adorableattention.com
 adventurousamount.com
@@ -106,6 +107,7 @@ bagbeam.com
 bahamashello.com
 baitbaseball.com
 balancebreath.com
+balancemailbox.com
 balloonbelieve.com
 balloonbit.com
 ballsbanana.com
@@ -223,7 +225,6 @@ cartersci.com
 carvecakes.com
 casualphysics.com
 catalogcake.com
-catalogdiscovery.com
 catschickens.com
 cattlecommittee.com
 causecherry.com
@@ -364,6 +365,7 @@ cutecalculator.com
 cutechin.com
 cyclopsdial.com
 dailydesigned.com
+dailydivision.com
 damagedadvice.com
 damageddistance.com
 damdoor.com
@@ -619,6 +621,7 @@ glisteningsign.com
 glitteringbrook.com
 gloriousbeef.com
 glowingmeadow.com
+godseedband.com
 goldfishgrowth.com
 gondolagnome.com
 goodbark.com
@@ -699,7 +702,6 @@ hystericalfinger.com
 idolscene.com
 illinvention.com
 illustriousoatmeal.com
-immensehoney.com
 imminentshake.com
 importantmeat.com
 importedinsect.com
@@ -1623,7 +1625,6 @@ zestyrover.com
 zestywire.com
 zigzagcabin.com
 zipperxray.com
-zippywind.com
 zipthelake.com
 zlp6s.pw
 zonewedgeshaft.com

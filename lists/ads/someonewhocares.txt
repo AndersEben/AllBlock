@@ -1,7 +1,7 @@
 # Title: AllBlock – Dan Pollock's hosts (someonewhocares)
 # Description: Werbung – normalisierte Kopie von https://someonewhocares.org/hosts/zero/hosts
-# Last modified: 2026-12-20 08:18 UTC
-# Entries: 13118
+# Last modified: 2026-12-23 18:05 UTC
+# Entries: 13119
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://someonewhocares.org/hosts/zero/hosts
@@ -6756,6 +6756,7 @@ mightymagoo.com
 mije.fr
 mikvr.comfortykive.xyz
 milkfountain.com
+millida.net
 milyondolar.com
 mimikacooney.acemlnc.com
 minden-egyben.com

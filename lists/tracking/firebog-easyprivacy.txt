@@ -1,7 +1,7 @@
 # Title: AllBlock – EasyPrivacy (Firebog)
 # Description: Tracking & Telemetrie – normalisierte Kopie von https://v.firebog.net/hosts/Easyprivacy.txt
-# Last modified: 2026-12-20 08:18 UTC
-# Entries: 43665
+# Last modified: 2026-12-23 18:05 UTC
+# Entries: 43697
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://v.firebog.net/hosts/Easyprivacy.txt
@@ -4951,6 +4951,7 @@ alamocapital.actonservice.com
 alapita.openapp.link
 alb.reddit.com
 albanychicago.advancedtech.com
+alchemyjewels.com
 ald.aldautomotive.be
 alereinc.actonservice.com
 aleroninc.actonservice.com
@@ -5177,6 +5178,7 @@ analytics-stamp.confi.com.vc
 analytics-static.ugc.bazaarvoice.com
 analytics-tracker.thescore.com
 analytics-tracking.meetup.com
+analytics-v2.eip.telegraph.co.uk
 analytics-wcms.joins.net
 analytics-zone-1.api.leadfamly.com
 analytics.163.com
@@ -5677,6 +5679,7 @@ analytics.tsoftapps.com
 analytics.tufos.com.br
 analytics.turnertv.com
 analytics.tver.jp
+analytics.twitter.com
 analytics.ubs.com
 analytics.uhhospitals.org
 analytics.underarmour.com
@@ -5880,6 +5883,7 @@ apcinfo.vertexstandard.com
 ape-tagit.timeinc.net
 apeagle.io
 apenterprise.io
+apeorganics.com
 aperio.leicabiosystems.com
 apfbrk.butorline.hu
 apharponloun.com
@@ -7105,7 +7109,9 @@ australiarevival.com
 auth.carte-gr.total.fr
 authentic3d.actonservice.com
 authsmtp.happ.social
+autoanew.com
 autoappearancetraining.com
+autoeffort.com
 autoimmunity.thermo.com
 autoimmunity.thermofisher.com
 automate.gixxy.com
@@ -7117,6 +7123,7 @@ automationtest.pemco.com
 automotive-business.vodafone.com
 automotive.autodeskcommunications.com
 automotive.balluff.com
+autoowns.com
 autovista-fi.autovistagroup.com
 autovista-fr.autovistagroup.com
 autovista-se.autovistagroup.com
@@ -7451,6 +7458,7 @@ banks.adpinfo.com
 banner.appsflyersdk.com
 bannerave.com
 banstat.nadavi.net
+banyanweb.com
 bapages.carte-gr.total.fr
 barbarousbase.com
 barbershirts.com
@@ -7613,6 +7621,7 @@ berserkhydrant.com
 bersondeanstevens.actonservice.com
 bestboundary.com
 bestbuy.actonservice.com
+bestcaradvice.com
 bestclimbers.net
 bestcoffeemachine.net
 bestill.help.no
@@ -7686,6 +7695,7 @@ bigdata.clarin.com
 bigfishapparel.com
 biggerbling.com
 bighornbasin.net
+bigpawdesigns.com
 bigpicframing.com
 bigwetbrush.com
 bigworldfashion.com
@@ -7792,6 +7802,7 @@ blog.tagcentral.fr
 blog.trinityconsultants.com
 bloomreach.co
 bloomsend.com
+bloomsfair.com
 blsoof.wirwinzer.de
 blue-rocket.actonservice.com
 blue.nbc4i.com
@@ -7866,6 +7877,7 @@ bobcad.actonservice.com
 bobswatches.actonservice.com
 boelsl.lastijerasmagicas.com
 boewzj.meiji-jisho.com
+bogusreality.com
 boiledegglabs.com
 boilingbeetle.com
 boilingcredit.com
@@ -7887,6 +7899,7 @@ boomboomcloud.com
 boomerang.dell.com
 boostbehavior.com
 booster.osnova.io
+boosterfunnel.com
 bopmkf.lolahome.es
 boqufs.2nn.jp
 boredcrown.com
@@ -8154,6 +8167,7 @@ brotherslocket.com
 brownboxgroup.com
 browndogmanor.com
 brownmouse.net
+browsecasts.com
 browser-updater.yandex.net
 browser.covatic.io
 browser.pipe.aria.microsoft.com
@@ -8584,6 +8598,7 @@ cattell.loanzify.app
 cattlecommittee.com
 cauldronfest.com
 causecherry.com
+causeguru.com
 cautiouscherries.com
 cautiouscrate.com
 cautiouscredit.com
@@ -9154,6 +9169,7 @@ coffeycomm.actonservice.com
 cogstate.actonservice.com
 cogxmr.travelplanet.pl
 cohesive.actonservice.com
+cohesivemind.com
 col.casa.it
 col.idealista.com
 col.idealista.it
@@ -9367,6 +9383,7 @@ community.axiscapital.com
 community.chpw.org
 community.fusesource.com
 community.keeperz.app
+commzen.com
 compare.easyviaggio.com
 compare.easyviajar.com
 comparereaction.com
@@ -9936,6 +9953,7 @@ cruntn.receno.com
 crvayw.kagunosato.com
 crwdcntrl.net
 cryo.socialblade.com
+cryptcal.com
 crypticgenius.com
 crypto.egghead.link
 crystalboulevard.com
@@ -10050,6 +10068,7 @@ culture.pandasuite.io
 culturedcamera.com
 culturedfeather.com
 cumbersomecarpenter.com
+cuppadoodle.com
 cups.republicoftea.com
 curated.fieldtest.cc
 curatedtea.com
@@ -10414,6 +10433,7 @@ dap.hindustantimes.com
 dapperdiscussion.com
 darkartsyoga.com
 darklinear.net
+darkmeteor.com
 darngavel.com
 dart.onjoyri.de
 dash.getsitecontrol.com
@@ -11165,6 +11185,7 @@ delete.atea.fi
 deleteme.intuit.com
 delicatecascade.com
 deliciousducks.com
+deliciousrev.com
 delikoko.openapp.link
 delivery.email-pepipost.branch.rocks
 delivery.lululemon.com
@@ -11202,6 +11223,7 @@ dessertwhiskey.com
 desuscripcion.phg.palladiumhotelgroup.com
 detailedgovernment.com
 detailedkitten.com
+detailmgr.com
 details.pella.com
 detectdinner.com
 detectdiscovery.com
@@ -11587,6 +11609,7 @@ discover2.secureforms.mcafee.com
 discoverorg.actonservice.com
 discreetfield.com
 discreetquarter.com
+discusfishinfo.com
 dispatchunique.com
 dispeldesign.com
 displaymaxmerchandising.actonservice.com
@@ -11753,6 +11776,7 @@ docyjy.ryderwear.com
 dodgebugs.com
 doeeyeddear.com
 dogcollarfavourbluff.com
+doghunter.net
 doh.cq0.co
 dohmen.actonservice.com
 dollarbouquet.com
@@ -11842,6 +11866,7 @@ dqsfil.pikolinos.com
 dr6vcclmzwk74.cloudfront.net
 dragcal.com
 dragonbats.com
+dragonlace.net
 dragontamer.net
 drainpaste.com
 dramajib.com
@@ -12321,6 +12346,7 @@ education.moodybible.org
 education.ricoh.ch
 education.ricoh.fr
 education.velocify.com
+educationbyte.com
 educationcar.com
 educationlink.clear360.com
 educontinua.javeriana.edu.co
@@ -13520,6 +13546,7 @@ exhibit.ubm-events.com
 exhibition.edm.globalsources.com
 exhibitsneeze.com
 eximius.epoise.com
+existholistic.com
 exitachieve.myre.io
 exitblocked.com
 exmeqy.smartbuyglasses.de
@@ -13828,6 +13855,7 @@ finalizeforce.com
 finalleague.com
 finaloptics.com
 financefear.com
+financepunch.com
 financialeducation-info.uchicago.edu
 financialservices.nada.org
 financialservices.teranet.ca
@@ -13871,6 +13899,7 @@ fitgreatest.com
 fitnessmapper.com
 fitnesssponsor.com
 fitwithalpine.com
+fivebits.net
 fiveplusthree.com
 fivesidedsquare.com
 fiwinet.firmenwissen.com
@@ -13894,6 +13923,7 @@ fkupm8697t19.eyevolution.de
 fkwc.sfr.fr
 fkxlsc.fenix-store.com
 fl5dpe.oui.sncf
+flagsflyforever.com
 flakyfeast.com
 flameuncle.com
 flashplayerfeedback.adobe.com
@@ -23791,6 +23821,7 @@ metrics.travelodge.com
 metrics.trendmicro.co.jp
 metrics.trendmicro.com
 metrics.trendyol.com
+metrics.tresorit.com
 metrics.trovix.com
 metrics.trucker.com
 metrics.tryg.dk
@@ -35130,6 +35161,7 @@ stats.multiplelenses.com
 stats.multiply.cloud
 stats.musicuniverse.education
 stats.myherocard.com
+stats.myibtimes.com
 stats.napaconnect.ca
 stats.navedislam.com
 stats.nddmed.com
