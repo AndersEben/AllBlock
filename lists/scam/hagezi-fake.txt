@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Fake (Fake-Shops, Scam)
 # Description: Scam & Betrug – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt
-# Last modified: 2026-12-24 10:29 UTC
-# Entries: 9667
+# Last modified: 2026-12-24 20:44 UTC
+# Entries: 9665
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt
@@ -622,6 +622,7 @@ auroradore.com
 aurorastocks.com
 aurorastore.pro
 aurudium.com
+aurum-foundation.com
 aurum.foundation
 aussiecarsupplies.com
 australiannewstoday.com
@@ -722,7 +723,6 @@ babygluckde.com
 babyglueck.shop
 babynippon.com
 babyschlafsack-abc.de
-babywarepromo.com
 bacharmohamed.com
 bachmann-handel.de
 bacigalupo-autoteile.de
@@ -1359,7 +1359,6 @@ brooksschuheberlin.de
 brooksshoesuk.com
 brotbackenshop.com
 browningforsale.com
-brunateschuhewerksverkauf.de
 brunnercampen.com
 brunoberg.com
 brunsohnbrennholz.de
@@ -2619,7 +2618,6 @@ erektilnipilulky.net
 ergo-brennholz.de
 erinnersegel.com
 erix9.myshopify.com
-erjteroerp.xyz
 erleseneweine24.com
 ermatransport.com
 ernaehrungundenergie.de
@@ -5253,7 +5251,6 @@ lkwpetru-shop.com
 ll-sheins.com
 ller.net
 lloydschuhesale.de
-lmfmotoculture.com
 loadbike.com
 lobrecht.net
 locajardin.com
@@ -5336,6 +5333,7 @@ luckybrand-deutschland.com
 lucyloopshop.com
 lukasplazapauls.shop
 lukeshoe.com
+luladiffusion.com
 lululemonrabatt.de
 lumerabeautyclub.com
 lumetrix-ai.com
@@ -5519,7 +5517,6 @@ mascpi.fr
 masculputernic.com
 masogrodo.com
 masonlinda.com
-massen.shop
 masterbaushop.de
 masters-dipl-kfm.de
 masti.store
@@ -8953,6 +8950,7 @@ vandoxo.com
 vanea-barfussschuhe.com
 vanguarddetailco.com
 vanofashion.de
+vanss.de
 vantagetrades.com
 vapegunstig.de
 vapekitprime.com

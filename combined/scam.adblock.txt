@@ -1,7 +1,7 @@
 ! Title: AllBlock – Scam & Betrug
 ! Description: Fake-Shops, Betrugsseiten, Spam, Redirect-Fallen
-! Last modified: 2026-12-24 10:29 UTC
-! Entries: 888358
+! Last modified: 2026-12-24 20:44 UTC
+! Entries: 888355
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - HaGeZi Fake (Fake-Shops, Scam) (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt)
@@ -82354,6 +82354,7 @@
 ||aurudium.com^
 ||aurum-bank.com^
 ||aurum-crypto.com^
+||aurum-foundation.com^
 ||aurum.biz^
 ||aurum.foundation^
 ||aurum7.to^
@@ -88328,7 +88329,6 @@
 ||babyunblocker.info^
 ||babyusshop.com^
 ||babywah.co^
-||babywarepromo.com^
 ||babywrap.info^
 ||babyxox.com^
 ||babyzauberde.com^
@@ -121283,7 +121283,6 @@
 ||brunas.site.tb-hosting.com^
 ||brunasomarcasoutlet.online^
 ||brunatefrance.com^
-||brunateschuhewerksverkauf.de^
 ||brunateshoeswebsite.ca^
 ||brunei.desertcart.com^
 ||brunellocucinelli.com^
@@ -213898,7 +213897,6 @@
 ||erjnhk.hubbad.ru.com^
 ||erjoozuee.fit^
 ||erjoozuee.top^
-||erjteroerp.xyz^
 ||erjthlku4567.weebly.com^
 ||erkantosun.com.tr^
 ||erkh.starmobile.biz^
@@ -370524,7 +370522,6 @@
 ||lmexg.top^
 ||lmeymym.entropyv.ru.com^
 ||lmfkcbz.space^
-||lmfmotoculture.com^
 ||lmfw3c727fjg8b4.xyz^
 ||lmgdpneq.mediterrianbest.com^
 ||lmgoogle.com^
@@ -378674,6 +378671,7 @@
 ||luksusdame.com^
 ||luktw.shop^
 ||lukty.shop^
+||luladiffusion.com^
 ||luladresscc.shop^
 ||lulalabear.com^
 ||lulalola.com^
@@ -387908,7 +387906,6 @@
 ||masscommunicationcolleges.in^
 ||massd3.site.tb-hosting.com^
 ||massedisle.cyou^
-||massen.shop^
 ||masses.my^
 ||massextreme.hu^
 ||massextreme.pl^

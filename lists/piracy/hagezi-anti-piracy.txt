@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Anti-Piracy
 # Description: Piraterie & Torrents – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/anti.piracy.txt
-# Last modified: 2026-12-24 10:29 UTC
-# Entries: 64452
+# Last modified: 2026-12-24 20:44 UTC
+# Entries: 64437
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/anti.piracy.txt
@@ -87,6 +87,7 @@
 0123movieshub.org
 0123movieshub.site
 0123movieson.com
+0123movieson.pro
 0123moviesonline.com
 0123moviesr.com
 0123moviess.best
@@ -1070,7 +1071,6 @@
 123movieshub.day
 123movieshub.dev
 123movieshub.dog
-123movieshub.ink
 123movieshub.it
 123movieshub.lat
 123movieshub.life
@@ -1621,7 +1621,6 @@
 1flex.my
 1flex.org
 1fmovies.us
-1french-stream.com
 1gabba.net
 1gabba.pw
 1hd.to
@@ -2623,7 +2622,6 @@ a8bt.com
 aagmaal.futbol
 aahwaktv.rest
 aam-bt.dyns.cx
-aanimeinspiresetsy.online
 aann-lordfilms.ru
 aarinfantasy.edwardk.info
 aarsen.me
@@ -3152,7 +3150,6 @@ altadefinizione-nuovo.click
 altadefinizione-originale.online
 altadefinizione-tv.com
 altadefinizione-v1.lat
-altadefinizione.agency
 altadefinizione.al
 altadefinizione.autos
 altadefinizione.bar
@@ -7883,7 +7880,6 @@ cineby.tube
 cineby.tw
 cineby.vin
 cineby.vip
-cineby.wiki
 cineby.win
 cineby.works
 cineby.xin
@@ -11153,7 +11149,6 @@ downloadportal.dk
 downloadpost.com
 downloads-anymovies.co
 downloads.ws
-downloadsoftwarez.net
 downloadspace.org
 downloadteam.org
 downloadtop.org
@@ -14883,7 +14878,6 @@ frenchstream.wiki
 frenchstream.world
 frenchstream.wtf
 frenchstream.xin
-frenchstream.xyz
 frenchstream.yachts
 frenchstream1.com
 frenchstream1.fr
@@ -20769,8 +20763,6 @@ katmovieshd.online
 katmovieshd.space
 katmovieshd.win
 katniss-everdeen-lordfilm.top
-katomen.online
-katomen.store
 katunblock.com
 katushka.net
 katworld.net
@@ -21251,7 +21243,6 @@ kinox.cloud
 kinox.club
 kinox.co.in
 kinox.co.jp
-kinox.codes
 kinox.company
 kinox.cool
 kinox.courses
@@ -24956,7 +24947,6 @@ lordfilm55.skin
 lordfilm55.top
 lordfilm555.top
 lordfilm557.xyz
-lordfilm55e.lol
 lordfilm55kino.lat
 lordfilm57.help
 lordfilm57.lol
@@ -30351,7 +30341,6 @@ lordfilmkeu.lat
 lordfilmkf.run
 lordfilmkff.lat
 lordfilmkfhy.vu
-lordfilmkfi.lat
 lordfilmkfm.icu
 lordfilmkfn.lat
 lordfilmkfv.icu
@@ -34753,7 +34742,6 @@ lordfilmt.fun
 lordfilmt01.lol
 lordfilmt2k.lat
 lordfilmt322.sbs
-lordfilmt34.lat
 lordfilmt4m.live
 lordfilmt4w.lol
 lordfilmt5g.lol
@@ -37542,6 +37530,7 @@ lordfilmzol.bond
 lordfilmzol.lol
 lordfilmzol.study
 lordfilmzolotnik.icu
+lordfilmzombie.lat
 lordfilmzon.icu
 lordfilmzon.study
 lordfilmzone.biz
@@ -42182,6 +42171,7 @@ multimovies.makeup
 multimovies.motorcycles
 multimovies.net
 multimovies.onl
+multimovies.online
 multimovies.org
 multimovies.p2pplay.pro
 multimovies.quest
@@ -52602,7 +52592,6 @@ speednetkhulna.com
 speedo.net.bd
 speedplusisp.net
 speedshare.info
-speedtrack.org
 speltorrents.se
 speshi-lyubit-film-lordfilm.ru
 speshi-lyubit-lordfilme.ru
@@ -53687,6 +53676,7 @@ streamingcommunityz.cc
 streamingcommunityz.center
 streamingcommunityz.ceo
 streamingcommunityz.cfd
+streamingcommunityz.ch
 streamingcommunityz.chat
 streamingcommunityz.cheap
 streamingcommunityz.church
@@ -57600,7 +57590,6 @@ torrentsee380.com
 torrentsee44.com
 torrentsee47.com
 torrentsee48.com
-torrentsee88.com
 torrentseeker.com
 torrentsense.xyz
 torrentserver.com
@@ -60240,7 +60229,6 @@ vegamovies.markets
 vegamovies.melbourne
 vegamovies.miami
 vegamovies.ml
-vegamovies.money
 vegamovies.monster
 vegamovies.mortgage
 vegamovies.motorcycles
@@ -60372,7 +60360,6 @@ vegamovies3.space
 vegamovies3.tech
 vegamovies3.watch
 vegamovies3.win
-vegamovies3.xyz
 vegamovies4.asia
 vegamovies4.cyou
 vegamovies4.lat
@@ -60809,7 +60796,6 @@ vidhidevip.com
 vidi64.com
 vidics.com
 vidics.to
-vidify.top
 vidjoy.pro
 vidlc.com
 vidlink.org
@@ -62930,7 +62916,6 @@ yasdl.com
 yashuo.top
 yasir252.com
 yassflix.live
-yassflix.net
 yastreb-lonni-lordfilme.ru
 yazyk-lyubvi-lordfilm.ru
 yazyk-lyubvi-serial-lordfilm.ru

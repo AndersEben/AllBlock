@@ -1,7 +1,7 @@
 ! Title: AllBlock – Piraterie & Torrents
 ! Description: Warez-, Streaming- und Torrent-Seiten
-! Last modified: 2026-12-24 10:29 UTC
-! Entries: 67672
+! Last modified: 2026-12-24 20:44 UTC
+! Entries: 67659
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - HaGeZi Anti-Piracy (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/anti.piracy.txt)
@@ -91,6 +91,7 @@
 ||0123movieshub.org^
 ||0123movieshub.site^
 ||0123movieson.com^
+||0123movieson.pro^
 ||0123moviesonline.com^
 ||0123moviesr.com^
 ||0123moviess.best^
@@ -1076,7 +1077,6 @@
 ||123movieshub.day^
 ||123movieshub.dev^
 ||123movieshub.dog^
-||123movieshub.ink^
 ||123movieshub.it^
 ||123movieshub.lat^
 ||123movieshub.life^
@@ -1632,7 +1632,6 @@
 ||1flex.my^
 ||1flex.org^
 ||1fmovies.us^
-||1french-stream.com^
 ||1gabba.net^
 ||1gabba.pw^
 ||1hd.to^
@@ -2655,7 +2654,6 @@
 ||aagmaal.futbol^
 ||aahwaktv.rest^
 ||aam-bt.dyns.cx^
-||aanimeinspiresetsy.online^
 ||aann-lordfilms.ru^
 ||aarcoiris.us^
 ||aarinfantasy.edwardk.info^
@@ -3200,7 +3198,6 @@
 ||altadefinizione-originale.online^
 ||altadefinizione-tv.com^
 ||altadefinizione-v1.lat^
-||altadefinizione.agency^
 ||altadefinizione.al^
 ||altadefinizione.autos^
 ||altadefinizione.bar^
@@ -8159,7 +8156,6 @@
 ||cineby.tw^
 ||cineby.vin^
 ||cineby.vip^
-||cineby.wiki^
 ||cineby.win^
 ||cineby.works^
 ||cineby.xin^
@@ -15393,7 +15389,6 @@
 ||frenchstream.world^
 ||frenchstream.wtf^
 ||frenchstream.xin^
-||frenchstream.xyz^
 ||frenchstream.yachts^
 ||frenchstream1.com^
 ||frenchstream1.fr^
@@ -21439,8 +21434,6 @@
 ||katmovieshd.space^
 ||katmovieshd.win^
 ||katniss-everdeen-lordfilm.top^
-||katomen.online^
-||katomen.store^
 ||katproxy.is^
 ||katunblock.com^
 ||katushka.net^
@@ -21937,7 +21930,6 @@
 ||kinox.club^
 ||kinox.co.in^
 ||kinox.co.jp^
-||kinox.codes^
 ||kinox.company^
 ||kinox.cool^
 ||kinox.courses^
@@ -25678,7 +25670,6 @@
 ||lordfilm55.top^
 ||lordfilm555.top^
 ||lordfilm557.xyz^
-||lordfilm55e.lol^
 ||lordfilm55kino.lat^
 ||lordfilm57.help^
 ||lordfilm57.lol^
@@ -31073,7 +31064,6 @@
 ||lordfilmkf.run^
 ||lordfilmkff.lat^
 ||lordfilmkfhy.vu^
-||lordfilmkfi.lat^
 ||lordfilmkfm.icu^
 ||lordfilmkfn.lat^
 ||lordfilmkfv.icu^
@@ -35475,7 +35465,6 @@
 ||lordfilmt01.lol^
 ||lordfilmt2k.lat^
 ||lordfilmt322.sbs^
-||lordfilmt34.lat^
 ||lordfilmt4m.live^
 ||lordfilmt4w.lol^
 ||lordfilmt5g.lol^
@@ -38264,6 +38253,7 @@
 ||lordfilmzol.lol^
 ||lordfilmzol.study^
 ||lordfilmzolotnik.icu^
+||lordfilmzombie.lat^
 ||lordfilmzon.icu^
 ||lordfilmzon.study^
 ||lordfilmzone.biz^
@@ -43011,6 +43001,7 @@
 ||multimovies.motorcycles^
 ||multimovies.net^
 ||multimovies.onl^
+||multimovies.online^
 ||multimovies.org^
 ||multimovies.p2pplay.pro^
 ||multimovies.quest^
@@ -54988,6 +54979,7 @@
 ||streamingcommunityz.center^
 ||streamingcommunityz.ceo^
 ||streamingcommunityz.cfd^
+||streamingcommunityz.ch^
 ||streamingcommunityz.chat^
 ||streamingcommunityz.cheap^
 ||streamingcommunityz.church^
@@ -59081,7 +59073,6 @@
 ||torrentsee44.com^
 ||torrentsee47.com^
 ||torrentsee48.com^
-||torrentsee88.com^
 ||torrentseed.org^
 ||torrentseeker.com^
 ||torrentsense.xyz^
@@ -61937,7 +61928,6 @@
 ||vegamovies.melbourne^
 ||vegamovies.miami^
 ||vegamovies.ml^
-||vegamovies.money^
 ||vegamovies.monster^
 ||vegamovies.mortgage^
 ||vegamovies.motorcycles^
@@ -62069,7 +62059,6 @@
 ||vegamovies3.tech^
 ||vegamovies3.watch^
 ||vegamovies3.win^
-||vegamovies3.xyz^
 ||vegamovies4.asia^
 ||vegamovies4.cyou^
 ||vegamovies4.lat^
@@ -62518,7 +62507,6 @@
 ||vidics.eu^
 ||vidics.to^
 ||vidics.unblocked.llc^
-||vidify.top^
 ||vidjoy.pro^
 ||vidlc.com^
 ||vidlink.org^
@@ -66116,7 +66104,6 @@
 ||yashuo.top^
 ||yasir252.com^
 ||yassflix.live^
-||yassflix.net^
 ||yastreb-lonni-lordfilme.ru^
 ||yazyk-lyubvi-lordfilm.ru^
 ||yazyk-lyubvi-serial-lordfilm.ru^
