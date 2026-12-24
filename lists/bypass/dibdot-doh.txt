@@ -1,6 +1,6 @@
 # Title: AllBlock – dibdot DoH Domains
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/dibdot/DoH-IP-blocklists/master/doh-domains.txt
-# Last modified: 2026-12-23 18:10 UTC
+# Last modified: 2026-12-24 10:29 UTC
 # Entries: 1387
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
@@ -354,7 +354,6 @@ dns.dns-53.com
 dns.dns-53.uk
 dns.dns-53.us
 dns.dnsguard.pub
-dns.dnshome.de
 dns.dnswarden.com
 dns.doh.best
 dns.dotnet.win
@@ -627,6 +626,7 @@ dns.thebuckners.org
 dns.therifleman.name
 dns.tipsy.coffee
 dns.tls-data.de
+dns.tracker.ink
 dns.tryk.app
 dns.tuna.tsinghua.edu.cn
 dns.twnic.tw
@@ -697,7 +697,6 @@ dnsbunker.org
 dnscache.e-utp.net
 dnscache0.ns71.net
 dnsdoh.art
-dnsenc.com
 dnses.alekberg.net
 dnsforfamily.com
 dnsforge.de
@@ -799,6 +798,7 @@ doh.max.net.id
 doh.mmmalia.com
 doh.mullvad.net
 doh.nic.lv
+doh.niyawe.de
 doh.nl.ahadns.net
 doh.northeu.pi-dns.com
 doh.ntu.ssooss.win

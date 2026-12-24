@@ -1,7 +1,7 @@
 # Title: AllBlock – Phishing
 # Description: Phishing-Seiten und Credential-Harvesting
-# Last modified: 2026-12-23 18:10 UTC
-# Entries: 725453
+# Last modified: 2026-12-24 10:29 UTC
+# Entries: 725640
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - malware-filter Phishing Filter (https://malware-filter.gitlab.io/malware-filter/phishing-filter-hosts.txt)
@@ -2958,6 +2958,7 @@
 1-q.asia
 1-rbc-alert.com
 1-shopify.com
+1-site.on.deploybase.dev
 1-wetransfer0000.000webhostapp.com
 1-wins.ru
 1-xi.vercel.app
@@ -3466,6 +3467,8 @@
 104-168-56-26.cprapid.com
 104-197-161-143.cprapid.com
 104-200-25-98.cprapid.com
+104-207-90-22.sslip.io
+104-207-93-125.sslip.io
 104-210-152-105.cprapid.com
 104-215-118-97.cprapid.com
 104-237-130-180.cprapid.com
@@ -7780,6 +7783,7 @@
 1whitetaillane.ml
 1wimcellkampanyawawww444.net
 1winbday.today
+1wmdkd.life
 1worldcorporatetravel.co.uk
 1wrmd.com
 1wsecu.buzz
@@ -7841,6 +7845,7 @@
 1xxfxzbiq14chcc-v9g-ligf9ly185yl9cqdd53dykcs329361-9p162ka.pages.dev
 1xybfz.sallysmilesfurniture.com
 1xye8ek5xygj65u.dns.army
+1xz8kpd-386354777-9t75bslci-lmhspig.pages.dev
 1y1.ir
 1y69gy2mdzaltz1.icu
 1y6hsfisc6znsky8we9dtbnzzgb.qwo231sdx.club
@@ -9510,6 +9515,7 @@
 235244.cc
 2352595.se474852.web.hosting-test.net
 23532523346.duckdns.org
+2354534008-251588927455-7xkv9wiy-m1caw87lerot.pages.dev
 2354573435254.vercel.app
 23556308-clive775hunt-gpx74.sitebeat.crazydomains.com
 23557812.weebly.com
@@ -11063,6 +11069,7 @@
 2dg9f3d.duckdns.org
 2dgerr.pages.dev
 2dk1mh.5q5e5o.cn
+2dkej-z58-hd0y-zmtzq-08122026-aa.pages.dev
 2dna.id-help.my.id
 2dogsandatabby.com
 2dogsandatabby.info
@@ -11289,6 +11296,7 @@
 2go-eg.com
 2gobud4amirjhydaats9eb7z86.liusanjie.cc
 2goldies.com
+2grqvez5wi-tawxhxdx-yjvpeenyyj-efkdtzpqwy.pages.dev
 2gtg3.pics
 2gtrrw2w.pics
 2gurus.co.za
@@ -16222,6 +16230,7 @@
 3liuwu.xyz
 3ll4.z9opcf.top
 3llbh6b6h.top
+3llgme-fisifp-zlx-yc8q-gv8ig.pages.dev
 3lm.pt
 3lm6mn5.xyz
 3lm6xar88jnbdpaiylcdx52y8uz.qwo231sdx.club
@@ -25188,6 +25197,7 @@
 68-210-102-101.cprapid.com
 68-210-102-85.cprapid.com
 68-210-103-164.cprapid.com
+68-210-145-64.cprapid.com
 68-210-150-228.cprapid.com
 68-210-186-141.cprapid.com
 68-210-226-110.cprapid.com
@@ -25902,6 +25912,7 @@
 6fj4lxndetijy1lhkrgxovywt.filesusr.com
 6fjaaq.938032.com
 6fl.me
+6fnpwohjxd8-9danqgy-9850531-aervlnwnr.pages.dev
 6forge.team
 6forte.com
 6fs.me
@@ -25934,6 +25945,7 @@
 6gm9oull0qrml.qwo231sdx.club
 6gmtcfo7tdgnt3.we9ixzz.co
 6gnlv-dyaaa-aaaad-qdanq-cai.raw.ic0.app
+6goecnl-amhcczmxhj-488096665-1562836688.pages.dev
 6gpwgk.duckdns.org
 6gqxhq08p6og2kdo1d7qntct.qwo231sdx.club
 6gsdc.liveblog365.com
@@ -27308,6 +27320,7 @@
 76519.groovepages.com
 7652.infomaps.in
 76523198.scienceontheweb.net
+765291283-06rzr1a-fbpxb1ae-6498582.pages.dev
 7654.infomaps.in
 76543.weebly.com
 76543234.mywebcommunity.org
@@ -28873,6 +28886,7 @@
 811494330656f5087e0d5e14b14a50a0-dot-dbenitonline.ey.r.appspot.com
 811meb3da3wxwsymbyacvferm.wusps.xyz
 811plus.com
+8120313-7axyhi9gtl-nkumygazr-939yv62.pages.dev
 81213-dot-n-e-w-me-ss-age-po-rt-al.wl.r.appspot.com
 812135.eu.cc
 81213e8712f8-reviewpage.pages.dev
@@ -29184,6 +29198,7 @@
 837outl0koff.netlify.app
 838.grandhoteltartous.com
 8380586365.com
+83818878855-9ngzhf9nje82-ci3rdn1-122371541.pages.dev
 838234534.launchaco.com
 838328-coinbase.com
 8388-dot-n-e-w-me-ss-age-po-rt-al.wl.r.appspot.com
@@ -29656,6 +29671,7 @@
 8717.8xbetvd.xyz
 8717.cmjy0558.com
 87171ce2.vsdjyumne.org.cn
+872313-crypto.com
 872344coinbase.com
 872346978c356b18359c923ecfb034fcba30e58946278736a064f0f318.pages.dev
 8723681263081263012.netlify.app
@@ -29674,6 +29690,7 @@
 8732950194-prawnicy.storage.googleapis.com
 8732970877-prawnicy.storage.googleapis.com
 8733-hjerry0908.000webhostapp.com
+87337892-ppcbfrqnat-943408242-870p65a.pages.dev
 87346478387783.pages.dev
 87347738718789239-secondary.z1.web.core.windows.net
 87347834893489.weebly.com
@@ -31213,6 +31230,7 @@
 90392101pfo4iu28.pics
 9040300.remaxcapitals.com
 904071.eu.cc
+904167617208-p0rasvxljqh-ijdtxlh42jf-mzyw82a1.pages.dev
 9042117632.cfd
 90423.eu.cc
 90437136.0318hengshui.com.cn
@@ -31226,6 +31244,7 @@
 904missiononemillion.com
 904painting.com
 90502cf7.htengsc.com
+90531393-afl9sipbb1-j7hcstl6dp-bkklknclr.pages.dev
 90533.weebly.com
 9053456.com
 90554211467432115765.weebly.com
@@ -33859,6 +33878,7 @@ a0276687.xsph.ru
 a0295959.xsph.ru
 a0298503.xsph.ru
 a02avb0.skin
+a02rf-lql-a1bv-vb28k-08122026-aa.pages.dev
 a0301228.xsph.ru
 a0302922.xsph.ru
 a0303129.xsph.ru
@@ -35807,6 +35827,7 @@ a9fbe808f88b76e12cf447a019f4cc7a-dot-gle9392420309493993.rj.r.appspot.com
 a9k3mv.lat
 a9kknmt7u3xhz9yi.lspower.xyz
 a9kpdqtdjkei4yeze0ye.lspower.xyz
+a9pzluv-978588614-stmale0g-jbwtuysvk.pages.dev
 a9q4d9sedydh4yzo89awytqgmhh7milkamw.pages.dev
 a9qgp.zanzines.xyz
 a9qh7g.cn
@@ -39813,6 +39834,7 @@ accesd.desjardins-securise.com
 accesd.verification-desj.com
 accesd01verif.com
 accesdesjardins-authentification.online
+accesdesjardins-identification.info
 accesdirectvotrebanque.accountadmin-active.postale.justns.ru
 accesdsp2bpostale.nationbuilder.com
 accesdval.info
@@ -41522,6 +41544,7 @@ account-stat-hub.pages.dev
 account-status-42623.firebaseapp.com
 account-status-42623.web.app
 account-status-64988.web.app
+account-status-restoration-2026.bolt.host
 account-storage-limits.com
 account-stream.000webhostapp.com
 account-submit-appeal-c1.netlify.app
@@ -42555,6 +42578,7 @@ accounts.fapicloud.com
 accounts.fb.secureoffert.com
 accounts.filcoln.io
 accounts.fuckthegoogle.tk
+accounts.g.auth.supertest.icu
 accounts.g.auth.test198.icu
 accounts.g.cdcde.com
 accounts.g00qle.com
@@ -43637,7 +43661,6 @@ acessorenovarplanos.com
 acessorestrito.net
 acessorestritob.com
 acessorestritoseg.com
-acessoriado-portal-dtran-es.vercel.app
 acessoriafeira25.sbs
 acessoriaindividual.netlify.app
 acessorialonline.netlify.app
@@ -45595,7 +45618,6 @@ actualizacion1bhd.netlify.app
 actualizacion2022.segurity22.repl.co
 actualizacionbcpmovil.cob-ras.com
 actualizacionbcponline.cob-ras.com
-actualizacionbhd.webcindario.com
 actualizacioncmr-enlinea.com
 actualizaciones-microsoft-365.liveblog365.com
 actualizaciones.bbvajn.altn1.ntcshmx.one
@@ -52953,7 +52975,6 @@ agentleatherwood.com
 agentlenderplus.com
 agentlerebellion.com
 agentpiggy.com.es
-agentratewww.blob.core.windows.net
 agentreview.net
 agents-giffgaff.support
 agents.frotn.net
@@ -55889,6 +55910,7 @@ airbnb-clone-aantor.vercel.app
 airbnb-clone-app.vercel.app
 airbnb-clone-av.vercel.app
 airbnb-clone-black-eight.vercel.app
+airbnb-clone-dusky-zeta.vercel.app
 airbnb-clone-eight-alpha-46.vercel.app
 airbnb-clone-exabiier.vercel.app
 airbnb-clone-example-murex.vercel.app
@@ -81283,6 +81305,7 @@ althurayaa.com
 althurayaclub.com
 altiayerteleme-deniz.xyz
 altib-albadeel.com
+altibose.sbs
 alticenetflix.com
 alticry.com
 altidoindia.com
@@ -83701,7 +83724,6 @@ amazon-clone-cyan-nine.vercel.app
 amazon-clone-cyan-one.vercel.app
 amazon-clone-cyan-ten.vercel.app
 amazon-clone-delta-sage.vercel.app
-amazon-clone-demo.netlify.app
 amazon-clone-dhoblesakshi19-gmailcoms-projects.vercel.app
 amazon-clone-dusky-omega.vercel.app
 amazon-clone-ebon-alpha.vercel.app
@@ -89333,7 +89355,6 @@ amzn-auths3.s3.us-east-2.amazonaws.com
 amzn-billing.com
 amzn-ca.web.app
 amzn-clone-ten.vercel.app
-amzn-clone-yp.netlify.app
 amzn-clone.com
 amzn-information.ddns.net
 amzn-job-center-802659631401396130.tk
@@ -91202,6 +91223,7 @@ anidropetifuc.work.gd
 aniei.tk
 anielagotksa.com
 aniell3.z19.web.core.windows.net
+aniep-op2-38tp-n5xlq-08122026-aa.pages.dev
 anier.ml
 anies-sandi.ilmci.com
 aniesorregenesh.com
@@ -130861,6 +130883,7 @@ authorizati0ns-001-site1.gtempurl.com
 authorization-2yx.pages.dev
 authorization-bek.pages.dev
 authorization-code.info
+authorization-compliance-c247.90613297.workers.dev
 authorization-failure-login.netlify.app
 authorization-itunesid.com
 authorization-ledger.eu
@@ -136286,6 +136309,7 @@ b1dt5.myraidbox.de
 b1f0908f1eba0d493504a4f966f4c9f64beb7b870dcb640c5663c1220d.pages.dev
 b1f0d795.yongwang888.com.cn
 b1gpond-lgoninverify-me.glitch.me
+b1haa-84qml-dqk-dieqlr-rjvw.pages.dev
 b1hx6.csb.app
 b1iimcelltllyuklemee.com
 b1imcelltlyuklemenoktasi.com
@@ -136297,6 +136321,7 @@ b1jmylcll.net
 b1knvm.qpon
 b1lcy.hp.peraichi.com
 b1lor.info
+b1m2tv0dk2-q2vu8a9m-7712577330-i5q7h28yp.pages.dev
 b1mcbnvll.net
 b1mceellpakkett.com
 b1mcell-dekart.com
@@ -137018,6 +137043,7 @@ b8j90elwv.qwo231sdx.club
 b8jx2n.cfd
 b8k1.c11.e2-3.dev
 b8moi9jv.square.site
+b8mw6wjqd-4fqby3xo-6jii92n-izs9kb5i.pages.dev
 b8n.0c3.myftpupload.com
 b8nt8du50dy2jbn0.azureedge.net
 b8nzabun71r6-1323921533.cos.ap-bangkok.myqcloud.com
@@ -153117,6 +153143,7 @@ belqorabitai.com
 belqorano.shop
 belqorenavuki.pro
 belquma.shop
+belquza-kxt-qanvori-c6x4dw81.pages.dev
 belrazmetka.ru
 belrenav.com
 belresheed.ae
@@ -158350,6 +158377,7 @@ billing-waterfordnursing.com
 billing.3dsecure.uk
 billing.appleid-pay.com.inyerfacedesigns.com
 billing.chatgpt-opania.com
+billing.detail-edqa9iu8nhqa8iw9d.74-163-88-173.cpanel.site
 billing.eemylogin.com
 billing.fivevision.com
 billing.gouchiodo.sa.com
@@ -163836,7 +163864,6 @@ blueaxisshipping.com
 bluebadge-clienters.ml
 bluebadge-helpcenter-platform.ml
 bluebadge-identity-review.onrender.com
-bluebadge-status-update.vercel.app
 bluebadge-verification-standards.onrender.com
 bluebadgeaccountassessment.onrender.com
 bluebadgeapplicationform.ga
@@ -167271,7 +167298,6 @@ bonheurterrirose.web.app
 boni-amin.github.io
 bonifaciowines.com
 bonifgirav.casa
-bonificoasl.vercel.app
 bonigeaumche.cf
 bonikoski.com.br
 bonillaconsultores.com
@@ -171788,7 +171814,6 @@ bridge-suite--trzyo.webflow.io
 bridge-suite-docs-trezr.webflow.io
 bridge-suitte-trzorr.webflow.io
 bridge-support-trezor.pages.dev
-bridge-support.systeme.io
 bridge-t-trezr--statt.webflow.io
 bridge-terazor.pages.dev
 bridge-trainzor-io.webflow.io
@@ -173368,7 +173393,6 @@ brt-cez.eu.cc
 brt-cie.eu.cc
 brt-cih.eu.cc
 brt-cio.eu.cc
-brt-cix.eu.cc
 brt-cxb.eu.cc
 brt-cxc.eu.cc
 brt-cxe.eu.cc
@@ -173412,7 +173436,6 @@ brt-exv.eu.cc
 brt-ez.eu.cc
 brt-ezn.eu.cc
 brt-ezs.eu.cc
-brt-ezv.eu.cc
 brt-ezx.eu.cc
 brt-gb.eu.cc
 brt-gk.eu.cc
@@ -173436,7 +173459,6 @@ brt-nau.eu.cc
 brt-nci.eu.cc
 brt-nct.eu.cc
 brt-noi.eu.cc
-brt-nor.eu.cc
 brt-nri.eu.cc
 brt-nro.eu.cc
 brt-nrs.eu.cc
@@ -173449,7 +173471,6 @@ brt-nx.eu.cc
 brt-nzs.eu.cc
 brt-oeb.eu.cc
 brt-oec.eu.cc
-brt-oen.eu.cc
 brt-oes.eu.cc
 brt-oeu.eu.cc
 brt-oev.eu.cc
@@ -173483,7 +173504,6 @@ brt-rvi.eu.cc
 brt-rvm.eu.cc
 brt-rvn.eu.cc
 brt-rvs.eu.cc
-brt-rvt.eu.cc
 brt-rvu.eu.cc
 brt-rvx.eu.cc
 brt-rvz.eu.cc
@@ -178065,6 +178085,7 @@ bullet777.com
 bulletcleaning.co.uk
 bulletin-get-stability-indication.trycloudflare.com
 bulletinnews.in
+bulletins-info-5109.62515831-bcd.workers.dev
 bulletinshr.com
 bulletproofmatrix.net
 bulletty.co
@@ -179970,6 +179991,7 @@ buzcommindonesia.com
 buzenute.lovable.app
 buzexvtbgznvdiskbeobiqiqpn-dot-gleowayel400503.uc.r.appspot.com
 buzhajxna.top
+buzia.app
 buzines-lpko-pl.com
 buzines-pl-globalrewards.com
 buzinessidea.com
@@ -187068,6 +187090,7 @@ cazvoro.shop
 cazxs.000webhostapp.com
 cazzcreates.com
 cazzual.com
+cb-apple-pay-hackathon-uniswap.vercel.app
 cb-aseprologenz.gitbook.io
 cb-attorneys.com
 cb-coibseprologen.gitbook.io
@@ -187424,6 +187447,7 @@ cbzxcbcbbbzb.000webhostapp.com
 cc-22.pages.dev
 cc-35g-pg03u5i-9gh-1324992141.cos.ap-bangkok.myqcloud.com
 cc-attivazione.com
+cc-binance.hl.cn
 cc-gastro.de
 cc-geneva.cc
 cc-isenkram.dk
@@ -193578,6 +193602,7 @@ checkpayee-lloyds.com
 checkpayee-natwest.link
 checkpoii404.pages.net.br
 checkpoin404.000webhostapp.com
+checkpoins-8.masonlailad1z419ocd1.workers.dev
 checkpoint-10000008887512804.tk
 checkpoint-10000008887512806.tk
 checkpoint-10000024785963804.tk
@@ -193696,7 +193721,6 @@ checkstatusformy-account.web.app
 checksweetmail6.web.app
 checksxprime.com
 checktelegrams.com
-checkthatout.com
 checkthetrip.com
 checktracking-b7dfeb.ingress-bonde.ewp.live
 checkub.ubpages.com
@@ -205389,7 +205413,6 @@ comcahelp.000webhostapp.com
 comcast-109350.square.site
 comcast-21centuryfox.com
 comcast-21stcenturyfox.com
-comcast-3-2.vercel.app
 comcast-3.vercel.app
 comcast-3582.com
 comcast-7438743.com
@@ -209231,6 +209254,7 @@ contactmynewviptelegram.pages.dev
 contactnest.cyou
 contactnowid100739274.vercel.app
 contacto-paypal.com
+contacto.secionportalbeneficiosweb.click
 contactoav.temp.swtest.ru
 contactocenit.com
 contactoing.com
@@ -220931,6 +220955,7 @@ danielpestkamotorsport.com
 danielprincedesigns.com
 danielraj4.wixsite.com
 danielscow.com
+danielsenatto.github.io
 danielsilky.co.za
 danielsuperohh.github.io
 danieltrocchio.com
@@ -222850,11 +222875,16 @@ dazichecco.com
 dazilon.za.com
 dazjaiuwbk.cfolks.pl
 dazkari-mavluko-velzelo.pages.dev
+dazkelo-velmari-zorkumo.pages.dev
 dazkori.shop
+dazlori-kavdoro-rulmuko.pages.dev
 dazlori-kavzani-mavdelo.pages.dev
+dazmuko-kervzelo-mavdani.pages.dev
 dazmuro.shop
 dazthesparky.com
+dazvani-kavdoro-zermari.pages.dev
 dazvani-kervmari-velzuko.pages.dev
+dazvani-rulzari-mavlori.pages.dev
 dazvani-zulkelo-ruldani.pages.dev
 dazvori-mavlani-zermelo.pages.dev
 dazvoro.shop
@@ -223138,6 +223168,7 @@ dbsbankjobvacancies2024.ads-digitall.biz.id
 dbsbankjobvacancies2024.digitall-co.web.id
 dbsbanksg.online
 dbsbanksg.today
+dbsbilling.my.id
 dbsbk.com
 dbsbkonline.ltd
 dbsbnk.com
@@ -223723,6 +223754,7 @@ ddxbldruhhusaela-dot-millinium.ey.r.appspot.com
 ddyiy9rmdkk71uyr.l1vlzq126j85tm14zl.t2zssa6r0xn01h66tg.mj5ledbqa5i.medscriptionsolutions.com
 ddyjb.blogspot.hr
 ddyjb.blogspot.is
+ddyjsrbivz-9fllvjv-9776039-tgnern6e7z.pages.dev
 ddymjnqfpanuvjdg-dot-millinium.ey.r.appspot.com
 ddyxczdthetqpee.nut.cc
 ddzonec-ai.live
@@ -230428,6 +230460,7 @@ dgmimoveis.com.br
 dgminc.com
 dgmtomxtxjkmkveb-dot-millinium.ey.r.appspot.com
 dgmtrusotknyasrvcepge01.surya1601.my.id
+dgnao-z9v-szgu-3886s-08122026-aa.pages.dev
 dgnth.blogspot.hr
 dgoaposbisa.com
 dgocgzubglysxptf-dot-millinium.ey.r.appspot.com
@@ -236258,6 +236291,7 @@ dnizinbanksii.duckdns.org
 dnjdchewrkooofscrdnhuphkfb-dot-gleowayel400503.uc.r.appspot.com
 dnjkfnjdiwnfjiwbei.online
 dnjopaedjygsufyc-dot-millinium.ey.r.appspot.com
+dnjzc38y-eaecktrkdf-z28zblh-a9bu0nuqd.pages.dev
 dnkagetss-claoms.dnsme.eu.org
 dnkearxzsybikmyv-dot-millinium.ey.r.appspot.com
 dnkl3659.com
@@ -237710,9 +237744,12 @@ documentary-baromet.000webhostapp.com
 documentary-x-recomended.com
 documentation-9cfd9.firebaseapp.com
 documentation-9cfd9.web.app
+documentation-chronology-de00.90434322.workers.dev
 documentation-doctolib.bolt.host
+documentation-granularity-0177.90434322.workers.dev
 documentation-handbook-4c50.5204163.workers.dev
 documentation-standards-guidelines-procedures.pages.dev
+documentation-taxonomy-5f0f.90434322.workers.dev
 documentation.dns.army
 documentation.finchglowgroup.com
 documentativemanent.site44.com
@@ -239252,10 +239289,12 @@ dorivoia.com
 dorivoinvestment.live
 dorixzjm9oxb.ceri.org.ng
 dorkari-zulkelo-kervzani.pages.dev
+dorkelo-kavzelo-ruldani.pages.dev
 dorkelo-mavlori-zulkari.pages.dev
 dorkelo-mavzuko-velzari.pages.dev
 dorkelo-velkari-kavzani.pages.dev
 dorkumi.shop
+dorkumo-kervani-mavzari-cu.pages.dev
 dorlak.gorodok.net
 dorlight.ir
 dorlineta.com
@@ -245217,6 +245256,7 @@ e.t.s.interac.ca-accesc.club
 e.t.s.interac.ca-app.club
 e.uvpaaevit.maxgrowth.ru
 e.vcci.com.vn
+e.vg
 e.zhiguanjiaoyu.com
 e.zonka.co
 e0-amazon.com
@@ -248171,6 +248211,7 @@ ecminingsolutions.com
 ecmtabu.com
 ecndhgmcmo.duckdns.org
 ecngx270.inmotionhosting.com
+ecngx290.inmotionhosting.com
 ecngx300.inmotionhosting.com
 ecngx318.inmotionhosting.com
 ecnkirec.com
@@ -248429,7 +248470,6 @@ ecotrekperu.net
 ecotukatho.casa
 ecotun.com.pl
 ecouni.info
-ecountt.vercel.app
 ecoute-sms-vocal.weebly.com
 ecouter.com.au
 ecoutevocal-disponible.app.swtest.ru
@@ -250779,6 +250819,7 @@ eightninetenfivefour.buzz
 eightninetenfourfive.buzz
 eightstarsent.com
 eightyate.com.au
+eighykixqkz-704104668-ue2tpdg1-zwtxt1e288-fgi3hghazm.pages.dev
 eigiuebiu.sbs
 eigjsutvxagppxmlygbvaljilu-dot-gl9393jan.uk.r.appspot.com
 eigloiwemc.duckdns.org
@@ -257136,7 +257177,6 @@ eqzxcve.com
 er-am7.pages.dev
 er-arib-khan.github.io
 er-mailpostal.wixsite.com
-er-next.vercel.app
 er-ram-anuj.github.io
 er-ujjwal.github.io
 er-zimbr.netlify.app
@@ -265297,6 +265337,7 @@ f.qtrip.cc
 f.sms.md
 f.vpncake.workers.dev
 f001-90085nnm-wetra-nsfer-bfnnhjneu89sne.netlify.app
+f005.backblazeb2.com
 f008ev.horusian.com
 f00da434.voag.cn
 f00e9579.dhfiwmajda.cloud
@@ -265850,6 +265891,7 @@ f1f2f2.pics
 f1f7fe4a.5vsrh8.shop
 f1izsv.cfd
 f1jgdl.webwave.me
+f1k5y-bjic9z-w8ap4-986wrw.pages.dev
 f1km5r.lat
 f1kmb.ducatii.biz.id
 f1l3-doc3-review.fwh.is
@@ -269384,6 +269426,7 @@ facebooklandingpageclone.netlify.app
 facebooklayananbantuan.cf
 facebooklende.blogspot.com
 facebookligozu.blogspot.com
+facebooklinksk.blogspot.com
 facebooklite.banggondrong.com
 facebooklite.filesusr.com
 facebooklite2022.herokuapp.com
@@ -269872,7 +269915,6 @@ facebooksverificationns.cf
 facebooksverificationns.gq
 facebooksystems.org
 facebooktasarim.com
-facebookteamhelp.blogspot.com
 facebooktech.biz
 facebookteste.comunidades.net
 facebooktheatrics.com
@@ -276631,6 +276673,7 @@ feitopara-voce-com.preview-domain.com
 feitopara.vc
 feitoparavc1.000webhostapp.com
 feitoparavoce.biz
+feitopravoce.online
 feitopravoce11.000webhostapp.com
 feitopravocesu.000webhostapp.com
 feitosa2020.000webhostapp.com
@@ -278423,6 +278466,7 @@ fghsss.top
 fghtstbshdzbfzdfbvbdzfvsdfvdf.weebly.com
 fghtty3.vercel.app
 fghujjhuik.weeblysite.com
+fghwc345nh-kxtrnlpw-1q8l6e-fgh40c.pages.dev
 fghwere908.zzux.com
 fghyu.cfd
 fgi.keyholesurgery.in
@@ -295923,6 +295967,7 @@ g4wge.blogspot.hr
 g4workplace.com
 g4ycjleadm.9710.kidshield.gen.tr
 g5.kurierp0lska.click
+g5.lu
 g50jvd.webwave.dev
 g514gl.n0c.world
 g551000.cc
@@ -297557,6 +297602,7 @@ ganesh-mk.github.io
 ganesh15-gani.github.io
 ganeshforwarders.com
 ganeshganhzguy.kr
+ganeshkumar29.github.io
 ganeshn864.github.io
 ganeshnetralaya.com
 ganeshpolymers.com
@@ -301610,7 +301656,6 @@ get-a-verification-badge.vercel.app
 get-a-verification.surge.sh
 get-adobe-reader.com
 get-adobe.com
-get-all-information-for-blue.surge.sh
 get-apple.info
 get-apply-verified-badge.vercel.app
 get-applybadge-now.vercel.app
@@ -305280,7 +305325,6 @@ glittering-kashata-e13fb0.netlify.app
 glitterixcoin.org
 glittery-beautiful-calf.glitch.me
 glittery-chimera-16aab4.netlify.app
-glittery-dodol-d87481.netlify.app
 glittery-excited-manatee.glitch.me
 glittery-faloodeh-69067ajr-hsgujff.netlify.app
 glittery-halva-b0a294.netlify.app
@@ -308158,6 +308202,7 @@ google-gcp.brandaddition-uat.com
 google-kucoin.webflow.io
 google-landing-page.pages.dev
 google-login.shift4-payments.com
+google-map.info
 google-maps-1s0x.webcindario.com
 google-newsletters.blogspot.com
 google-pakistan.net
@@ -321410,6 +321455,7 @@ hana421.wixsite.com
 hanaalii.com
 hanacontractor.com
 hanafidou.azurewebsites.net
+hanafos.store
 hanahouse.info
 hanainternationalsch.ug
 hanaiteadevlozxida.us-south.cf.appdomain.cloud
@@ -328968,6 +329014,7 @@ hhhhtt10.liveblog365.com
 hhhtml.000webhostapp.com
 hhhtmlciudadba.ddns.net
 hhhzjmuaardgjbvf-dot-millinium.ey.r.appspot.com
+hhi2q-j59-nt29-bw1us-09122026-aa.pages.dev
 hhicsc.webwave.dev
 hhideiie.wixsite.com
 hhiiclvkszsxvdmv-dot-millinium.ey.r.appspot.com
@@ -336216,6 +336263,7 @@ ht.tevipsshoo.top
 ht02y.com
 ht1.000webhostapp.com
 ht1rcu.cmep-ci.com
+ht2024.craftum.io
 ht2jgl1dan.firebaseapp.com
 ht2nr-cqaaa-aaaad-qerpq-cai.raw.ic0.app
 ht34a-33c8b-22.com
@@ -349575,6 +349623,7 @@ infogratis-garena.duckdns.org
 infogroupwhatsappmessenger.ezua.com
 infogrowth.pro
 infoguv-pl.com
+infohadiah-shopee88.blogspot.com
 infohereconnetions505.pages.dev
 infohidden.com
 infohiper.com
@@ -352203,6 +352252,7 @@ instagram--plus.glitch.me
 instagram--verification.ga
 instagram-0992.blogspot.com
 instagram-2-0-4p6f5s6nd-chibokaxavier.vercel.app
+instagram-2-0-chibokaxavier.vercel.app
 instagram-2-blond.vercel.app
 instagram-2-eta.vercel.app
 instagram-2021.duckdns.org
@@ -352303,6 +352353,7 @@ instagram-clone-1uzziqws1-ceddah.vercel.app
 instagram-clone-3vwz1hzbz-iamhiman.vercel.app
 instagram-clone-54j2bplvs-excell-09.vercel.app
 instagram-clone-alpha-ten.vercel.app
+instagram-clone-amber.vercel.app
 instagram-clone-anton.vercel.app
 instagram-clone-app-nex-js.vercel.app
 instagram-clone-beta-eight.vercel.app
@@ -358419,7 +358470,6 @@ isalpaypal226.workers.dev
 isalune.shop
 isamar.com.mx
 isamar45wes.ru
-isamazonclone.netlify.app
 isammittal.github.io
 isaomksnstgdqhdx-dot-millinium.ey.r.appspot.com
 isapcorporation.com
@@ -364153,6 +364203,7 @@ jdvjeasukde.tk
 jdvlefkvd.b-cdn.net
 jdvwv.blogspot.tw
 jdvwya.bblackrecordz.us.com
+jdw-ii9dz-9ms-vx7w-524a-905.pages.dev
 jdwpwmrgqhnucnzv-dot-millinium.ey.r.appspot.com
 jdwu93.divexplorers.pl
 jdwyvtajwepblnoc-dot-millinium.ey.r.appspot.com
@@ -371548,7 +371599,6 @@ jrtng.blogspot.sn
 jrtns.blogspot.com
 jrtza.blogspot.com
 jrtza.blogspot.tw
-jru0oejl.forms.app
 jruagbccrgiytfwurdgrzjomin-dot-poised-bot-306515.uk.r.appspot.com
 jrualyvmesjvcxbc-dot-millinium.ey.r.appspot.com
 jrumarudbpm.wcnv20.cn
@@ -373302,6 +373352,7 @@ jvr.gumohib.yi.org
 jvrioclaro.cl
 jvrmofmtfw.duckdns.org
 jvrpd6.csb.app
+jvrsuplotb-n8hemfe-roajrnrmn-0471108.pages.dev
 jvsdubai.com
 jvsecurepay.com
 jvshhnpkg.dogestocks.com
@@ -376061,7 +376112,9 @@ kavanethique.com
 kavarnaq.si
 kavaro.shop
 kavc.org
+kavdani-rulmuko-kervzari.pages.dev
 kavdexo.shop
+kavdoro-dazkari-mavzani.pages.dev
 kavebi.site
 kavehsanatco.com
 kavelabactrim.com
@@ -376090,6 +376143,7 @@ kavluko-dazmari-zavzelo.pages.dev
 kavlumi.shop
 kavluri.shop
 kavmari-velzelo-mavdoro.pages.dev
+kavmari-zermelo-dazvani.pages.dev
 kavooshmega.com
 kavopart.com
 kavorelvane.com
@@ -376108,6 +376162,9 @@ kavuthinziokacpak.co.ke
 kavya.pl
 kavyam172.github.io
 kavyanepal.com
+kavzari-mavluko-zermdoro.pages.dev
+kavzelo-dazmari-ruldoro.pages.dev
+kavzelo-zavdoro-velmuko.pages.dev
 kavzelo.shop
 kavzorelium.shop
 kavzxrrvnkafbpar-dot-millinium.ey.r.appspot.com
@@ -377705,12 +377762,17 @@ kervion.net
 kerviw.casa
 kervkelo-zulmari-cu12.pages.dev
 kervlori-dazkari-rulmuko.pages.dev
+kervlori-ruldani-zavmuko.pages.dev
 kervmari-ruldoro-mavzelo.pages.dev
 kervmari-zavdani-mavluko.pages.dev
+kervmuko-dazlori-velzelo.pages.dev
 kervmuko-dorkelo-zavzari.pages.dev
 kervomali.shop
 kervum.shop
 kervuni.shop
+kervzani-mavdoro-zavmelo.pages.dev
+kervzani-rulmari-dazvuko.pages.dev
+kervzani-zulkari-velmuko.pages.dev
 kervzelo-rulmari-mavdani.pages.dev
 kerwild.com
 keryad.com
@@ -379663,6 +379725,7 @@ kishenent.com
 kishflight.ir
 kishiplastics.com
 kishlaychandan01.github.io
+kishore-07git.github.io
 kishore007raj.github.io
 kishore1803.github.io
 kishorekumarcodingmart.github.io
@@ -382109,6 +382172,7 @@ kolaqugut.qmiliekvy.maxgrowth.ru
 kolarides.link
 kolarski.mom
 kolayfresh.com
+kolbase.click
 kolbeh.com.au
 kolbhc.sbs
 kolchi-dachbo.com
@@ -384846,6 +384910,7 @@ ktrackdata.com
 ktreiztixjbclyoesidzaxuusa-dot-gleowayel400503.uc.r.appspot.com
 ktrk-bmmanager907697.vercel.app
 ktrrbqz.top
+ktrxmg.com
 kts-online.net
 ktsazuisa.co.vu
 ktshoppinggo.shop
@@ -385642,6 +385707,7 @@ kucuiondfsfslogin.webflow.io
 kucuirenlogin.webflow.io
 kucuisenlogin.webflow.io
 kucuni-llgini.webflow.io
+kucuoimlogxn.gitbook.io
 kucuoinlgiun.webflow.io
 kucuoinulogin.webflow.io
 kucuuenlugnessw.godaddysites.com
@@ -385797,6 +385863,7 @@ kukanlopn.godaddysites.com
 kukanlpn.godaddysites.com
 kukasinaolet.com
 kukcioinlgen.webflow.io
+kukcion-logiin.gitbook.io
 kukcngyqkgjkrwupzqqdrvjqvy-dot-polished-shore-301017.uk.r.appspot.com
 kukcngyqkgjkrwupzqqdrvjqvy.polished-shore-301017.uk.r.appspot.com
 kukcoin-logi.godaddysites.com
@@ -386241,6 +386308,7 @@ kunefeninkrali.top
 kungfu0.com
 kungfudirect.com
 kungfuparadise.com
+kunhi-leg-j0mv-0uzf3-08122026-aa.pages.dev
 kunhi.icu
 kuninggurih21.skol.my.id
 kunisama.com
@@ -387536,6 +387604,7 @@ kzp.gumohib.yi.org
 kzpenkytofsyojbz-dot-millinium.ey.r.appspot.com
 kzpttwabquyphbrzrdqxiupnhhyrbt.22web.org
 kzqbq7brkk.ga
+kzqmp73nlo-8w2x5vt-6j4d9g-rp16d.pages.dev
 kzqvppw.tokyo
 kzr-claimxx-dnnackagetzx.undianz.my.id
 kzrkuhvnvxeneifk-dot-millinium.ey.r.appspot.com
@@ -392747,6 +392816,7 @@ ledger-eng.com
 ledger-eng.net
 ledger-eng.org
 ledger-enstart.wixstudio.com
+ledger-es-log-in.pages.dev
 ledger-firmware.nupocc.com
 ledger-firmware.poochpower.com
 ledger-fix-setup.vercel.app
@@ -392878,6 +392948,7 @@ ledger-online.alarmtotaal.eu
 ledger-orpin-tan-omega-firgme-rule-324324-psi.vercel.app
 ledger-os-beta.vercel.app
 ledger-portal.pages.dev
+ledger-pro-448.pages.dev
 ledger-pwa-chi.vercel.app
 ledger-ready.com
 ledger-recover-italia.com
@@ -392959,6 +393030,7 @@ ledger-webauht-account.webflow.io
 ledger-win.org
 ledger-wnd.org
 ledger-worldrecovery.com
+ledger-zhw.pages.dev
 ledger.3xploit.dev
 ledger.a-dual.com
 ledger.app-and-web3.shop
@@ -406959,6 +407031,7 @@ lsfkjshsl.com
 lsfn.yolasite.com
 lsfpef.com
 lsfwinona.org
+lsg14fv05-rmktlginv-3902098-llhtrfit.pages.dev
 lsgelectrical.com
 lshcvpiuynscjsmhjddnyfpdsajeaohyfyyx-dot-cedar-code-289917.nn.r.appspot.com
 lshkkxautm.duckdns.org
@@ -407249,6 +407322,7 @@ ltwqbq8.ml
 ltxdgnkzwfvmp.link
 ltxdgnkzwfvmp.wiki
 ltxurmlhhvyftxrhltimnwrnkx-dot-gleow2021ja.ue.r.appspot.com
+lty47-owx-wc9s-u03k1-29-09-2026-hh.pages.dev
 ltyqpqyyqzfyynqn-dot-millinium.ey.r.appspot.com
 ltz7d9384oj7waqxstq.peou.de
 ltzlwniwuqvdvivr-dot-millinium.ey.r.appspot.com
@@ -409896,6 +409970,7 @@ m.77225115.com
 m.7962365.com
 m.8869emc.com
 m.900degreeswoodfirepizza.com
+m.911241.cc
 m.922365.com
 m.9288365.com
 m.9536365.com
@@ -411333,6 +411408,7 @@ m6247015k6e0q.wixsite.com
 m636864y.beget.tech
 m64pq7.0571zkfk.com
 m65ezl.ytyukai.cn
+m67idn7-v261cj2s6-dxqsnucl-519979379.pages.dev
 m6839.github.io
 m69756.hostde26.fornex.host
 m6b46790.s3.us-east-1.amazonaws.com
@@ -424264,16 +424340,22 @@ maviticke.000webhostapp.com
 mavitik.unaux.com
 mavitikdogrula.0fees.us
 maviyapidergisi.com
+mavkari-dazvori-zavlani.pages.dev
 mavkari-velzuko-zermelo.pages.dev
+mavkari-zuldani-rulmelo.pages.dev
 mavkelo-rulvori-dazmari.pages.dev
 mavlanfukiontre.com
 mavleron.online
 mavlimandal.org
+mavlori-kervani-zavzumo.pages.dev
+mavlori-kervzani-zulmero.pages.dev
 mavlori-kormzavi-zulkumo.pages.dev
 mavlori-rulmari-zavkari.pages.dev
 mavlori-zavdoro-kervdani.pages.dev
 mavlori-zermari-dazkelo.pages.dev
+mavluko-dazvani-zermari.pages.dev
 mavluko-rulzani-zermdoro.pages.dev
+mavluko-velzari-ruldoro.pages.dev
 mavodef144.temp.swtest.ru
 mavoexpress.cc
 mavoexpress.com
@@ -436105,6 +436187,7 @@ mfa.mybucketlist.ca
 mfa.safelinksprotection.com
 mfa.secure-owa.com
 mfa.workplace.fit
+mface-book.com.vn
 mfaceb00kelog.000webhostapp.com
 mfacebock.com.vn
 mfacebook-0231704735.calecture.in
@@ -436663,7 +436746,6 @@ mhygv.blogspot.lu
 mhz.syi.temporary.site
 mhzyqrouavelxcbq-dot-millinium.ey.r.appspot.com
 mi-acc.site
-mi-agente-bantrab.vercel.app
 mi-bankia.es-accessoclientes.info
 mi-cardaead.com
 mi-cardd.com
@@ -437058,6 +437140,7 @@ micro360securities.com
 micro365.live
 micro50495045045.firebaseapp.com
 micro50495045045.web.app
+micro561.github.io
 micro67t3tfyt86.weeblysite.com
 micro9.godaddysites.com
 microaccessfull.nw.r.appspot.com
@@ -437764,6 +437847,7 @@ midapps.net.global.prod.fastly.net
 midas-buyy.zzux.com
 midas-realll-free-uc-claim-noww.duckdns.org
 midas-s18.cf
+midas-top.eventzones.de
 midas-topup-free-ucpubg.duckdns.org
 midas-uc-free.zzux.com
 midas.alphagg9.cyou
@@ -440196,6 +440280,7 @@ misty-sun-617e.gstsc2.workers.dev
 misty-sun-d394.cuknulikno.workers.dev
 misty-sunset-0df7.creolacortez4809xm2.workers.dev
 misty-sunset-c2ef.prn8mqt3.workers.dev
+misty-tweak-646487.framer.app
 mistybell.co.uk
 mistycollinsphotographs.com
 mistygrovecraft.info
@@ -440908,6 +440993,7 @@ mksavnders.wixstudio.io
 mkshopping.top
 mksintl.com.pk
 mksjth.wixsite.com
+mkskm-ledger-pro.pages.dev
 mksolutions.com.br
 mkspllxpzghtmugq-dot-millinium.ey.r.appspot.com
 mkstats.net
@@ -441759,6 +441845,7 @@ mmmetatammaskwalle.azurewebsites.net
 mmmetatasmasmk.azurewebsites.net
 mmmgworldd.gq
 mmmikiyas.github.io
+mmmintaka.github.io
 mmmjruur.weebly.com
 mmmm.dd-dns.de
 mmmmmmmmmmmmmmm09.000webhostapp.com
@@ -445588,6 +445675,7 @@ moryq.shop
 morys.wellingtoncreative.ca
 morytortas.com
 morzezagadek.pl
+morzik-dralen-a2f930-thht-r2406yke.pages.dev
 mos3ad.com
 mosacneskosn.org.d.r5.wbsprt.com
 mosaddik-dev.github.io
@@ -446679,6 +446767,7 @@ mrelectrlc.weebly.com
 mrempowerment.ng
 mreportingservices.co.uk
 mrerealestate.com
+mretamsklogeen.gitbook.io
 mretyqw.lovable.app
 mrevilgeniuss.github.io
 mrexcavator.com.dbtechserver.online
@@ -451540,6 +451629,8 @@ my3verify.secure3uk.com
 my420dropbox.com
 my5353.com
 my53rd.ddns.net
+my6qg-twc-uxhc-1bu84-08122026-aa.pages.dev
+my7oh-n9k-8q2t-7f7zm-12122026-aa.pages.dev
 myaaabbbb4.cfd
 myaappleid.com
 myabcchildcare.com
@@ -451973,7 +452064,6 @@ mybtinternet-104595.weeblysite.com
 mybtinternet01.mmm.page
 mybtlogin-100173.weeblysite.com
 mybtlogin-107530.weeblysite.com
-mybtmailweb.weeblysite.com
 mybtmailx.blogspot.ae
 mybtmailx.blogspot.bg
 mybtmailx.blogspot.co.id
@@ -454765,6 +454855,7 @@ mytekapk.com
 mytelegram-18dating-sexxx.netlify.app
 mytelegrileth.pages.dev
 mytelstra-be8761.ingress-daribow.ewp.live
+mytelstra-mywebsitemail.framer.wiki
 mytelstra.blogspot.li
 mytelstraw.temp.swtest.ru
 mytelstrawebmailsmtpwebmailswifts.framer.website
@@ -455529,6 +455620,7 @@ n5b3pbez74n.p22.rt3.io
 n5g8te8xx3avdv2sofik.wearedhaka.com
 n5gez-yqaaa-aaaad-qcvfq-cai.raw.ic0.app
 n5guw5qyp6.s3.ap-northeast-2.amazonaws.com
+n5hhsrj-tw9h4t7r4l5-vlgr0cqikqaa-rfjdvimng.pages.dev
 n5hyn.weblium.site
 n5ks1v.cfd
 n5mi-065z.com
@@ -457816,6 +457908,7 @@ nayanparikh.com
 nayatel-2h7.pages.dev
 nayem783982.github.io
 nayernouri.com
+naylaimuanuaroitroioiii.pages.dev
 nayttopojat.fi
 nayuaw-24.com.pl
 nazamarket.net
@@ -460351,6 +460444,7 @@ netflix-clone-qadpt38kd-pranshu321.vercel.app
 netflix-clone-qk0b7xk4o-anirudhsinghbhadauria.vercel.app
 netflix-clone-qu144p5yp-lumiereproductions.vercel.app
 netflix-clone-qy1gic6le-oessfadi-auima.vercel.app
+netflix-clone-react-1.vercel.app
 netflix-clone-react-5127f.web.app
 netflix-clone-react-9uy6gpwm7-nctrung10.vercel.app
 netflix-clone-react-m5ib.vercel.app
@@ -464078,6 +464172,7 @@ newsfor5you-uk.com.pl
 newsfor5you-uk.info.pl
 newsforce.digital
 newsforcoin.com
+newsformulaarchive.com
 newsfreefire-freeskin.duckdns.org
 newsfromgb343.bar
 newsfromgb343.rest
@@ -465598,6 +465693,7 @@ ngkw6.kbuhdrkgv.es
 ngl-instagram.netlify.app
 ngl-ltd.com
 nglob.top
+nglqyyf-40fghum5rc-fy5s3jb95-30274142.pages.dev
 ngn-tech.net
 ngnpbd.org
 ngnwygxtai.my
@@ -467676,6 +467772,7 @@ nlzit.hjsoaiwrq.net
 nlzs.com.cn
 nm.uccc8000.duckdns.org
 nm0.replit.app
+nm09dn-u00-otggga-scx-z3ywf.pages.dev
 nm10.rolet.com
 nm2a-architecture.com
 nm4e7ld0kdfdsleac4f4th2s.lspower.xyz
@@ -470887,6 +470984,7 @@ novelsfreek.com
 novelty-manufacturing.com
 novelty.szlftjcm.in
 noveltynecklaces.icu
+novem-asset.com
 novem.cc
 november-bonuses.web.app
 november-data64.com
@@ -473436,6 +473534,7 @@ nwsteelheaders.org
 nwstormvaultfiltersreplacementandcleaning.com
 nwsurc.com
 nwsycv.site
+nwte66f-22896188-etgza7t48n-2wrkzii5ita.pages.dev
 nwtqpnwrnvsxnbpuijhceacrwe-dot-gleowayel400503.uc.r.appspot.com
 nwtyv.blogspot.bg
 nwtyv.blogspot.fi
@@ -474084,6 +474183,7 @@ o22ss.duckdns.org
 o254134483.top
 o26ya6.webwave.dev
 o2809876.bring-your-own-malware.com
+o29bt9m-612354449-9h41gncxc-ywoo8yp7a0.pages.dev
 o2account24.vercel.app
 o2acct.weebly.com
 o2alerts-billing-payment.com
@@ -474942,6 +475042,7 @@ obtainable-alive-knot.glitch.me
 obtainable-toothsome-alpaca.glitch.me
 obtainmanta.pages.dev
 obten-la-insignia-verificada-aqui.vercel.app
+obtenelbeneficio.activodiciembre.click
 obtenyourpaylbc.000webhostapp.com
 obtionalpaylbc.000webhostapp.com
 obtruphilo.store
@@ -492366,6 +492467,7 @@ owa.itupdates.support
 owa.kz
 owa.libreparajugar.juegos
 owa.list-serve.com
+owa.login.microsoft-login-flow-connects.eu.cc
 owa.lusarai.ch
 owa.malwarequarantine.com
 owa.ncpro.de
@@ -493457,6 +493559,7 @@ p5p5p5p7r.cloud
 p5pf1d.mediacdn.pl
 p5t55h.webwave.dev
 p5va3n.hair
+p5we993-7lmvgyu-ysauqfpqe-ghofvhqut.pages.dev
 p5wr8kn.hair
 p5wt9zr.skin
 p5x1b8.lat
@@ -499870,6 +499973,7 @@ paypal-issues.cf
 paypal-it.life
 paypal-japan.antimoney-laundering.org
 paypal-konto-sicherheitsdienst.com.de
+paypal-konto.wasmer.app
 paypal-kr.com
 paypal-kundencenter.com
 paypal-kundenidentifikation.com
@@ -503603,6 +503707,7 @@ pemeersatumalay.duckdns.org
 pemeesaanan-lpgtabung-gas-agenn-ressmidelivery.wixzey.com
 pemeliharaan.akun.dana.freeappid.store
 pemenang-2019.blogspot.com
+pemenangundianshopee89.blogspot.com
 pemepk.com
 pemerasatubangsa-vid18.duckdns.org
 pemerrsatubangsaa18.duckdns.org
@@ -513416,6 +513521,7 @@ pockchain.net
 pockedamenhhe.info
 pockelune.com
 pocket-beagle.com
+pocket-ledger-54t.pages.dev
 pocket.connect-wallet.workers.dev
 pocket.hai-sai.com
 pocketcard.dzyshh.com
@@ -536396,6 +536502,7 @@ qarmexo.shop
 qarnelshirex.net
 qarnet.shop
 qarnudi.shop
+qarnxdanhw-spaq1ol-auunlci-u83xljv.pages.dev
 qartier.ro
 qartpdl.com
 qartypiks.autos
@@ -536823,6 +536930,7 @@ qdz.xng.mybluehost.me
 qdzcftwuidqeyhay-dot-millinium.ey.r.appspot.com
 qe-academy.com
 qeadiuneraose.pro
+qeak1m14-52328819-76142206-03474634ggg.pages.dev
 qeaklab.com
 qeaqiaqd.leky.fastsize.ru
 qearncaprec.pages.dev
@@ -536849,6 +536957,7 @@ qeiaa.ynewb.es
 qeiw-e0b65.web.app
 qejkiofby.pibwae.fastsize.ru
 qejrhdvogn.ddns.net
+qelbravundralis-xelmorplazenthium-zunqexvath-nexdral.pages.dev
 qeldavi.shop
 qelmavi.shop
 qelmavorex.shop
@@ -546666,6 +546775,10 @@ reconfirm-post-page.ml
 reconfirm.capturedphotography.com.au
 reconfirm.co.vu
 reconfirm.datings-auth.workers.dev
+reconfirmation-hesper-f04c.s2485116.workers.dev
+reconfirmation-iolite-9908.s2485116.workers.dev
+reconfirmation-lazuli-f768.s2485116.workers.dev
+reconfirmation-leonis-8132.s2485116.workers.dev
 reconfirmationaccesscustomers.com
 reconfirmed.club
 reconfirmidentitypage2021.co.vu
@@ -548812,6 +548925,7 @@ registromanualdesistemas-co.ga
 registromodelo-com.filesusr.com
 registromp.sslblindado.com
 registronia.click
+registropersonalbcp.site
 registroquedatencasabn.com
 registrosacrpg.com
 registrosdesolicitudbcp.site
@@ -551210,6 +551324,7 @@ reprocopy.hu
 reproduced-finland-andy-kinda.trycloudflare.com
 reproduces.usa.cc
 reproducible-goal.000webhostapp.com
+reproduction-proportion-0dfb.s2485176.workers.dev
 reproductorhd.com
 reproes.000webhostapp.com
 reprog-mr-prive.bolt.host
@@ -551381,6 +551496,7 @@ request-review-copyrights-issue.vercel.app
 request-review-fb.pages.dev
 request-review-team.pages.dev
 request-review-update.replit.app
+request-review2026.bolt.host
 request-reviews-defend.ubpages.com
 request-send-us.vercel.app
 request-solv-copyrights-issue.vercel.app
@@ -552117,7 +552233,6 @@ respiteathome.com
 respitools.com
 respiunita.store
 resplendent-figolla-4ad8de.netlify.app
-resplendent-souffle-d9c72f.netlify.app
 respond.respond-request-sellers-v5b6.com
 respond.revinterns.co.uk
 responda-segurobrasil.shop
@@ -558002,6 +558117,7 @@ roblox.com.do
 roblox.com.ee
 roblox.com.et
 roblox.com.ge
+roblox.com.gr
 roblox.com.in
 roblox.com.kg
 roblox.com.kz
@@ -558027,6 +558143,7 @@ roblox.gs
 roblox.ly
 roblox.mk
 roblox.mq
+roblox.mw
 roblox.so
 roblox.ss
 roblox.sytes.net
@@ -562152,6 +562269,7 @@ rukuhnyaland.xyz
 rukven.shop
 rukvjppq.aero.tt
 ruld.ru
+ruldani-kavkari-velzuko.pages.dev
 ruldani-kervmari-zavzelo.pages.dev
 ruldani-velzuko-kervmari.pages.dev
 ruldoro-kavdani-zavmuko.pages.dev
@@ -562301,16 +562419,22 @@ rulinstore.com
 rulkelo-bavdoro-rennelo.pages.dev
 rull-priz.xyz
 rullstolsrugby.nu
+rulmari-zavdoro-kavzelo.pages.dev
 rulmari-zavkari-kervzelo.pages.dev
 rulmari-zavzelo-kervdani.pages.dev
+rulmari-zermuko-kavdani.pages.dev
 rulmek.shop
 rulmelo-kervdari-zavzuko.pages.dev
 rulmelo-zavzani-kervmari.pages.dev
 rulmero-dazkumo-velzelo-dks.pages.dev
+rulmero-dazkumo-velzelo.pages.dev
 rulmero-dazkumo-zorkelo.pages.dev
 rulmero-velkari-dazdoro.pages.dev
+rulmuko-kavzari-zermelo-5vr.pages.dev
+rulmuko-kervzari-dazmelo.pages.dev
 rulmuko-mavdoro-zuldani.pages.dev
 rulmuko-velzari-kavdani.pages.dev
+rulmuko-zermari-kervdani.pages.dev
 rulmuko-zuldoro-kervkari.pages.dev
 ruloengin.com
 rulomatik.hu
@@ -562322,6 +562446,7 @@ rulteyumla.temp.swtest.ru
 rultoxzlu.top
 rulvani-velkumo-zavmero-3e8.pages.dev
 rulvuko-kavdelo-zermari.pages.dev
+rulvuko-kavmero-zermari.pages.dev
 rulvuko-kervani-mavdari.pages.dev
 rulwjetaqstsdlxh-dot-millinium.ey.r.appspot.com
 rulz.apakahiniii.de
@@ -563941,6 +564066,7 @@ s2g6z9t.pics
 s2mchannel.com
 s2p.at
 s2pe7ed9y.rj.r.appspot.com
+s2rkzh-snjk-uort3-jsd0c-it3n1.pages.dev
 s2rly6.kacsa-peru.com
 s2serp.com
 s2tzu6j.ytyukai.cn
@@ -566166,6 +566292,7 @@ sakgyimnnm.duckdns.org
 sakgz7pn.apps.lair.io
 sakha.ru
 sakhanorddiamond.ru
+sakhisingh3245-lab.github.io
 sakhisizwe.org
 sakibboris.github.io
 sakil-ju-cse-28.github.io
@@ -567021,6 +567148,7 @@ samuelisrael.net
 samueljackson.shop
 samuelkhan.net
 samuelkoski.top
+samuell334.github.io
 samuelledesma.com
 samuellsousa.github.io
 samuelorsmith.us
@@ -570170,6 +570298,7 @@ sbcglobal-login.us
 sbcglobal-net-b1d023.webflow.io
 sbcglobal-signing-verify-9f513d.webflow.io
 sbcglobal-signing-verifying.webflow.io
+sbcglobal-singing-verify-38ce55.webflow.io
 sbcglobal-update-106981.weeblysite.com
 sbcglobal.guidetoknives.com
 sbcglobal11111.weeblysite.com
@@ -579705,6 +579834,7 @@ site-1755703055307.t3.storage.dev
 site-1755704705614.t3.storage.dev
 site-18y3uhaa5.godaddysites.com
 site-1enk6s1fm.godaddysites.com
+site-1g6ebp94i.godaddysites.com
 site-1hyna9m46.godaddysites.com
 site-1kiwluoq0.godaddysites.com
 site-1nvunz4ra.godaddysites.com
@@ -579775,7 +579905,6 @@ site-isakejlow.godaddysites.com
 site-itustcapital-auth.webflow.io
 site-jaze618dz.godaddysites.com
 site-jgpwotv3p.godaddysites.com
-site-keui76ldh.godaddysites.com
 site-kexm7suce.godaddysites.com
 site-kezp294en.godaddysites.com
 site-kf9jsqmk5.godaddysites.com
@@ -583017,6 +583146,7 @@ solicitacaocomresgate.com
 solicitacaoecontratos.com
 solicitacredito.digital
 solicitafacilpersonas.click
+solicitalo.emprendealinstante.click
 solicitarbonoo.netlify.app
 solicitarempleo.net
 soliciteaumento.sh2.hidora.net
@@ -584307,7 +584437,9 @@ sp24ct-muri-biz-varek-zulo.pages.dev
 sp25ct7-erlmok-biz-vemri-darsok.pages.dev
 sp280715.sitebeat.crazydomains.com
 sp28ct11-dazvuni-biz-zemrako.pages.dev
+sp28ct11-melzuni-biz-kavdoro.pages.dev
 sp28ct11-ravzaro-biz-kelmiko.pages.dev
+sp28ct5-farvi-biz-zemun-kelti.pages.dev
 sp28ct5-nolvi-biz-zemur-fakti.pages.dev
 sp28ct5-zemak-biz-kelun-vorti.pages.dev
 sp29ct-favik-biz-korun-zemro.pages.dev
@@ -585226,6 +585358,7 @@ spontaneous-manatee-e1e35c.netlify.app
 spontaneous-mermaid-05e205.netlify.app
 spontdepop.cyou
 spontsuper.autos
+spoo.me
 spooeckedchirk.info
 spooky-swap.pro
 spooky.io-swap.net
@@ -595345,6 +595478,7 @@ sysauthyt.verietascorp.company
 syscan-id.com
 syscomltd.co.uk
 syscongroup.co
+sysdesk.org
 sysdo.ga
 sysenchuan.com
 sysgroup.com.bd
@@ -605484,6 +605618,7 @@ tmym.zfjod.ru
 tmz-gossip.com
 tn.vfggbhj.cyou
 tn.vhvpybze.in
+tn1uo3y8-gwkdnb9-ciyiturv-jd9kckys2m.pages.dev
 tn9jps.jpedcty.es
 tnadolny.000webhostapp.com
 tnatis.shop
@@ -606971,6 +607106,7 @@ tr-tr-facebook.com
 tr-usly.shop
 tr-ziraattbank.com
 tr.creativered7.com
+tr.ee
 tr.im
 tr1.yeejus.com
 tr2.yeejus.com
@@ -607019,6 +607155,7 @@ track-apple.com
 track-fan.info
 track-findmy.app
 track-free-espace.com
+track-icloud.info
 track-id2012.firebaseapp.com
 track-id2012.web.app
 track-id2955.firebaseapp.com
@@ -607101,6 +607238,7 @@ tracking.sendrentnow.com
 tracking.sledz-pl.live
 tracking.superhealthbdshop.com
 tracking.swisspost.v6.rocks
+tracking.taxescope.com
 tracking.woodgatecomputers.com
 tracking4web.com
 trackingac.guru
@@ -611256,6 +611394,7 @@ trust-wallet-security-upgrade.ptitcroc.com
 trust-wallet.daservglobal.com
 trust-walletsupportsdesk.vercel.app
 trust-web3.cn
+trust-wllt.pages.dev
 trust.pbphgwbr.in
 trust.twallet.cam
 trust.wallet-verify.sbs
@@ -611807,6 +611946,7 @@ tt-supplier.com
 tt.kjukenhi.in
 tt.reviewshake.com
 tt0k1-b4svr-evm.com
+tt1sk-gbo-j9l7-4u8g7-17-09-2026-hh.pages.dev
 tt2ymsb.godaddysites.com
 tt5556.com
 tt56.ru
@@ -613059,9 +613199,11 @@ u-tronscan.com
 u.cq1815.com
 u.dr-yasernaji.com
 u.ethz.ch
+u.gy
 u.jlxnesex.in
 u.pilot45.com
 u.skimstone.com.au
+u.to
 u.trs.tn
 u0462028.cp.regruhosting.ru
 u0498786.cp.regruhosting.ru
@@ -618902,6 +619044,7 @@ uxm.cfonovy.maxgrowth.ru
 uxms.caq.com.au
 uxms.nosu.yi.org
 uxo.poladtkacc.com
+uxo6o6wa2dzx-d95ji2q4b-q5p8weg-ekgmgepqvs.pages.dev
 uxpnooldhogni.godaddysites.com
 uxrgs.ykyaxaoda.fastsize.ru
 uxtjkhjlfhdgytytufyiguoq-k6turdgfh2gtzytu34ti.teemill.com
@@ -621139,6 +621282,8 @@ velin.network-resource-zone.com
 velingrad.info
 velira-quantelpro.com
 velitis.com.br
+velkari-kavdelo-zermuko.pages.dev
+velkari-kervzelo-zulmari.pages.dev
 velkari-zavluko-kavmari.pages.dev
 velkatrzniholm.com
 velkora.click
@@ -621452,6 +621597,8 @@ velyth-haven.pages.dev
 velzani-mavkari-zavluko.pages.dev
 velzani-zulvori-kervelo.pages.dev
 velzantix.com
+velzari-kavdelo-zermari.pages.dev
+velzelo-dorkari-rulmari.pages.dev
 velzomerinexapp.com
 velzuko-mavkari-ruldelo.pages.dev
 velzuko-mavzani-zavlori.pages.dev
@@ -621902,6 +622049,7 @@ verifica-ai.pro
 verifica-app-isp.com
 verifica-bybit.com
 verifica-it.shop
+verifica.portalnegociosonline.lat
 verificabancasella.it
 verificacao.7gamesbr.link
 verificacaobb.net
@@ -621977,6 +622125,7 @@ verification-mobile.icu
 verification-neededsecure.net
 verification-online-app-id.com
 verification-page-tick.com
+verification-portal-center.vercel.app
 verification-protection-center.vercel.app
 verification-review-center.vercel.app
 verification-roundcube.web.app
@@ -623271,6 +623420,7 @@ viamonastero.be
 viapo.it
 viaroma2026.com
 viasaudenaturais.com.br
+viasegura.emprendeconexito.click
 viasharepoint.000webhostapp.com
 viasimples.com.br
 viasolicitud.click
@@ -627301,7 +627451,6 @@ virtual-office.in
 virtual-on.biz
 virtual-person.cf
 virtual-personas-linea.iceiy.com
-virtual-phi.vercel.app
 virtual-race.pages.dev
 virtual.co.id
 virtual.labdigbdbqapb.com
@@ -628212,6 +628361,8 @@ vmi2634625.contaboserver.net
 vmi2772999.contaboserver.net
 vmi2902344.contaboserver.net
 vmi3382936.contaboserver.net
+vmi3578033.contaboserver.net
+vmi3863786.contaboserver.net
 vmichelle321.wixsite.com
 vminc2.qwestoffice.net
 vminuo.com
@@ -629437,6 +629588,7 @@ vulgasmuss.cyou
 vulgatffesrelaters.info
 vulkrad.shop
 vulnbrain.com
+vulnerability-ledger.com
 vulnerable-aquamarine-efx3c7ew-dpm9ns82dfck.edgeone.dev
 vulnesciam.click
 vulslk.cn
@@ -629605,6 +629757,7 @@ vxtgv.com
 vxtrind-cndqmd.best
 vxtrind1-cndqmd.best
 vxvjdgqislslmyz.usa.cc
+vxw.eko.temporary.site
 vxz1.tap1165mux.vip
 vxz1.tap14924x0.vip
 vy.leszntoco.maxgrowth.ru
@@ -631141,6 +631294,7 @@ wbb.previewship.net
 wbc1.webcindario.com
 wbemryu.pages.dev
 wberfbd.duckdns.org
+wbjnhyk-ay5gsko4-007616190-m5zqoeb6rz.pages.dev
 wblna.com
 wbmall-stat.pages.dev
 wbmh22.top
@@ -633699,6 +633853,7 @@ wexmont-gb.com
 wexmont-uk.online
 wexmont.online
 wexolizioth-it.com
+wexpar-dronik-f140cb-ny1504hh-br2406vri.pages.dev
 wexprotraderopt.net
 wexsav.godaddysites.com
 wexunibupe.com
@@ -635331,6 +635486,7 @@ win365onenote.myportfolio.com
 win3685.vs.speednames.com
 winabndsdontbesacrestoloses19.000webhostapp.com
 winagainstebola.com
+winal.site
 winaliteecuador.com
 winapexcoins.com
 winapplewatch.com
@@ -635401,6 +635557,7 @@ windsormusicfestival.co.uk
 windstable.company
 windstar.websitewelcome.com
 windstonee.com.au
+windstream-email.auths-gateway.net
 windstream3838.weebly.com
 windstreamupgradeservice.pages.dev
 windstreamupgradeservicess.pages.dev
@@ -635484,7 +635641,6 @@ winnings.pbphgwbr.in
 winningsmilesdentists.com.au
 winningsportpick.com
 winningtradesystem.com
-winnnbossaoficialhjdjdtg.blogspot.com
 winnward.com
 winphantom.net
 winplatform.io
@@ -636128,7 +636284,6 @@ wonderworkerdenimlab.com
 wondlan.com
 wondrous-haupia-fb4876.netlify.app
 wondrous-ingredient.000webhostapp.com
-wondrous-panda-013605.netlify.app
 wonenxl.be
 wonfshes.com.ve
 wonghongrui.com
@@ -636297,6 +636452,7 @@ wordpress-216114-solkiw.cloudclusters.net
 wordpress-216241-lmnqikhyaroo.cloudclusters.net
 wordpress-261763-814489.cloudwaysapps.com
 wordpress-293201-901011.cloudwaysapps.com
+wordpress-5rnp.frb.io
 wordpress-ah6wc.wasmer.app
 wordpress-black-oyster-carlossjose71590119.codeanyapp.com
 wordpress-fcsw0gw0o4kw8804c0w0c40k.104.225.129.136.sslip.io
@@ -636333,6 +636489,7 @@ wordstoelate.com
 wordtheme.000webhostapp.com
 wordxreview.myportfolio.com
 worenrefuai.com
+worewin.com
 worexua.pro
 work-form.com
 work-help-ak.cf
@@ -653759,6 +653916,7 @@ www.cazare-sarmizegetusa.ro
 www.cazashim.id
 www.cazlanddesign.com
 www.cazochem.co.za
+www.cb-apple-pay-hackathon-uniswap.vercel.app
 www.cbalsera.com
 www.cbc.org.my
 www.cbcemea.com
@@ -659392,7 +659550,6 @@ www.dhleri.rightmindrightbody.com.au
 www.dhlexpress.live
 www.dhlonlinetracker.000webhostapp.com
 www.dhlonlinetracking-service.000webhostapp.com
-www.dhlreggio.andrewebsite.it
 www.dhlsbr.com
 www.dhlservice.candes.me
 www.dhlservice.cctvsignbuilder.com
@@ -664555,7 +664712,6 @@ www.facebookssl.com
 www.facebooksurveyrewards.com
 www.facebooksystems.org
 www.facebooktasarim.com
-www.facebookteamhelp.blogspot.com
 www.facebooktech.biz
 www.facebooktheatrics.com
 www.facebooktrafficaudit.com
@@ -665892,6 +666048,7 @@ www.fluogas.com
 www.fluri.ml
 www.flutesongmedia.com
 www.flutier-histories.000webhostapp.com
+www.flutterkin.vercel.app
 www.fluvial-majors.000webhostapp.com
 www.fluxmedia.co.zw
 www.fluxweb.com.br
@@ -673095,7 +673252,6 @@ www.iknowmywaymemoir.com
 www.ikoimee.com.ng
 www.ikonprofessionals.com
 www.ikonstudio.hu
-www.ikonuc.com
 www.iktoursperu.com
 www.ikusi-cy.com
 www.il-picchio.eu
@@ -674036,10 +674192,10 @@ www.instafollowers.info
 www.instag1.000webhostapp.com
 www.instagraam-photo.000webhostapp.com
 www.instagrak.000webhostapp.com
+www.instagram-2-0-chibokaxavier.vercel.app
 www.instagram-app.gallery
 www.instagram-computer.com
 www.instagram-interested.info
-www.instagram-login-page-navy.vercel.app
 www.instagram-shop.ru
 www.instagram.amirreza.cc
 www.instagram.bos.ru
@@ -674064,7 +674220,6 @@ www.instagramhelp.center
 www.instagramidol.com
 www.instagraminator.com
 www.instagramliker.com
-www.instagramloginsignup.vercel.app
 www.instagrammableplaces.com
 www.instagrammarketingguide.com
 www.instagrammarketingmasterclass.com
@@ -681120,6 +681275,7 @@ www.magaliconsulting.com.au
 www.magalupromo.gq
 www.magantimuralimohan.org
 www.magasinburberry.eklablog.fr
+www.magav1-self.vercel.app
 www.magazin-fermier.ro
 www.magazine.soccerbeyond.com
 www.magazineautopecas.com.br
@@ -681553,6 +681709,7 @@ www.mangalfounders.com
 www.mangbxintboires.com
 www.mangement-purchaseappleid-investigation.store
 www.mangguo.info
+www.mangiaparole.it
 www.manglammilk.com
 www.mango-romania.com
 www.mango-sale.de
@@ -682914,7 +683071,6 @@ www.menstripgifts.com
 www.mentainnncsowa.000webhostapp.com
 www.mentainnndomainn.000webhostapp.com
 www.mentalistes.com
-www.mentallevel.es
 www.mentaritours.com
 www.mentorinstituteoftechnologies.com
 www.mentormigration.com.au
@@ -685185,7 +685341,6 @@ www.my-kassa.su
 www.my-loyola.com
 www.my-luna.net
 www.my-money.su
-www.my-netflix-clone-sigma.vercel.app
 www.my-netflix.com
 www.my-office.ga
 www.my-pay.tv
@@ -686290,6 +686445,7 @@ www.nblswj.com
 www.nblzdz.com
 www.nbmag.ru
 www.nbmarkserv.xyz
+www.nbogtrt.freehosting.dev
 www.nbpi.edu.np
 www.nbpintl.com
 www.nbscloud.net
@@ -686547,6 +686703,7 @@ www.netflix-brasil.net
 www.netflix-cinema.com
 www.netflix-client.com
 www.netflix-client.info
+www.netflix-clone-react-1.vercel.app
 www.netflix-com-nethelp.com
 www.netflix-consent.com
 www.netflix-cuentas.com
@@ -687682,6 +687839,7 @@ www.nonsfw.com
 www.nonsoloparole.com
 www.nonutshere.com
 www.nooknook.ca
+www.nooma.org.uk
 www.noor-sons.com
 www.nooranisurgical.com
 www.noordlabcenter.com
@@ -691502,7 +691660,6 @@ www.pemblokiranid11.wixsite.com
 www.pemblokiranverifik.wixsite.com
 www.pemblokiranverifik6.wixsite.com
 www.pemclub.com
-www.pemenangshopee324.blogspot.com
 www.pemoeda.co.id
 www.pemulabisnis.com
 www.pen4party.com
@@ -693196,6 +693353,7 @@ www.powerwashingking.net
 www.powerwashtrailerdepot.com
 www.powiatpoznan.pl
 www.powiatzdunskowolski.pl
+www.powr.io
 www.pows-of-japan.net
 www.poyablias.com
 www.poysa.co.za
@@ -693444,6 +693602,7 @@ www.pressurewashknoxville.com
 www.pressurized.ga
 www.prest-sa.com
 www.prestaeasy.it
+www.prestamo-personal-enlineaa.vercel.app
 www.prestige-hair.com
 www.prestige-lakeridge.com
 www.prestige.com.py
@@ -693724,6 +693883,7 @@ www.prodoc.000webhostapp.com
 www.prodomopericias.com.br
 www.prodottiboiron.it
 www.prodrivers.ie
+www.produbancoprestahoy.vercel.app
 www.produccionesdyc.com
 www.produccionypublicidad.com
 www.product-price-list.000webhostapp.com
@@ -696792,6 +696952,7 @@ www.robiul.site.aplus.net
 www.robledoweb.es
 www.roblox.com.am
 www.roblox.com.et
+www.roblox.com.gr
 www.roblox.com.in
 www.roblox.com.ml
 www.roblox.com.mw
@@ -696799,7 +696960,6 @@ www.roblox.com.pt
 www.roblox.com.ss
 www.roblox.et
 www.roblox.ly
-www.roblox.ss
 www.robloxc.com.es
 www.roboarctica.ru
 www.robot-712.getforge.io
@@ -706576,7 +706736,6 @@ www.threedotdesigns.com
 www.threesomepornhub.com
 www.threestonestudio.org
 www.threezebrasdesign.com.au
-www.thrft66.org
 www.thrgfhu.net
 www.thriftiest-sleep.000webhostapp.com
 www.thrillsonwheelsgametruck.com
@@ -708319,6 +708478,7 @@ www.ubplcng.com
 www.ubranis.info
 www.ubs-ch.000webhostapp.com
 www.ubs47.com
+www.ubsbankfront.vercel.app
 www.ubssbank.effectivesolutionsgroup.net
 www.ubssbank.irepnaija.com
 www.ubssbank0pczhrwfpjkt.kbatesllc.com
@@ -709773,6 +709933,7 @@ www.verifaccountlockedapples.com
 www.verifasiakuun012.wixsite.com
 www.verifiaksiprofil.wixsite.com
 www.verific7.wwwmi3-ls6.a2hosted.com
+www.verificacion-2026.vercel.app
 www.verificacionapple.online
 www.verificacionconsultasargentinas.argentinadigitalsecurity.com
 www.verificacionsantander.com
@@ -709791,8 +709952,7 @@ www.verification-appleid-apple.com
 www.verification-cra-interac-deposit.com.beccamartenson.com
 www.verification-mobile.icu
 www.verification-online-app-id.com
-www.verification-protection-center.vercel.app
-www.verification-review-center.vercel.app
+www.verification-registration-center.vercel.app
 www.verification-secure.fairauditors.com
 www.verification-secureaccountapplelocked.com
 www.verification-security-appleid.com
@@ -711682,6 +711842,7 @@ www.webluxo.com.br
 www.webmai1k.weebly.com
 www.webmail-apple.com
 www.webmail-bb.adestramentoseguro.com.br
+www.webmail-orpin.vercel.app
 www.webmail-survey.moonfruit.com
 www.webmail-udc-es.myfreesites.net
 www.webmail.cl
@@ -713181,7 +713342,6 @@ www.www-unlocked-ld-apple.com
 www.www-user802.at.ua
 www.www-user803.at.ua
 www.www-user804.at.ua
-www.www-uspstracking.com
 www.www-verify-ld-apple.com
 www.www-webs-paypal.com
 www.www.696elmp02.blackmesh.com
@@ -713738,6 +713898,7 @@ www.xfinity5849iufho44njkvoci4i434jkn.showandtell-graphics.com
 www.xfinitycom34567890.000webhostapp.com
 www.xfinitycomcastsales.com
 www.xfinityfull3649.000webhostapp.com
+www.xfinitylog.mywire.org
 www.xfinityserviceonlines114.000webhostapp.com
 www.xfinityverify.com
 www.xflex.ru
@@ -716692,6 +716853,7 @@ wy9311.craftum.io
 wyagdon.com
 wyattleamonfoundation.org
 wyattwestmusic.com
+wyaz8-x73-ekfd-k8pu4-06122026-aa.pages.dev
 wybor-produktu.biz
 wybor.shop
 wybordnqjftempoonline.site
@@ -717569,6 +717731,7 @@ xfinityfull3649.000webhostapp.com
 xfinityinboxupdate.wixsite.com
 xfinityinfoltdorgltd.weebly.com
 xfinityjiiiuriur.weebly.com
+xfinitylog.mywire.org
 xfinityloggingin.weebly.com
 xfinitymyaccountupdate.weebly.com
 xfinityonline.vercel.app
@@ -717645,6 +717808,7 @@ xhng.f8drnj.casa
 xhngj-johnernst.ghjigclbopy.es
 xhnuyaycu.pkdmpahoh.fastsize.ru
 xhoib.jnn.lovuq.guidegoods.net
+xhoqiepuw-2ohl9pr4p7-348506151-uzgqcvgfhm.pages.dev
 xhpcx.com
 xhrgrla.cc
 xhrp.goqavat.yi.org
@@ -718869,6 +719033,7 @@ xneyx.com
 xnfgmysh.shop
 xnfohljigwuqvkzlhcvaec-ls44-h26namg.vercel.app
 xnhpelilz.puyloy.maxgrowth.ru
+xnhs8-2ick-qa7-hetsek-tpqz.pages.dev
 xnhs8sdujkss.000webhostapp.com
 xnhsr.top
 xnisksossw.blogspot.com
@@ -720190,6 +720355,7 @@ ydgkdkdj73536.iddiii.biz.id
 ydhbeyt.8iey43y.lol
 ydhdyebeh.w3spaces.com
 ydkj666.com
+ydktr3bpzgo-rvljhlsi-0u9s7b-ydkq66c.pages.dev
 ydktr5a34gp-rvljhmja-0u9s6c-ydkq83c.pages.dev
 ydlij.iigo.fastsize.ru
 ydms.automatedprocesssystems.com
@@ -720658,6 +720824,7 @@ ylog0.wizaweb.com
 ylowmint.com
 ylprst.c1l.us
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev
+ylpxt43bfrn-jmksskr-1u2p3g-ylpkr76c.pages.dev
 ylqaven.vip
 ylqbn.com
 ylqhn.com
@@ -720818,6 +720985,7 @@ yolo-mkt.cl
 yolqavendro.shop
 yolusem-goiglecom.firebaseapp.com
 yolusem-goiglecom.web.app
+yomade-dev.github.io
 yoman168.net
 yomidev.github.io
 yomiuricojp.world
@@ -721717,6 +721885,7 @@ z1r5qp.lat
 z1z3bats.date
 z22289m-f5e9awb2fedwaya8.centralus-01.azurewebsites.net
 z22b.xyz
+z23577532.github.io
 z23p.xyz
 z2b1.com
 z2h6w8.lat
@@ -722440,8 +722609,12 @@ zausloja.com.br
 zavano.vip
 zavaxeu.com
 zavaxeu.lovable.app
+zavdani-mavkari-dazluko.pages.dev
+zavdani-rulmelo-kavkari.pages.dev
 zavdari-kavluko-dorkelo.pages.dev
+zavdori-rulmari-kervzani.pages.dev
 zavdoro-dazkari-mavzelo.pages.dev
+zavdoro-dazlori-kervzani.pages.dev
 zavdoro-kervmari-mavzelo.pages.dev
 zaveine.click
 zaveine.shop
@@ -722451,13 +722624,17 @@ zaviora.shop
 zavironelu.de
 zaviroxel.com
 zavkari-kervmuko-velzelo.pages.dev
+zavkari-mavlori-kavzelo.pages.dev
 zavkari-mavzani-kervzelo.pages.dev
+zavkari-velmuko-ruldoro.pages.dev
+zavkumo-kervdari-zulvani.pages.dev
 zavlani-kervzari-dazmero.pages.dev
 zavlori-kervmuko-dorkelo.pages.dev
 zavluko-mavdoro-velkari.pages.dev
 zavmari-kavdani-mavzelo.pages.dev
 zavmari-velkumo-dazrani.pages.dev
 zavmero-kuzlavi-vemzari.pages.dev
+zavmuko-kervdoro-velzani.pages.dev
 zavod123.icu
 zavod220.icu
 zavod228.icu
@@ -722475,6 +722652,7 @@ zavsehvsera.com
 zavvdex.com
 zavyfitness.com
 zavzani-kavmuko-dorkelo.pages.dev
+zavzelo-dorkari-mavmuko.pages.dev
 zavzelo-rulmuko-kervmari.pages.dev
 zawadzkinikodem.pro
 zawayaai-system.com
@@ -722526,6 +722704,7 @@ zblanoyra.com
 zblokowegopodworkaztyluosiedlaa.top
 zblokowegoprzejsciawkatowicach.pro
 zblokowegowychoduzwindyoczekujac.pro
+zblv75-6gl-zp54-arf-88akk.pages.dev
 zbmimarlik.com
 zboned.com
 zbookz.com
@@ -722536,6 +722715,7 @@ zbyk.drl.pl
 zbyszektwardowski.mom
 zc.tktookshop999.top
 zc11m.csb.app
+zc7187.craftum.io
 zc8bec.top
 zcalskw.com
 zcash-blockbook.twnodes.com
@@ -723251,6 +723431,8 @@ zeritragyre.site
 zerkam.shop
 zerlkdfqw.000webhostapp.com
 zerlo.info
+zermani-velkumo-mavdelo.pages.dev
+zermari-dorkelo-zavvori.pages.dev
 zermari-mavdoro-velkari.pages.dev
 zermari-rulzelo-kervdani.pages.dev
 zermari-velmuko-kervzani.pages.dev
@@ -723264,10 +723446,12 @@ zermuko-dazvani-velkari.pages.dev
 zermuko-kavzelo-mavdari-5n6.pages.dev
 zermuko-mavkari-veldani.pages.dev
 zermuko-ravzari-dorkavi.pages.dev
+zermuko-velkari-mavdani.pages.dev
 zermuko-zavmari-kavlori.pages.dev
 zero-24h.eu
 zero-cool-x0.github.io
 zerodebtspro.com
+zerodev.tools
 zeroequalsinfinity.org
 zerofraction.com
 zerogravity.ro
@@ -724528,6 +724712,7 @@ zorkalip.click
 zorkari-kavmuko-zavdelo.pages.dev
 zorkari-rulmero-mavzelo.pages.dev
 zorkari-zavdelo-mavzuko.pages.dev
+zorkumo-velrani-mavdelo-cu.pages.dev
 zorlenplan.de
 zormavulio.shop
 zorn-meta-dop-biz.pages.dev
@@ -724885,7 +725070,9 @@ zuleyr01.wp-box.com
 zulfemkoariky.xyz
 zulj.eu.cc
 zulkari-mavdoro-rulmero.pages.dev
+zulkari-zavdoro-mavdani.pages.dev
 zulkelo-dazmuko-velzari.pages.dev
+zulkelo-kavkari-velzani.pages.dev
 zulkelo-rulmuko-kervdoro.pages.dev
 zullacapital.digital
 zulmachhome.site

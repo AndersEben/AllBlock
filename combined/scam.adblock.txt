@@ -1,7 +1,7 @@
 ! Title: AllBlock – Scam & Betrug
 ! Description: Fake-Shops, Betrugsseiten, Spam, Redirect-Fallen
-! Last modified: 2026-12-23 18:10 UTC
-! Entries: 888360
+! Last modified: 2026-12-24 10:29 UTC
+! Entries: 888358
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - HaGeZi Fake (Fake-Shops, Scam) (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt)
@@ -76312,7 +76312,6 @@
 ||asics-kuwait.com^
 ||asics-mexico.com.mx^
 ||asics-mx.com^
-||asics-sale.de^
 ||asics-shoes-india.co.in^
 ||asics-slovenskos.com^
 ||asics-sports.shop^
@@ -92525,7 +92524,6 @@
 ||bausper.com^
 ||baustellenbedarfrabatt.com^
 ||baustellenshirts.shop^
-||baustoffe-sales.com^
 ||baustoffekaufen.com^
 ||baustoffestore.com^
 ||baustoffstore.com^
@@ -119001,7 +118999,6 @@
 ||brennerwoodboats.com^
 ||brennholz-anhaenger.de^
 ||brennholz-brennstoff.com^
-||brennholz-emsland.de^
 ||brennholz-forstservice-gilbert.de^
 ||brennholz-friedrich.com^
 ||brennholz-hans.de^
@@ -132993,6 +132990,7 @@
 ||capitalenaturale.com^
 ||capitalexpertfinltd.com^
 ||capitalexpertlive.com^
+||capitalexpressmetatrade.net^
 ||capitalexpresstrade.net^
 ||capitalfcunion.com^
 ||capitalfidelityinvest.com^
@@ -147800,6 +147798,7 @@
 ||clever-allen-7c9e72.netlify.app^
 ||clever-bitcoin.com^
 ||clever-onboard-kol-search.top^
+||clever-power.de^
 ||clever-williams-257dc7.netlify.app^
 ||clever.buffalo.pejrxqol.sandboxcms.com^
 ||clever.turtle.1plivsii.sandboxcms.com^
@@ -220503,6 +220502,7 @@
 ||ewhkqlx.newscash.shop^
 ||ewhsgdfxmdrjuamex.shop^
 ||ewhzjev2.com^
+||ewigerbund.org^
 ||ewijjirwejiw.club^
 ||ewills.access.ly^
 ||ewinfirewallthree.com^
@@ -230133,7 +230133,6 @@
 ||fashionles.top^
 ||fashionlifeshop.com^
 ||fashionlikenoother.com^
-||fashionlink.store^
 ||fashionluxestore.shop^
 ||fashionluxury.us^
 ||fashionluxy.com^
@@ -290342,6 +290341,7 @@
 ||hausterra.zaleartbest.shop^
 ||hausterra.zawageonet.shop^
 ||hausterra.zeseakisell.shop^
+||haustieralles.com^
 ||haustierbedarfshop.com^
 ||haustiererabatt.com^
 ||haustieroutlet.com^
@@ -344471,6 +344471,7 @@
 ||jyvzxoqmfxjsgtfd.work^
 ||jywb0fcwqb.com^
 ||jywkc.com^
+||jywym.com^
 ||jyx.loansprint.club^
 ||jyx13632692731.com^
 ||jyxcxcmzhy.ren^
@@ -367996,7 +367997,6 @@
 ||linkleadgenbdr.org^
 ||linkleague.cn^
 ||linklegacyts.top^
-||linklock.glycdolt.shop^
 ||linkmans.stream^
 ||linkmariannesdtyle.shop^
 ||linkmcltogel3.org^
@@ -386629,7 +386629,6 @@
 ||market.cedarbourne.com^
 ||market.darrowmere.com^
 ||market.digiassettrade.com^
-||market.fieldcrofton.com^
 ||market.galeririva.com^
 ||market.glenleigha.com^
 ||market.livaxxen.org^
@@ -391888,6 +391887,7 @@
 ||medya-amazon.com^
 ||medyadaily.com^
 ||medycznapolska.pl^
+||medymarkt.live^
 ||medyum.com.tr^
 ||medyumatusa.com^
 ||medzguru.store^
@@ -435739,6 +435739,7 @@
 ||norestriction.co.tv^
 ||norestrictions.info^
 ||noreveal.info^
+||norevia-client.io^
 ||norevia.io^
 ||norevique-elyssor.live^
 ||noreviqueelyssor.live^
@@ -453799,7 +453800,6 @@
 ||ortovox.top^
 ||ortovoxeu.shop^
 ||ortovoxeus.shop^
-||ortovoxs.de^
 ||ortovoxsvip.com^
 ||ortovoxvip.shop^
 ||ortovuuioox-eu.shop^
@@ -510765,7 +510765,6 @@
 ||ravemen.shop^
 ||raven.farm^
 ||raven123.ddnsgeek.com^
-||ravenciax.shop^
 ||ravencoin-7dminers.com^
 ||ravencoin.network^
 ||ravencoin.world^
@@ -535615,6 +535614,7 @@
 ||scheerly-snoutz-mcgourg.yolasite.com^
 ||scheerm.com^
 ||scheetnews.me^
+||scheitholz.store^
 ||scheller-lanz-ersatzteile.de^
 ||schellkredit.com^
 ||schellman-google.com^
@@ -545964,6 +545964,7 @@
 ||sgedghrrhgr.blogspot.ca^
 ||sgedghrrhgr.blogspot.com^
 ||sgegedwf.weebly.com^
+||sgelectrics.de^
 ||sgelectrics24.com^
 ||sgeljulyua.duckdns.org^
 ||sgenerateproxydeas.tk^
@@ -547947,7 +547948,6 @@
 ||shineglowing.com^
 ||shinegoogleads.xyz^
 ||shinehaven.shop^
-||shinehomedecor.com^
 ||shineiqx.shop^
 ||shinelampenshop.com^
 ||shineland.shop^
@@ -561013,7 +561013,6 @@
 ||solidified.clawed.info^
 ||solidifyk.com^
 ||solidifymidify.netlify.app^
-||solidinvest.co^
 ||solidinvestlimited.com^
 ||soliditycopytrading.com^
 ||solidiut.com^
@@ -574801,7 +574800,6 @@
 ||store.vanced-official.com^
 ||store.vessisdeutschland.com^
 ||store.vider-pl.pl^
-||store.vider.cc^
 ||store.vip100.cc^
 ||store.virustoal.com^
 ||store.visacentral.com^
@@ -588318,6 +588316,7 @@
 ||suvakin.com^
 ||suvariefeoglumetal.com^
 ||suvdaazorigt.shop^
+||suveneoutlet.com^
 ||suvenish.github.io^
 ||suvfotty.com^
 ||suvhvp6yy.xyz^
@@ -614082,7 +614081,6 @@
 ||th-whtsapp.chat^
 ||th.homeownersolutionpros.com^
 ||th.tkshopp.blog^
-||th0manns0und.shop^
 ||th12rcrtfvygbtftr.z13.web.core.windows.net^
 ||th12srgesgsbrgergwe.z13.web.core.windows.net^
 ||th13hgcyxygxyygfxty.z13.web.core.windows.net^
@@ -637940,6 +637938,7 @@
 ||trustpharm7pills.com^
 ||trustpharmacie.com^
 ||trustpharmacys.com^
+||trustpharmsonline.com^
 ||trustphin.com^
 ||trustpillsonline.com^
 ||trustpilotinfo.com^
@@ -774442,6 +774441,7 @@
 ||www.nip46.com^
 ||www.nip5.com^
 ||www.nip57.com^
+||www.nip6.com^
 ||www.nip7.com^
 ||www.nip8.com^
 ||www.nip9.com^
@@ -870144,7 +870144,6 @@
 ||xxxwfoltlusf.bid^
 ||xxxxapple-supportxxxx.xyz^
 ||xxxxddvdvdv.weebly.com^
-||xxxxlutz.shop^
 ||xxxxpornhub.top^
 ||xxxxx.cz.cc^
 ||xxxxxxxxxxxxxx.54-91-138-59.cprapid.com^
@@ -873470,7 +873469,6 @@
 ||yerzhanizdikov.shop^
 ||yes-crypto.com^
 ||yes-green.info^
-||yes-pharm.com^
 ||yes-pills.com^
 ||yes-ucan.info^
 ||yes.sun.iilg.biz^

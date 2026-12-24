@@ -1,7 +1,7 @@
 # Title: AllBlock – AdGuard Mobile Ads (r-a-y)
 # Description: Werbung – normalisierte Kopie von https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileAds.txt
-# Last modified: 2026-12-23 18:10 UTC
-# Entries: 922
+# Last modified: 2026-12-24 10:29 UTC
+# Entries: 923
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileAds.txt
@@ -140,6 +140,7 @@ ads-m.rustore.ru
 ads-proxy-aka.prod.bo.canal.canalplustech.pro
 ads-resources.waze.com
 ads-router-noneu.truecaller.com
+ads-sams.roocdn.com
 ads-sdk.mattel163.com
 ads-sdk.nianticlabs.com
 ads-segment-profile-noneu.truecaller.com

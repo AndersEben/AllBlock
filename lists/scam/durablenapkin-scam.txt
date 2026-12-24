@@ -1,6 +1,6 @@
 # Title: AllBlock – durablenapkin Scam Blocklist
 # Description: Scam & Betrug – normalisierte Kopie von https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
-# Last modified: 2026-12-23 18:10 UTC
+# Last modified: 2026-12-24 10:29 UTC
 # Entries: 2148
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
@@ -1065,7 +1065,6 @@ store.uschse04.my03.com
 store.vanced-official.com
 store.vessisdeutschland.com
 store.vider-pl.pl
-store.vider.cc
 store.vip100.cc
 store.virustoal.com
 store.visacentral.com
@@ -1784,6 +1783,7 @@ www.nip4.com
 www.nip46.com
 www.nip5.com
 www.nip57.com
+www.nip6.com
 www.nip7.com
 www.nip8.com
 www.nip9.com
