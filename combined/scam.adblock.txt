@@ -1,7 +1,7 @@
 ! Title: AllBlock – Scam & Betrug
 ! Description: Fake-Shops, Betrugsseiten, Spam, Redirect-Fallen
-! Last modified: 2026-12-24 20:44 UTC
-! Entries: 888355
+! Last modified: 2026-12-25 10:41 UTC
+! Entries: 888356
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - HaGeZi Fake (Fake-Shops, Scam) (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt)
@@ -2574,7 +2574,6 @@
 ||1-q.asia^
 ||1-qhelicopter.tk^
 ||1-reorder.com^
-||1-rx-shop.com^
 ||1-sdvd.online^
 ||1-search-engine-marketing.net^
 ||1-taobao.vip^
@@ -43469,7 +43468,6 @@
 ||addingmagic.tk^
 ||addingnewproxy.tk^
 ||addingzero.com^
-||addinno-kauf.de^
 ||addiscord.com^
 ||addisonkhansolicitors.co.uk^
 ||addisonuniversal.com^
@@ -119028,7 +119026,6 @@
 ||brennholzhof-marktzeuln.de^
 ||brennholzkamin.de^
 ||brennholzkaufende.shop^
-||brennholzkontorscharf.de^
 ||brennholzmeister.de^
 ||brennholzmuscheid.com^
 ||brennholzrupp.de^
@@ -220500,7 +220497,6 @@
 ||ewhkqlx.newscash.shop^
 ||ewhsgdfxmdrjuamex.shop^
 ||ewhzjev2.com^
-||ewigerbund.org^
 ||ewijjirwejiw.club^
 ||ewills.access.ly^
 ||ewinfirewallthree.com^
@@ -318459,6 +318455,7 @@
 ||iklimkurutemizleme.com^
 ||iklktec.com^
 ||iklpolkioldmeds.weebly.com^
+||iklrge.com^
 ||iklwers.com^
 ||ikmanvisa.com^
 ||ikmeleuz.ru^
@@ -331972,6 +331969,7 @@
 ||itechyservices.com^
 ||itecom.support^
 ||iteeke.store^
+||iteeus.com^
 ||itei.org.mx^
 ||itelegram.biz.id^
 ||itelegramer.ru^
@@ -369765,7 +369763,6 @@
 ||liviasomkuti.com^
 ||liviatwholesale.com^
 ||livibe-store.com.au^
-||liviele.com^
 ||livincln.com^
 ||living-6proxy.tk^
 ||living-manual.life^
@@ -448904,6 +448901,7 @@
 ||onlybet209.com^
 ||onlybet210.com^
 ||onlybitcoin.fun^
+||onlyblooms.ca^
 ||onlyblue.tk^
 ||onlybomber.tk^
 ||onlyboost.tk^
@@ -530341,6 +530339,7 @@
 ||sageintlusa.shop^
 ||sagejernigan.shop^
 ||sagelegal.tk^
+||sagemaster.io^
 ||sagemoonsb.shop^
 ||sagenat.com^
 ||sagenumber.support^
@@ -533510,6 +533509,7 @@
 ||santogrialrentcarsrl.assanpos.com^
 ||santoni-scarpe.com^
 ||santonishoesw.com^
+||santorinicasa.com^
 ||santoriniugly.duckdns.org^
 ||santosforracinecounty.com^
 ||santosis.zeeblo.com^
@@ -542625,6 +542625,7 @@
 ||sendbitcoin.ru^
 ||sendblaze.com^
 ||sendblocklink.tk^
+||sendblooms.ca^
 ||sendcash.tk^
 ||sendcashmony.blogspot.am^
 ||sendcashmony.blogspot.co.id^
@@ -574540,6 +574541,7 @@
 ||store.icelandclothing.myshopify.com^
 ||store.igloaptopto.net^
 ||store.ikiha.com^
+||store.iklrge.com^
 ||store.india.travisa.com^
 ||store.indianetouristvisacoin.wordpress.com^
 ||store.indiavisa.org^
@@ -574806,7 +574808,6 @@
 ||store.visumbuitenland.nl^
 ||store.vizjer.com.pl^
 ||store.vod-tv.pl^
-||store.vod.film^
 ||store.volcomofficial.com^
 ||store.voucheras.com^
 ||store.w0-eg-d12-de-yd-nka-ne-rklkyazwo0.vercel.app^
@@ -589761,7 +589762,6 @@
 ||swissborg-crypto.com^
 ||swissborg-crypto.fr^
 ||swissborg-wallit-io.webflow.io^
-||swissborg.com-prime.app^
 ||swissborgproex.com^
 ||swissborgtrading.cfd^
 ||swissbsorg-wallet.webflow.io^
@@ -666961,7 +666961,6 @@
 ||vider-pl.pl^
 ||vider-vod.pl^
 ||vider.ai^
-||vider.cc^
 ||vider.com.pl^
 ||vider.info.pl^
 ||videshivyaapaar.vip^
@@ -700313,7 +700312,6 @@
 ||wwlvm.info^
 ||wwmgoogle.com^
 ||wwmicxrmib.duckdns.org^
-||wwmode.de^
 ||wwmqy7.xn--t60b56a^
 ||wwmv30d3t9.icu^
 ||wwmy.majesticbank.sc^
@@ -753946,6 +753944,7 @@
 ||www.iklad.support^
 ||www.iklerty.com^
 ||www.iklimkurutemizleme.com^
+||www.iklrge.com^
 ||www.iklwers.com^
 ||www.ikmeleuz.ru^
 ||www.ikohs.com^
@@ -758134,6 +758133,7 @@
 ||www.itechsupportonline.com^
 ||www.itechsupportuk.com^
 ||www.itecom.support^
+||www.iteeus.com^
 ||www.item9176010-71.cfd^
 ||www.itemailsupport.com^
 ||www.itemsmmo.com^
@@ -777941,6 +777941,7 @@
 ||www.only-date.ct8.pl^
 ||www.only-game4you.blogspot.com^
 ||www.only4you.cc^
+||www.onlyblooms.ca^
 ||www.onlycellphone.com^
 ||www.onlycooltees.com^
 ||www.onlyczat.pl^
@@ -793757,6 +793758,7 @@
 ||www.semplifiko.com^
 ||www.send.woxingjc.com^
 ||www.send.xinlei188.com^
+||www.sendblooms.ca^
 ||www.sender-mail-google.com^
 ||www.sendermailsupportedbusiness.com^
 ||www.senderobrillamas.com^
@@ -815175,7 +815177,6 @@
 ||www.vider-pl.org^
 ||www.vider-pl.pl^
 ||www.vider-vod.pl^
-||www.vider.cc^
 ||www.vider.com.pl^
 ||www.vider.info.pl^
 ||www.vidoaller.tk^

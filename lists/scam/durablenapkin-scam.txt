@@ -1,7 +1,7 @@
 # Title: AllBlock – durablenapkin Scam Blocklist
 # Description: Scam & Betrug – normalisierte Kopie von https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
-# Last modified: 2026-12-24 20:44 UTC
-# Entries: 2148
+# Last modified: 2026-12-25 10:41 UTC
+# Entries: 2153
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
@@ -355,6 +355,7 @@ iaqorwr.com
 icelandclothing.myshopify.com
 igloaptopto.net
 ikiha.com
+iklrge.com
 imagemotorcycles.co.nz
 imlb2c.com
 improtants.space
@@ -393,6 +394,7 @@ infosystemsllc.com
 instant-e-app-for-campaign.github.io
 iphone.quiztionnaire.biz
 italyworldbaseballclassic.com
+iteeus.com
 itseasy.com
 ivisa.com
 j-natural.com
@@ -599,6 +601,7 @@ onlinefilmy.pl
 onlinekino.pl
 onlinevisa.com
 onlinewideo.pl
+onlyblooms.ca
 onlyfanstake.pro
 onrunningshop.com
 ontario-energy.com
@@ -677,6 +680,7 @@ security-meta.pages.app.br
 sedark.com
 selamatpinjam.space
 sellfox.com
+sendblooms.ca
 serengetidiscount.com
 seriale.co
 serialefilmy.pl
@@ -862,6 +866,7 @@ store.i.fundatingquest.fun
 store.icelandclothing.myshopify.com
 store.igloaptopto.net
 store.ikiha.com
+store.iklrge.com
 store.india.travisa.com
 store.indianetouristvisacoin.wordpress.com
 store.indiavisa.org
@@ -963,6 +968,7 @@ store.padsims.com
 store.pages.tempisite.com
 store.penguinnow.com
 store.perlatoshoe.com
+store.pharaohstore.com
 store.phirussacmush.net
 store.pinjamanrupiah.xyz
 store.piratedrive.com
@@ -1074,7 +1080,6 @@ store.visatoindia.org
 store.visumbuitenland.nl
 store.vizjer.com.pl
 store.vod-tv.pl
-store.vod.film
 store.volcomofficial.com
 store.voucheras.com
 store.w0-eg-d12-de-yd-nka-ne-rklkyazwo0.vercel.app
@@ -1211,7 +1216,6 @@ venezuelabaseballjerseys.com
 verfun.com
 vessisdeutschland.com
 vider-pl.pl
-vider.cc
 vider.com.pl
 vider.info.pl
 vindhuisdieren.com
@@ -1230,7 +1234,6 @@ visumbuitenland.nl
 vizjer-pl.pl
 vizjer.com.pl
 vod-tv.pl
-vod.film
 vodfix.pl
 vodlist.com
 volcomofficial.com
@@ -1583,6 +1586,7 @@ www.iagadvanced.com
 www.icelandclothing.myshopify.com
 www.igloaptopto.net
 www.ikiha.com
+www.iklrge.com
 www.imagemotorcycles.co.nz
 www.imlb2c.com
 www.improtants.space
@@ -1618,6 +1622,7 @@ www.infosystemsllc.com
 www.instant-e-app-for-campaign.github.io
 www.iphone.quiztionnaire.biz
 www.italyworldbaseballclassic.com
+www.iteeus.com
 www.itseasy.com
 www.ivisa.com
 www.j-natural.com
@@ -1812,6 +1817,7 @@ www.onlinefilmy.pl
 www.onlinekino.pl
 www.onlinevisa.com
 www.onlinewideo.pl
+www.onlyblooms.ca
 www.onlyfanstake.pro
 www.onrunningshop.com
 www.ontario-energy.com
@@ -1888,6 +1894,7 @@ www.security-meta.pages.app.br
 www.sedark.com
 www.selamatpinjam.space
 www.sellfox.com
+www.sendblooms.ca
 www.serengetidiscount.com
 www.seriale.co
 www.serialefilmy.pl
@@ -2032,7 +2039,6 @@ www.venezuelabaseballjerseys.com
 www.verfun.com
 www.vessisdeutschland.com
 www.vider-pl.pl
-www.vider.cc
 www.vider.com.pl
 www.vider.info.pl
 www.vindhuisdieren.com
@@ -2051,7 +2057,6 @@ www.visumbuitenland.nl
 www.vizjer-pl.pl
 www.vizjer.com.pl
 www.vod-tv.pl
-www.vod.film
 www.vodfix.pl
 www.vodlist.com
 www.volcomofficial.com
