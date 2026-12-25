@@ -1,7 +1,7 @@
 ! Title: AllBlock – Tracking & Telemetrie
 ! Description: Tracker, Analytics, Session-Replay, Geräte-/Betriebssystem-Telemetrie
-! Last modified: 2026-12-25 10:41 UTC
-! Entries: 379774
+! Last modified: 2026-12-25 20:38 UTC
+! Entries: 379813
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - EasyPrivacy (Firebog) (https://v.firebog.net/hosts/Easyprivacy.txt)
@@ -22128,6 +22128,7 @@
 ||analytics.foriio.com^
 ||analytics.forkful.app^
 ||analytics.formaciondigital.education^
+||analytics.formassembly.com^
 ||analytics.formfunfunction.com^
 ||analytics.forms.app^
 ||analytics.formstack.com^
@@ -33491,6 +33492,7 @@
 ||api.darlansousa.com^
 ||api.dashboxdogestor.com.br^
 ||api.dasports.com.br^
+||api.data.pt.mcclatchy.com^
 ||api.datasteam.io^
 ||api.datateam.dev.or.janrain.com^
 ||api.dayrellcompany.com.br^
@@ -39095,6 +39097,7 @@
 ||autonomous-analytics-qffztaoryq-uc.a.run.app^
 ||autonpcasa.duckdns.org^
 ||autoonline-we1sfag0.duckdns.org^
+||autoooze.com^
 ||autoowns.com^
 ||autopaps.duckdns.org^
 ||autopep.duckdns.org^
@@ -62581,6 +62584,7 @@
 ||collect.cloudsponge.com^
 ||collect.commerce.godaddy.com^
 ||collect.cottona.com^
+||collect.daangn.com^
 ||collect.data.diva-e.com^
 ||collect.ddiu.io^
 ||collect.declan.nl^
@@ -81015,6 +81019,7 @@
 ||d13082025.deltaconsertodegeladeiras.com.br^
 ||d137xjgotpkrvc.cloudfront.net^
 ||d1404a2026h1554.rmn.log.br^
+||d142xaskhyz56v.cloudfront.net^
 ||d14bl0.duckdns.org^
 ||d14pdm1b7fi5kh.cloudfront.net^
 ||d15082025.jweletricas.com.br^
@@ -104171,6 +104176,7 @@
 ||exio.duckdns.org^
 ||existency.duckdns.org^
 ||existholistic.com^
+||existingwell.com^
 ||exit-x.net^
 ||exitachieve.myre.io^
 ||exitblocked.com^
@@ -104456,6 +104462,7 @@
 ||extranet.eu-east-1.miui-l7-feedback.fvlyh0lisv.elb.xiaomi.com^
 ||extranet.vk.com^
 ||extranetsecurity2.duckdns.org^
+||extrataco.com^
 ||extrawatch.com^
 ||extreme-dm.com^
 ||extreme-ip-lookup.com^
@@ -107024,6 +107031,7 @@
 ||ficoanalyticcloud.com^
 ||ficohsacx.qualtrics.com^
 ||ficthwakqo.duckdns.org^
+||fictioncoop.com^
 ||ficus-home.duckdns.org^
 ||fidalgbf.duckdns.org^
 ||fidapeste2.duckdns.org^
@@ -107459,6 +107467,7 @@
 ||finance.stockwire.de^
 ||financecategories.com^
 ||financefear.com^
+||financegrab.com^
 ||financepunch.com^
 ||finances-wf.duckdns.org^
 ||financialeducation-info.uchicago.edu^
@@ -108603,6 +108612,7 @@
 ||flyntz.duckdns.org^
 ||flypesca.duckdns.org^
 ||flyqypuvqg.duckdns.org^
+||flyrighttees.com^
 ||flyrlo.duckdns.org^
 ||flyscoot.au1.qualtrics.com^
 ||flysohigh.duckdns.org^
@@ -108830,6 +108840,7 @@
 ||focus.exampleconfig.com^
 ||focus77.duckdns.org^
 ||focused-jennings.c0eos.duckdns.org^
+||focusedrider.com^
 ||focusfeatures.iad1.qualtrics.com^
 ||focusfitwear.com^
 ||focusmatic.com^
@@ -109272,6 +109283,7 @@
 ||fortesribot.duckdns.org^
 ||forthea.com^
 ||forthplanet.duckdns.org^
+||forthsocial.com^
 ||fortinet.tt.omtrdc.net^
 ||fortinetdoc.polldaddy.com^
 ||fortis.hb.omtrdc.net^
@@ -110750,6 +110762,7 @@
 ||friendlyautomate.co^
 ||friendlycrayon.com^
 ||friendlyfold.com^
+||friendlylook.com^
 ||friends.hyll.com^
 ||friendshipfortress.duckdns.org^
 ||friendsinsites.com^
@@ -110800,6 +110813,7 @@
 ||friozjmtmi.duckdns.org^
 ||fris-h.duckdns.org^
 ||friseurwagonha.duckdns.org^
+||friskyfever.com^
 ||fristi2.duckdns.org^
 ||fritob.duckdns.org^
 ||fritsvds.duckdns.org^
@@ -111416,6 +111430,7 @@
 ||fulljpnmovie.duckdns.org^
 ||fullmoon14.duckdns.org^
 ||fulloffat.duckdns.org^
+||fullpeek.com^
 ||fullres.com^
 ||fullres.net^
 ||fullrestore.net^
@@ -111461,7 +111476,9 @@
 ||functions.getbeamer.com^
 ||fundaciongruposocial.tt.omtrdc.net^
 ||fundamentaliq.eu.qualtrics.com^
+||fundguidebook.com^
 ||fundraising.centuryresources.com^
+||fundsrevealed.com^
 ||funenpark.duckdns.org^
 ||funestserver.duckdns.org^
 ||fung1970.duckdns.org^
@@ -111499,6 +111516,7 @@
 ||funny100.duckdns.org^
 ||funny20004001.duckdns.org^
 ||funnyairplane.com^
+||funnyhobby.com^
 ||funnyjellyfin.duckdns.org^
 ||funnymonke.duckdns.org^
 ||funoverbored.com^
@@ -113075,6 +113093,7 @@
 ||garridotv.duckdns.org^
 ||gartehomeha.duckdns.org^
 ||gartenhuesli.duckdns.org^
+||garterbox.com^
 ||garth.duckdns.org^
 ||garth.townhall.com^
 ||garthmoore2014.polldaddy.com^
@@ -118999,6 +119018,7 @@
 ||globaleloqua.americanexpress.com^
 ||globalfluency.co1.qualtrics.com^
 ||globalfocus.qualtrics.com^
+||globalgloss.com^
 ||globalgridsystems.com^
 ||globalinvestmentgooglewebdnsaddress.duckdns.org^
 ||globalknowledge.az.qualtrics.com^
@@ -171640,6 +171660,8 @@
 ||log.seekda.com^
 ||log.seemsleg.it^
 ||log.shangyexinzhi.com^
+||log.shortbread.analytics.console.aws.a2z.com^
+||log.shortbread.console.api.aws^
 ||log.shuidichou.com^
 ||log.sina.cn^
 ||log.smoney.vn^
@@ -173085,6 +173107,7 @@
 ||ls-info-lgsmartad-com.aws-prd.net^
 ||ls.ad.lgsmartad.com^
 ||ls.chatid.com^
+||ls.dycdn.net^
 ||ls.lpd.duckdns.org^
 ||ls.nextlgsdp.com^
 ||ls.popotech.duckdns.org^
@@ -181107,6 +181130,7 @@
 ||manpowergrouphr.qualtrics.com^
 ||manrm.greencompassglobal.com^
 ||manroca.duckdns.org^
+||mansempire.com^
 ||mansfieldhome.duckdns.org^
 ||mansilla.duckdns.org^
 ||mansion.copohass.duckdns.org^
@@ -220024,6 +220048,7 @@
 ||nextdocs.com^
 ||nextdocsonline.com^
 ||nextfay.duckdns.org^
+||nextfemale.com^
 ||nextgb.duckdns.org^
 ||nextgen.duckdns.org^
 ||nextgencounter.com^
@@ -246793,6 +246818,7 @@
 ||posgrados-unisabana-edu-co-1207474081.p04.elqsandbox.com^
 ||posgrados.unisabana.edu.co^
 ||poshandpink.crazycalvin.duckdns.org^
+||poshtubs.com^
 ||posicloudnew.duckdns.org^
 ||positiva.limpacrm.com.br^
 ||positiveadv.com^
@@ -247954,6 +247980,7 @@
 ||privnote.harrowmykel.duckdns.org^
 ||privoxy.cavilesphoto.duckdns.org^
 ||privymktg.com^
+||privyrecords.com^
 ||prixsia.com.brit.id.ui.directs.detmer.duckdns.org^
 ||prize.zoocha.duckdns.org^
 ||prizegift.duckdns.org^
@@ -255808,6 +255835,7 @@
 ||redeemer1983.duckdns.org^
 ||redeemerpca.duckdns.org^
 ||redeemerth.duckdns.org^
+||redefinethe.net^
 ||redelegate.duckdns.org^
 ||redem-budle-gratis2021.duckdns.org^
 ||redem-hadiah-geratis5.duckdns.org^
@@ -259442,6 +259470,7 @@
 ||rotohome.duckdns.org^
 ||rotome.duckdns.org^
 ||rotor.iad1.qualtrics.com^
+||rotproof.com^
 ||rottenapple.duckdns.org^
 ||rottenray.com^
 ||rottenronnie.duckdns.org^
@@ -265803,6 +265832,7 @@
 ||screechingstocking.com^
 ||screechingstove.com^
 ||screeder.duckdns.org^
+||screenandhire.com^
 ||screenengine.qualtrics.com^
 ||screenlock.360.cn^
 ||screenphotos.com^
@@ -277652,6 +277682,7 @@
 ||showmyip.gr^
 ||showmyipaddress.com^
 ||showmyipaddress.eu^
+||showntour.com^
 ||showplex.duckdns.org^
 ||showpublicip.com^
 ||showroom.flhcoltd.duckdns.org^
@@ -287678,6 +287709,7 @@
 ||snaccngcqu.duckdns.org^
 ||snack.foodboom.ua^
 ||snackbarhennie.duckdns.org^
+||snackmittens.com^
 ||snacksalive.com^
 ||snacktoken.com^
 ||snackvagen33.duckdns.org^
@@ -290083,6 +290115,7 @@
 ||spickelmier.duckdns.org^
 ||spicydojo.duckdns.org^
 ||spicyframes.com^
+||spicyprints.com^
 ||spicyramenhomeassistant.duckdns.org^
 ||spider.af^
 ||spider.capricciocolumbus.org^
@@ -316160,6 +316193,7 @@
 ||summerhome.duckdns.org^
 ||summeroa.duckdns.org^
 ||summerobject.com^
+||summerroofer.com^
 ||summersha.duckdns.org^
 ||summit.edm.globalsources.com^
 ||summitbusinessmedia.112.2o7.net^
@@ -324322,6 +324356,7 @@
 ||themegoats.com^
 ||themellons.duckdns.org^
 ||themepicker.com^
+||themerun.com^
 ||themidnight.duckdns.org^
 ||themillerha.duckdns.org^
 ||themis.devinitiv.de^
@@ -327318,6 +327353,8 @@
 ||tools.pingdom.com^
 ||tools.ricoh.co.uk^
 ||tools.ricoh.de^
+||tools.shortbread.analytics.console.aws.a2z.com^
+||tools.shortbread.panorama.console.api.aws^
 ||tools.soft.360.cn^
 ||tools.wo-capital.de^
 ||tools.xcar.com.cn^
@@ -345578,6 +345615,7 @@
 ||voicevegetable.com^
 ||voicewinds.com^
 ||voidanalytics.com^
+||voidcolor.com^
 ||voidengine.duckdns.org^
 ||voidgoo.com^
 ||voidkahn.duckdns.org^
@@ -359915,6 +359953,7 @@
 ||workforceanalytics.iad1.qualtrics.com^
 ||workforcetrends.advancedtech.com^
 ||workhorsefunds.com^
+||workingeagle.com^
 ||workinghard.duckdns.org^
 ||workiva.qualtrics.com^
 ||worklogin2019.duckdns.org^
