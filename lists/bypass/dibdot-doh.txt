@@ -1,7 +1,7 @@
 # Title: AllBlock – dibdot DoH Domains
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/dibdot/DoH-IP-blocklists/master/doh-domains.txt
-# Last modified: 2026-12-26 10:07 UTC
-# Entries: 1383
+# Last modified: 2026-12-26 19:28 UTC
+# Entries: 1382
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/dibdot/DoH-IP-blocklists/master/doh-domains.txt
@@ -796,7 +796,6 @@ doh.max.net.id
 doh.mmmalia.com
 doh.mullvad.net
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.northeu.pi-dns.com
 doh.ntu.ssooss.win

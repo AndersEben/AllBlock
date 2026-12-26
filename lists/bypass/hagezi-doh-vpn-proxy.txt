@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi DoH/VPN/TOR/Proxy Bypass
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt
-# Last modified: 2026-12-26 10:07 UTC
-# Entries: 15401
+# Last modified: 2026-12-26 19:28 UTC
+# Entries: 15397
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt
@@ -4033,7 +4033,6 @@ dehb.ru
 delgombe.be
 deli-canzone.com
 demon.azurewebsites.net
-demonzero.space
 demy.name
 den9ve73l4rwc.cloudfront.net
 dendrolatry.karrozzin.cloud-ip.cc
@@ -8187,7 +8186,6 @@ igenuinelyneed.help
 ight.vercel.app
 ignify.co.uk
 iguoniejichang.com
-ihaveadream.bostoncareercounselor.com
 ihcloud.cc
 ihctw.synology.me
 iictwid.com
@@ -11190,7 +11188,6 @@ privado.io
 privado.live
 privado.wtf
 privadovpn.com
-privadovpn.lol
 privana.ru
 private-personal.duckdns.org
 privatebard.com
@@ -12014,7 +12011,6 @@ s16-us2.startpage.com
 s17-us2.startpage.com
 s18sef67.com
 s2.d3mik.ru
-s2.eniqx.online
 s2wd5kbq.com
 s3-oregon-1.s3-us-west-2.amazonaws.com
 s4-us2.startpage.com
@@ -14384,6 +14380,7 @@ vpnzaychik.ru
 vpnzebra.com
 vpnzo-application.com
 vpork.com
+vpr.lol
 vprskun.com
 vps-11cf82ff.vps.ovh.ca
 vps-1a.rokian.net
@@ -15160,7 +15157,6 @@ yovbak.com
 yowhatsthe.date
 yowus.html-5.me
 yoyovpn.org
-yozoragames.mills-family.us
 ypork.com
 yrikse.com
 yrk70rea.com
