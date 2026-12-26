@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Native Tracker – Amazon
 # Description: Tracking & Telemetrie – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.amazon.txt
-# Last modified: 2026-12-25 20:38 UTC
-# Entries: 375
+# Last modified: 2026-12-26 10:07 UTC
+# Entries: 374
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.amazon.txt
@@ -144,7 +144,6 @@ assoc-amazon.jp
 assoc-msdk-cn.amazon-adsystem.com
 assoc-msdk-eu.amazon-adsystem.com
 assoc-msdk-us.amazon-adsystem.com
-at-beta.amazon-adsystem.com
 at-gamma-us-east.amazon-adsystem.com
 at-us-east.amazon-adsystem.com
 atfe.amazon-adsystem.com

@@ -1,7 +1,7 @@
 # Title: AllBlock – durablenapkin Scam Blocklist
 # Description: Scam & Betrug – normalisierte Kopie von https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
-# Last modified: 2026-12-25 20:38 UTC
-# Entries: 2153
+# Last modified: 2026-12-26 10:07 UTC
+# Entries: 2155
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
@@ -760,7 +760,6 @@ store.bajeczki.org.pl
 store.baltic-pipe-finansowy.blogspot.com
 store.baltic79.wordpress.com
 store.balticpipe.wordpress.com
-store.beautyt.shop
 store.benecharm.com
 store.benxi.info
 store.best-torrents.com
@@ -883,7 +882,6 @@ store.klasykavod.pl
 store.kmspicoofficial.com
 store.leonoremanry.sa.com
 store.lesliespracklen.sa.com
-store.letteringift.com
 store.levelupstore.xyz
 store.litcomplex.com
 store.load.365analytics.xyz
@@ -1071,6 +1069,7 @@ store.uschse04.my03.com
 store.vanced-official.com
 store.vessisdeutschland.com
 store.vider-pl.pl
+store.vider.cc
 store.vip100.cc
 store.virustoal.com
 store.visacentral.com
@@ -1086,6 +1085,7 @@ store.w0-eg-d12-de-yd-nka-ne-rklkyazwo0.vercel.app
 store.watchmark.shop
 store.wp3.xyz
 store.wpad.ru
+store.wpclick.cc
 store.ww25.utilify.me
 store.xcartpro.com
 store.xvid.social-previews.top
@@ -1216,6 +1216,7 @@ venezuelabaseballjerseys.com
 verfun.com
 vessisdeutschland.com
 vider-pl.pl
+vider.cc
 vider.com.pl
 vider.info.pl
 vindhuisdieren.com
@@ -1258,6 +1259,7 @@ wpad.casa
 wpad.ru
 wpad.top
 wpad.xyz
+wpclick.cc
 ww25.utilify.me
 www.1stfinancefirm.wixsite.com
 www.1stireland.com
@@ -1320,7 +1322,6 @@ www.baltic-pipe-finansowy.blogspot.com
 www.baltic79.wordpress.com
 www.balticpipe.wordpress.com
 www.beautysolution24.com
-www.beautyt.shop
 www.beeaar.com
 www.beecrave.com
 www.benecharm.com
@@ -1659,7 +1660,6 @@ www.lemstore.com
 www.leonoremanry.sa.com
 www.lericettedifrancy74.com
 www.lesliespracklen.sa.com
-www.letteringift.com
 www.levath.com
 www.levelbash.com
 www.levelupstore.xyz
@@ -2039,6 +2039,7 @@ www.venezuelabaseballjerseys.com
 www.verfun.com
 www.vessisdeutschland.com
 www.vider-pl.pl
+www.vider.cc
 www.vider.com.pl
 www.vider.info.pl
 www.vindhuisdieren.com
@@ -2078,6 +2079,7 @@ www.woadoodles.com
 www.wp3.xyz
 www.wpad.casa
 www.wpad.ru
+www.wpclick.cc
 www.ww25.utilify.me
 www.x2em.com
 www.xcartpro.com

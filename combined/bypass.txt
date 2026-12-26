@@ -1,7 +1,7 @@
 # Title: AllBlock – DoH / VPN / Proxy-Bypass
 # Description: Verhindert das Umgehen des DNS-Filters über DoH-Resolver, VPNs, Proxies
-# Last modified: 2026-12-25 20:38 UTC
-# Entries: 15839
+# Last modified: 2026-12-26 10:07 UTC
+# Entries: 15816
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - HaGeZi DoH/VPN/TOR/Proxy Bypass (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt)
@@ -1730,7 +1730,6 @@ ams02.dnscry.pt
 ams03.dnscry.pt
 ams1.startpage.com
 ams2.startpage.com
-amvpn.help
 amysecure.com
 amytele.co
 amytelecom.info
@@ -1825,19 +1824,14 @@ aoxjiasu.com
 aoxjsq666.com
 aoxlink.com
 aoxlink.info
-aoxlink.io
 aoxlink.net
 aoxlite.s3.ap-east-1.amazonaws.com
 aoxnetwork.com
-aoxnetwork.net
 aoxnetwork.org
 aoxquest.com
 aoxsave.cc
-aoxshare.net
 aoxspeed.cc
 aoxspeed.net
-aoxtech.cc
-aoxvnet.com
 aoxvpn.co
 aoxvpn.com
 aoxvpn.io
@@ -1881,7 +1875,6 @@ apne1.dns.terumi.club
 apolloskeep.com
 aportvpn.com
 app-kuailian.cn
-app-letsvpn.com
 app.vincenzodimaro.it
 app.vincenzodimaro.it.cdn.cloudflare.net
 app.wwwwwwgitlab.zaydstillhasbraindamage.duckdns.org
@@ -3340,7 +3333,6 @@ cookingvpn.xyz
 cookshowroom.org
 cool-proxy.net
 coolblackboard.pages.dev
-coolervpn.help
 coolpro.bloguinsports.com
 cooluniverse-galaxy.zone.id
 coproxy.io
@@ -5732,7 +5724,6 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
-doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -7149,15 +7140,12 @@ friend.bedro.cloud
 friendlysum.com
 frigginpacketyo.global.ssl.fastly.net
 frigginpaketyo.global.ssl.fastly.net
-frittledb.bostoncareercounselor.com
-frittledsocool.bostoncareercounselor.com
 frkn.frkn.cloud
 frog.dns.qwer.pw
 frog.szvy.win
 froggies.kozow.com
 frogiee1stoolbox.eu.org
 frogieeisback-edu.zone.id
-frogierecatontop.shop
 frogies.global.ssl.fastly.net
 frogiesarcade.com
 frogiesarcade.dev
@@ -7347,6 +7335,7 @@ getboost.app
 getclashn.org
 getcloak.com
 getdatafrom.top
+getdealsteal.com
 getdnsapi.net
 getexpress-vpn.company
 getflclash.org
@@ -7660,7 +7649,6 @@ guruvpn.com
 gust-browser.vercel.app
 gustamadh.dynv6.net
 gusvpn.help
-gva01.dnscry.pt
 gvcbwwq.com
 gvirabi.com
 gvkyvroi.cc
@@ -8978,7 +8966,6 @@ kaidenhelpzu.info.north-kazakhstan.su.cdn.cloudflare.net
 kaiser.int.eu.org
 kaiwu.xyz
 kaixincloud.top
-kaka3yd.cactostel.site
 kakaduvpn.blog
 kakawka05.duckdns.org
 kakocloud.pro
@@ -9515,7 +9502,6 @@ learnbiologyquiz.win
 learnbla.org
 learnbridge.institute
 learning.about.college.paulkelly.org
-learningaboutjob.bostoncareercounselor.com
 learningmath.pages.dev
 learnjapanfilms.cc
 learnrisepro.com
@@ -9601,7 +9587,6 @@ libertasvpn.org
 libertyvpn.app
 libertyvpn.net
 libertyvpn.org
-library.bostoncareercounselor.com
 libredns.gr
 librevpn.org
 liebaojiasu.net
@@ -10476,7 +10461,6 @@ nebulo.surge.sh
 nectar39.quest
 neibu.911s5.net
 nekobox.tools
-nekoray.help
 nekoray.org
 nelsonleung.org
 nemuinemui-nemui.easterndns.com
@@ -11346,8 +11330,6 @@ planet-config.com
 planet-free-vpn.net
 planet-vpn-free.net
 planet-vpn-free.ru
-planet-vpn-rus.com
-planet-vpn-rus.net
 planet-vpn.net
 planet-vpnfree.net
 planetconfig.com
@@ -11440,7 +11422,6 @@ popteeeeee-cfcfgcgfchfchfcnnnhgcy.swanndvr.net
 pork.beer
 pork.icu
 pork.immo
-porkssr.com
 portal.app.dontdrinkthekoolaid.duckdns.org
 portal.dont-let-securly-block-this.duckdns.org
 portbj.xyz
@@ -12967,6 +12948,7 @@ speedvpn.homes
 speedycdn.fun
 speedycdn.space
 speedycdn.xyz
+speedyth.com
 spells.myaddr.dev
 spicevpn.com
 spide.network
@@ -13142,7 +13124,6 @@ studioai.freeddns.org
 studioexpresstt.com
 study.englishpapers.online
 study.wiki-edu.xyz.cdn.cloudflare.net
-studystuff.bostoncareercounselor.com
 studysurf.com
 stufy.englishpapers.online
 stun.su
@@ -13348,7 +13329,6 @@ tasknivol.com
 taxif.us
 tb2hgc4485.execute-api.us-east-1.amazonaws.com
 tbjr6.com
-tbs01.dnscry.pt
 tbunet.com
 tcp-reset-club.net
 tcpghe.tcp64.de
@@ -13619,7 +13599,6 @@ tor.cloudflare-dns.com
 tor.eff.org
 tor.r0cket.net
 tor.vasi.li
-tor2web.fi
 tor2web.io
 tor2web.it
 tor2web.ru
@@ -14920,7 +14899,6 @@ wdycenter.com
 wdyserver.com
 we-make.org
 weaang.co
-wealthify.fr
 weariron.com
 wearproxy.com
 weather-doc.com
@@ -14986,7 +14964,6 @@ welovemath123.duckdns.org
 welovescience123.duckdns.org
 weontoplmsbauchi.online
 weproxy.me
-werevpn.help
 westmgreen.com
 wevpn.com
 wevz3b.xyz
