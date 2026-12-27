@@ -1,7 +1,7 @@
 ! Title: AllBlock – DoH / VPN / Proxy-Bypass
 ! Description: Verhindert das Umgehen des DNS-Filters über DoH-Resolver, VPNs, Proxies
-! Last modified: 2026-12-26 19:28 UTC
-! Entries: 15812
+! Last modified: 2026-12-27 10:23 UTC
+! Entries: 15810
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - HaGeZi DoH/VPN/TOR/Proxy Bypass (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt)
@@ -1840,7 +1840,6 @@
 ||aoxvpnapp.com^
 ||apache-iv.com^
 ||apamerican.govt.hu^
-||apexofficial.accesscam.org^
 ||api-e413248b-endpoint.com^
 ||api-flowercloud.com^
 ||api-gogles.com^
@@ -1927,7 +1926,6 @@
 ||area9.uk^
 ||areas.fun^
 ||arenaproxy.xyz^
-||areyousure.bostoncareercounselor.com^
 ||argovpn.com^
 ||argus1.jcconnell.com^
 ||ariadnevpn.xyz^
@@ -2249,7 +2247,6 @@
 ||bebro.loan^
 ||bebrochka.loan^
 ||beechrowinteriordesign.com^
-||beenvpn.help^
 ||beepassvpn.com^
 ||beepessupn.com^
 ||beepong.net^
@@ -2726,7 +2723,6 @@
 ||brightbanyan.academy^
 ||brightdata-app-production-app-bucket.s3.us-east-1.amazonaws.com^
 ||brightdata.com^
-||brightfuture.bostoncareercounselor.com^
 ||brightvpn.com^
 ||brightvpn.pro^
 ||bringover.net^
@@ -3421,6 +3417,7 @@
 ||ctyrqg.com^
 ||cube.neubsi.at^
 ||cubixpvp.net^
+||cuckepiso.de^
 ||cudahysdschoolwork.pages.dev^
 ||cudfhbej.com^
 ||cuisine.run^
@@ -4049,7 +4046,6 @@
 ||dd.hlm.ovh^
 ||dd34.ru^
 ||dd44ru5ogao8vagvww.ru^
-||ddahmed.hi.bostoncareercounselor.com^
 ||ddd.999369.xyz^
 ||ddd.loukky.com^
 ||dddd.loan^
@@ -5354,7 +5350,6 @@
 ||dns2.anuar.me^
 ||dns2.bortus.io^
 ||dns2.cbio.top^
-||dns2.cybrespace.net^
 ||dns2.digitale-gesellschaft.ch^
 ||dns2.fawz.de^
 ||dns2.feear.se^
@@ -5723,6 +5718,7 @@
 ||doh.xfinity.com^
 ||doh.xorlet.ru^
 ||doh.xyz^
+||doh.yspv.ru^
 ||doh.ywhost.com^
 ||doh.zhongbr.uk^
 ||doh.zknt.org^
@@ -6977,7 +6973,6 @@
 ||fmyvipaff.cc^
 ||fnf.xyz^
 ||fnjjn.cn^
-||fnt01.dnscry.pt^
 ||fo1xgp6o.com^
 ||fobwifi.com^
 ||focuses.cc^
@@ -7305,7 +7300,6 @@
 ||geom.etryislife.bostoncareercounselor.com^
 ||geometry.islife.bostoncareercounselor.com^
 ||geometrycalculatorhelprvhs.college^
-||geometryis.life.bostoncareercounselor.com^
 ||geometryislife.bostoncareercounselor.com^
 ||geonix.com^
 ||geonode.com^
@@ -7325,7 +7319,6 @@
 ||get-x-web-link2.com^
 ||get-xmore-link3s.com^
 ||get-xmore-links8.com^
-||get.bostoncareercounselor.com^
 ||getaccess.world^
 ||getapp.today^
 ||getastr.com^
@@ -8534,6 +8527,7 @@
 ||intercalation.karrozzin.cloud-ip.cc^
 ||interdoge.cfd^
 ||interdoge.cfd.cdn.cloudflare.net^
+||interncloud.info^
 ||internetcloak.com^
 ||internetfilterpayson.duckdns.org^
 ||internetsehat.bebasid.com^
@@ -9610,6 +9604,7 @@
 ||limevpn.com^
 ||limitlessproxy.com^
 ||limpvpn.com^
+||linar.monster^
 ||linbei.net^
 ||lindsay.run^
 ||lindung.pp.ua^
@@ -9841,6 +9836,7 @@
 ||man01.dnscry.pt^
 ||manager.iaubpanel.info^
 ||manchaland.clubskunk.com^
+||mangavpn.com^
 ||mangojiasu.com^
 ||mangom-kangom.info^
 ||mangshe.org^
@@ -10030,7 +10026,6 @@
 ||miku.lat^
 ||miku.lat.cdn.cloudflare.net^
 ||mikumovieispeak.global.ssl.fastly.net^
-||mil01.dnscry.pt^
 ||milanavpn.com^
 ||milanopuma.ir^
 ||milfavpn.online^
@@ -11584,6 +11579,7 @@
 ||proxssl.com^
 ||proxtstar.live^
 ||proxy-123.com^
+||proxy-best.com^
 ||proxy-bypass.com^
 ||proxy-cheap.com^
 ||proxy-creator-shadow-browser-1.duckdns.org^
@@ -12254,6 +12250,7 @@
 ||rocketjiasu.net^
 ||rocketube.online^
 ||rocketvpn.net^
+||rockfordarmy.anallyforced.com^
 ||rockstars.netphoenix.ru^
 ||rockwell.website^
 ||rockwhisper.com^
@@ -12426,7 +12423,6 @@
 ||sarakou.easterndns.com^
 ||sarawut.ddns.net^
 ||sascha-rabold.de^
-||satnet.cv^
 ||satori.top^
 ||saturnvpn.com^
 ||sauloapuntes.com^
@@ -12958,6 +12954,7 @@
 ||spoilers.pages.dev^
 ||spoken.fun^
 ||spolb.xyz^
+||sportp.shop^
 ||sports-vpn.com^
 ||sportsballhub.com^
 ||sportvideo24.ru^
@@ -13376,6 +13373,7 @@
 ||test3.net^
 ||test4.adg.siudzinski.net^
 ||testaghome.meshkov.info^
+||testazad.ir^
 ||testbs.net^
 ||testdomainname.xyz^
 ||testguard.meexx.de^
@@ -13403,6 +13401,7 @@
 ||thanostheoldgrapeguy.lbry.ru^
 ||thatswhattheywantyoutothink.bostoncareercounselor.com^
 ||the-cloak.com^
+||the-social-proxy.com^
 ||the.simplecharity.com^
 ||theadblocksg.duckdns.org^
 ||thebestestproxyever.bid^
@@ -13568,6 +13567,7 @@
 ||tomasvpn.pro^
 ||tommattinglyda.site^
 ||tonvpn.com^
+||toocoolforschool.donhoo.com^
 ||toolara.net^
 ||toolcio.com^
 ||tools.development.sanluix.org^
@@ -13846,7 +13846,6 @@
 ||ukvvbso.cn^
 ||ulta.am^
 ||ultimatepro.us^
-||ultra.bostoncareercounselor.com^
 ||ultrafastproxy.com^
 ||ultrafastvpn.net^
 ||ultramatheducation.raspberryip.com^
@@ -14234,7 +14233,6 @@
 ||vcohcrme.com^
 ||vcsa.goodfox.com.br^
 ||vcsamadethis.lbry.ru^
-||vcsaxinter.bostoncareercounselor.com^
 ||vd.i81.ru^
 ||vdkd6nz8qr.s3.amazonaws.com^
 ||vdoqlrzb.com^

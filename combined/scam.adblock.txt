@@ -1,7 +1,7 @@
 ! Title: AllBlock – Scam & Betrug
 ! Description: Fake-Shops, Betrugsseiten, Spam, Redirect-Fallen
-! Last modified: 2026-12-26 19:28 UTC
-! Entries: 888364
+! Last modified: 2026-12-27 10:23 UTC
+! Entries: 888376
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - HaGeZi Fake (Fake-Shops, Scam) (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt)
@@ -54809,6 +54809,7 @@
 ||alfainvestmentfinance.com^
 ||alfaiomega.appleenespanol.com^
 ||alfakdisin.cyou^
+||alfakherstore.de^
 ||alfaki.stream^
 ||alfaliker.com^
 ||alfandega.remessascorreios.com^
@@ -90414,7 +90415,6 @@
 ||bamboocorp.tk^
 ||bamboocrafts.com.au^
 ||bamboocuts.shop^
-||bamboogohaus.com^
 ||bamboomn.shop^
 ||bamboostock.tk^
 ||bamboosupplies.shop^
@@ -110043,6 +110043,7 @@
 ||bizcashpros.com^
 ||bizcheapjerseys.com^
 ||bizchina-update.com^
+||bizcox.net^
 ||bizcreditpros.com^
 ||bizde-kampanya-bitmez.shop^
 ||bizdevar.net^
@@ -131328,6 +131329,7 @@
 ||campingsshops.com^
 ||campingstoves-shop.com^
 ||campingsuppliesq790.shop^
+||campingsupplybest.com^
 ||campingsurfshop.com^
 ||campingtables-shop.com^
 ||campingtentonsale.com^
@@ -134312,7 +134314,6 @@
 ||carousellxl.com^
 ||carpaltunnelsupport.com^
 ||carparkingmultiplayermodapk.com^
-||carpartlabflow.com^
 ||carpartsdepotfaap.shop^
 ||carpartsshowcase.com^
 ||carpartswholesaleguyana.com^
@@ -136150,6 +136151,7 @@
 ||catafalquaei.pro^
 ||catahoulapuppiesforsale.com^
 ||catalanscoin.cat^
+||catalia.de^
 ||catalinavargas.shop^
 ||catalog-telegram.site^
 ||catalog.dkn-group.ru^
@@ -144154,6 +144156,7 @@
 ||choucmeeckugra.net^
 ||choughstradesl.com^
 ||choupox.cc^
+||chourok.net^
 ||chousebata.host^
 ||choused.stream^
 ||chouyatou.com^
@@ -172937,6 +172940,7 @@
 ||csccostumelna.org^
 ||cscentral-amazon.com^
 ||cschneider01.bitbucket.io^
+||cschwindt24.de^
 ||cscience.info^
 ||cscinvestmentcompany.com^
 ||cscnb.top^
@@ -203959,7 +203963,6 @@
 ||easycomeprxy.tk^
 ||easyconceal.com^
 ||easyconnect.tk^
-||easycontainer-gmbh.de^
 ||easyconvenient.com^
 ||easycookie.tk^
 ||easycopeprox.info^
@@ -213620,7 +213623,6 @@
 ||eradobox.com^
 ||eradotools.com^
 ||eradsport.de^
-||eradstore.de^
 ||erafs.webblex.sa.com^
 ||eragiveaways.weebly.com^
 ||eraimmortals.com^
@@ -218786,7 +218788,6 @@
 ||eu.mineworks.co^
 ||eu.ozco.in^
 ||eu.sparkpostmail1.com^
-||eu.stanlyss1913.com^
 ||eu.zooplusclub.com^
 ||eu1-updateid01.com^
 ||eu1.eosdac.io^
@@ -286114,6 +286115,7 @@
 ||gymsharksk.sk^
 ||gymsharkslovenijaeu.com^
 ||gymsharksouth-africa.co.za^
+||gymsharkstorejapan.net^
 ||gymsharksweden.com^
 ||gymsharktrshop.com^
 ||gymsharkukoutlets.com^
@@ -292732,6 +292734,7 @@
 ||heizoel24-preise.com^
 ||heizoel24.shop^
 ||heizoel24h.de^
+||heizoelblitz.de^
 ||heizoelbp.de^
 ||heizoeldeal.de^
 ||heizoelhanse.com^
@@ -345135,7 +345138,6 @@
 ||kaffeeladen-bistro-erda.de^
 ||kaffeelo.de^
 ||kaffeemaschine-de.com^
-||kaffeemaschinebillig.com^
 ||kaffeerose.de^
 ||kaffeesieb.com^
 ||kaffeesnackbar.com^
@@ -345561,7 +345563,6 @@
 ||kamagralove.trade^
 ||kamagraman.cz^
 ||kamagraobchod.com^
-||kamagraobchod.cz^
 ||kamagraonline.com^
 ||kamagraonline.sk^
 ||kamagraoriginal.to^
@@ -350804,7 +350805,6 @@
 ||kiwi78.appspot.com^
 ||kiwia.co.in^
 ||kiwicddym.top^
-||kiwidrug.com^
 ||kiwiessentials.shop^
 ||kiwifunk.com^
 ||kiwilikes.com^
@@ -353309,6 +353309,7 @@
 ||koule.shop^
 ||kounuiologin.gitbook.io^
 ||kouobiya.bubbleapps.io^
+||koupit-pilulky.com^
 ||koupit-pilulky.cz^
 ||koupitedpilulky.com^
 ||kournikovanna.8m.com^
@@ -359397,6 +359398,7 @@
 ||lanversa.shop^
 ||lanvin-fr.shop^
 ||lanvin-mall.com^
+||lanvin.at^
 ||lanvin.com.mx^
 ||lanvinbudapest.com^
 ||lanvinshoescolombia.com^
@@ -406746,7 +406748,6 @@
 ||mk-crypto.co.uk^
 ||mk-crypto.com^
 ||mk-investment.com^
-||mk-kueche.de^
 ||mk-shopping.com^
 ||mk-southafrica.co.za^
 ||mk-whatsapp.com^
@@ -417291,6 +417292,7 @@
 ||my-portal-trezor-wallet.webflow.io^
 ||my-portfolio-three-nu-59.vercel.app^
 ||my-printer-support.com^
+||my-process.de^
 ||my-profitmethods1.com^
 ||my-profitmethods21.com^
 ||my-profitmethods23.com^
@@ -445108,6 +445110,7 @@
 ||oluciones.shop^
 ||olujeda01.wixstudio.com^
 ||olukai-aloha.com^
+||olukai-france.fr^
 ||olukaischuhe.de^
 ||olukaischuhesale.de^
 ||olukaishoes.co.nz^
@@ -446269,6 +446272,7 @@
 ||on-running-mexico.com.mx^
 ||on-running-nz.com^
 ||on-running-uae.ae^
+||on-runningdeutschland.de^
 ||on-runninggreece.gr^
 ||on-runningpolska.pl^
 ||on-shoes-uae.com^
@@ -450092,6 +450096,7 @@
 ||onyregular.tk^
 ||onytal.store^
 ||onyup.com^
+||onyvatransport.com^
 ||onyx-joyous-ant.glitch.me^
 ||onyx.run^
 ||onyxar-apex.live^
@@ -474250,6 +474255,7 @@
 ||pingaling.info^
 ||pingaming.xyz^
 ||pingenteonline.com^
+||pinggona.de^
 ||pinghoofergolfbags.shop^
 ||pingi.co^
 ||pingmesupport.com^
@@ -476300,7 +476306,6 @@
 ||plainjade.info^
 ||plainlanguageyouth.biz^
 ||plainloans.com^
-||plainmarkco.com^
 ||plainmarket.eu^
 ||plainmarkethome.eu^
 ||plainoakmarket.eu^
@@ -483931,7 +483936,6 @@
 ||prayoga00.blogspot.com^
 ||praytech.ma^
 ||prayvisa.com^
-||prazisemesser.com^
 ||prazisionsteile.com^
 ||prazpost.vip^
 ||prb-progres.com^
@@ -536405,6 +536409,7 @@
 ||schwarzgold-de.live^
 ||schwarzgold.live^
 ||schwarzkopfhr.shop^
+||schwarzmarktwaffenhandler.de^
 ||schwechat-bratislava-taxi.sk^
 ||schwechat-parkovanie.sk^
 ||schwedler-apotheken.de^
@@ -551998,7 +552003,6 @@
 ||silyka.com^
 ||sim-apple.info^
 ||simabating.stream^
-||simabrasil.com.br^
 ||simakbatista.stream^
 ||simarbatiste.stream^
 ||simari.bungokab.go.id^
@@ -555971,6 +555975,7 @@
 ||slotsamigos.com^
 ||slotsbet777.com^
 ||slotsgamesco.com^
+||slotshoppercasino.de^
 ||slotstat.net^
 ||slott31.com^
 ||slotter.agz07ujw.142-93-201-164.cprapid.com^
@@ -559700,6 +559705,7 @@
 ||socalammunition.com^
 ||socaldistrollc.com^
 ||socalhomesteam.com^
+||socallanddeals.com^
 ||socalvalvee.com^
 ||socar.blogspot.ae^
 ||socar.blogspot.gr^
@@ -570967,6 +570973,7 @@
 ||starkstrade.com^
 ||starkultundklassiks.shop^
 ||starkware-malicious-dapp.pages.dev^
+||starkwerkzeug.de^
 ||starkzilveck.live^
 ||starlightbitvox.live^
 ||starlightcredit.us^
@@ -574401,6 +574408,7 @@
 ||store.baltic-pipe-finansowy.blogspot.com^
 ||store.baltic79.wordpress.com^
 ||store.balticpipe.wordpress.com^
+||store.beautyt.shop^
 ||store.benecharm.com^
 ||store.benxi.info^
 ||store.best-torrents.com^
@@ -617106,6 +617114,7 @@
 ||therepublicoftea.com^
 ||thererfour.pw^
 ||thereroger.shop^
+||theresa-klein.de^
 ||theresaanderson.shop^
 ||theresadear.shop^
 ||theresafire.tk^
@@ -617842,7 +617851,6 @@
 ||theundetectable.info^
 ||theundo.xyz^
 ||theunfriend.com^
-||theuniquebargains.com^
 ||theuniteditconsultants.pro^
 ||theuniversaltrust.rw^
 ||theuniversityloan.info^
@@ -628557,6 +628565,7 @@
 ||tomshoesusa.us^
 ||tomshutus.com^
 ||tomsin.shop^
+||tomsjapan.net^
 ||tomsjapanonline.com^
 ||tomsk.mine.nu^
 ||tomsnederlandsale.com^
@@ -630874,7 +630883,6 @@
 ||tousyea.shop^
 ||touta-proxy.tk^
 ||toutbleu.tk^
-||toutetplus.com^
 ||toutlesgenerateurs.com^
 ||toux.tuoxinz.com^
 ||touxzw.ir^
@@ -637801,7 +637809,6 @@
 ||trustedmakeup.com^
 ||trustedmarketfinance.com^
 ||trustedmedicaltools.com^
-||trustedmedstore24.com^
 ||trustednorx.com^
 ||trustedoption.net^
 ||trustedoutletstore.shop^
@@ -662734,6 +662741,7 @@
 ||vdhxddh.com.cn^
 ||vdi94w4z3.xyz^
 ||vdigitalmarketing.vgrandhomes.com^
+||vdiliz.de^
 ||vdimitrovgrade.ru^
 ||vdirection.info^
 ||vdjofhgxzavxn.shop^
@@ -665529,6 +665537,7 @@
 ||vessiaustraliastores.com^
 ||vessibelgium.info^
 ||vessifrench.com^
+||vessijapan.net^
 ||vessinederland.com^
 ||vessiosterreich.com^
 ||vessisdeutschland.com^
@@ -666673,6 +666682,7 @@
 ||vidcloud1.com^
 ||vidcopy.info^
 ||vidcpm.com^
+||vidcq.de^
 ||viddivision.com^
 ||videahu.stream^
 ||videds.pages.dev^
@@ -680580,6 +680590,7 @@
 ||wasserruderangebote.com^
 ||wasserspender-deutschland.de^
 ||wassersportsales.com^
+||wassersportwert.com^
 ||wasserwelpen.de^
 ||wasshooting.tk^
 ||wassittingup.tk^
@@ -685664,7 +685675,6 @@
 ||webtrader.nexttradecapital.com^
 ||webtrader.nuxeros.app^
 ||webtrader.quantiumax.net^
-||webtrader.twelvewhales.com^
 ||webtrader.zlotovest.com^
 ||webtraveler.tk^
 ||webtrek.com.cn^
@@ -696217,6 +696227,7 @@
 ||wolfespayroll-accountingservice.com^
 ||wolfetdpc.com^
 ||wolffashion.de^
+||wolffcommerce.de^
 ||wolffinejewelersaj.shop^
 ||wolfgangcontainers.de^
 ||wolfgangfranke.shop^
@@ -700321,6 +700332,7 @@
 ||wwlvm.info^
 ||wwmgoogle.com^
 ||wwmicxrmib.duckdns.org^
+||wwmode.de^
 ||wwmqy7.xn--t60b56a^
 ||wwmv30d3t9.icu^
 ||wwmy.majesticbank.sc^
@@ -717873,6 +717885,7 @@
 ||www.beautylinestore.com^
 ||www.beautyskintry.com^
 ||www.beautysolution24.com^
+||www.beautyt.shop^
 ||www.beauvilleclothing.com^
 ||www.beaverbrookfarm.com^
 ||www.beaversdirectestates.com^
@@ -815184,7 +815197,6 @@
 ||www.vider-pl.org^
 ||www.vider-pl.pl^
 ||www.vider-vod.pl^
-||www.vider.cc^
 ||www.vider.com.pl^
 ||www.vider.info.pl^
 ||www.vidoaller.tk^

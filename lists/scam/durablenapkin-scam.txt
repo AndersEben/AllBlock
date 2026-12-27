@@ -1,7 +1,7 @@
 # Title: AllBlock – durablenapkin Scam Blocklist
 # Description: Scam & Betrug – normalisierte Kopie von https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
-# Last modified: 2026-12-26 19:28 UTC
-# Entries: 2155
+# Last modified: 2026-12-27 10:23 UTC
+# Entries: 2156
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
@@ -760,6 +760,7 @@ store.bajeczki.org.pl
 store.baltic-pipe-finansowy.blogspot.com
 store.baltic79.wordpress.com
 store.balticpipe.wordpress.com
+store.beautyt.shop
 store.benecharm.com
 store.benxi.info
 store.best-torrents.com
@@ -1322,6 +1323,7 @@ www.baltic-pipe-finansowy.blogspot.com
 www.baltic79.wordpress.com
 www.balticpipe.wordpress.com
 www.beautysolution24.com
+www.beautyt.shop
 www.beeaar.com
 www.beecrave.com
 www.benecharm.com
@@ -2039,7 +2041,6 @@ www.venezuelabaseballjerseys.com
 www.verfun.com
 www.vessisdeutschland.com
 www.vider-pl.pl
-www.vider.cc
 www.vider.com.pl
 www.vider.info.pl
 www.vindhuisdieren.com
