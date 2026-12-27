@@ -1,7 +1,7 @@
 # Title: AllBlock – Tracking & Telemetrie
 # Description: Tracker, Analytics, Session-Replay, Geräte-/Betriebssystem-Telemetrie
-# Last modified: 2026-12-27 10:23 UTC
-# Entries: 379810
+# Last modified: 2026-12-27 19:52 UTC
+# Entries: 379815
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - EasyPrivacy (Firebog) (https://v.firebog.net/hosts/Easyprivacy.txt)
@@ -4428,7 +4428,6 @@
 84123.duckdns.org
 84172-22.chat.api.drift.com
 84172-22.live.api.drift.com
-842359050480299.mateti.net
 842359050480299.wt-eu02.net
 843-async.olark.com
 84417-17.chat.api.drift.com
@@ -13220,6 +13219,7 @@ aentrop.duckdns.org
 aenynludor.duckdns.org
 aeo.co1.qualtrics.com
 aeolian.prelude.duckdns.org
+aeonbankltd.tt.omtrdc.net
 aeotgu.asi-reisen.de
 aeoxi.duckdns.org
 aeoze.sewhungryhippie.com
@@ -44847,6 +44847,7 @@ bizible.com
 bizibly.com
 bizimagalar.duckdns.org
 bizjournals.112.2o7.net
+bizjournals.com.102.112.2o7.net
 bizkwikman.duckdns.org
 bizleads.pl
 bizlink.dinifi.com
@@ -52811,7 +52812,6 @@ cary-ha.duckdns.org
 cas-foundryvtt.duckdns.org
 cas-telemetry.trafficmanager.net
 cas.akneambulanz.at
-cas.as.criteo.com
 cas.bello-mieze.de
 cas.co1.qualtrics.com
 cas.criteo.com
@@ -56718,6 +56718,7 @@ chevereto.lacy.duckdns.org
 cheverto.comicscrip.duckdns.org
 chevli-dinesh.duckdns.org
 chevrolet.marketing
+chevronlubricants.tt.omtrdc.net
 chevsmedia.duckdns.org
 chevy-secure-21.duckdns.org
 chevyteslamate.duckdns.org
@@ -63449,7 +63450,6 @@ compalto.duckdns.org
 company-target.com
 companygamers.duckdns.org
 companyparcel.com
-compare-im.virail.com
 compare-images.busbud.com
 compare-images.holiday-weather.com
 compare-images.hotelplanner.com
@@ -63467,7 +63467,6 @@ compare.easyviajar.com
 compare.flightmapper.net
 compare.flightsfrom.com
 compare.hotelplanner.com
-compare.jetcost.com
 compare.mapcarta.com
 compare.meteoservice.ru
 compare.petitfute.com
@@ -101659,7 +101658,6 @@ et3.eulerian.net
 et31.eulerian.net
 et32.eulerian.net
 et33.eulerian.net
-et34.eulerian.net
 et35.eulerian.net
 et36.eulerian.net
 et37.eulerian.net
@@ -104220,7 +104218,6 @@ exp-api.dormeo.pl
 exp-api.dormeo.sk
 exp-api.my-jewellery.com
 exp-api.rovus.hu
-exp-api.saxo.com
 exp-api.top-shop.ro
 exp-api.topshop.hu
 exp-api.topshop.sk
@@ -120840,6 +120837,7 @@ go.xhamsterlive.com
 go.xplenty.com
 go.yamada-cg.co.jp
 go.you-app.com
+go.yretirement.org
 go.zacksadvantage.com
 go.zackspro.com
 go.zakatpedia.com
@@ -143253,6 +143251,7 @@ in-ftd-248.jp2.vip.prod.criteo.com
 in-ftd-248.nl3.vip.prod.criteo.com
 in-ftd-248.sg1.vip.prod.criteo.com
 in-ftd-248.us5.vip.prod.criteo.com
+in-ftd-258.da1.v4only.vip.prod.criteo.com
 in-ftd-258.da1.vip.prod.criteo.com
 in-ftd-258.fr3.v4only.vip.prod.criteo.com
 in-ftd-258.fr3.vip.prod.criteo.com
@@ -143291,8 +143290,8 @@ in-ftd-282.da1.vip.prod.criteo.com
 in-ftd-282.nl3.vip.prod.criteo.com
 in-ftd-282.sg1.vip.prod.criteo.com
 in-ftd-282.us5.vip.prod.criteo.com
-in-ftd-298.fr3.vip.prod.criteo.com
 in-ftd-298.nl3.vip.prod.criteo.com
+in-ftd-298.sg1.vip.prod.criteo.com
 in-ftd-298.us5.vip.prod.criteo.com
 in-ftd-317.da1.vip.prod.criteo.com
 in-ftd-317.fr3.vip.prod.criteo.com
@@ -143349,6 +143348,7 @@ in-ftd-707.jp2.v4only.vip.prod.criteo.com
 in-ftd-707.jp2.vip.prod.criteo.com
 in-ftd-707.nl3.v4only.vip.prod.criteo.com
 in-ftd-707.nl3.vip.prod.criteo.com
+in-ftd-707.sg1.v4only.vip.prod.criteo.com
 in-ftd-707.sg1.vip.prod.criteo.com
 in-ftd-707.us5.v4only.vip.prod.criteo.com
 in-ftd-707.us5.vip.prod.criteo.com
@@ -144415,6 +144415,7 @@ info.mobmed.com
 info.model-technology.com
 info.moneycontrol.network18online.com
 info.monsooninc.com
+info.moodle.com
 info.morganfranklin.com
 info.mosaicnetworx.com
 info.motion10.nl
@@ -219032,7 +219033,6 @@ news.endesa.preprod.duckdns.org
 news.enelenergy.preprod.duckdns.org
 news.enelgreenpower.preprod.duckdns.org
 news.enelx.preprod.duckdns.org
-news.eoonew.com
 news.equipbaie.com
 news.event.api.drift.com
 news.expoprotection.com
@@ -221138,7 +221138,6 @@ nissaneurope.112.2o7.net
 nissanheliosami.tt.omtrdc.net
 nissanheliosjao.tt.omtrdc.net
 nissanheliosna.tt.omtrdc.net
-nissanheliossa.tt.omtrdc.net
 nissanzd30.duckdns.org
 nissevillan.duckdns.org
 nissimsitbon.duckdns.org
@@ -224720,7 +224719,6 @@ obm10.aosag.net
 obm10.aoscufe.com
 obm100.aoscufe.com
 obm101.aoscufe.com
-obm102.aoscufe.com
 obm103.aoscufe.com
 obm104.aoscufe.com
 obm105.aoscufe.com
@@ -224952,7 +224950,6 @@ obm250.aoscufe.com
 obm250.aospb.com
 obm251.aoscufe.com
 obm251.aospb.com
-obm252.aoscufe.com
 obm252.aospb.com
 obm253.aoscufe.com
 obm253.aospb.com
@@ -225035,6 +225032,7 @@ obm8.aosag.net
 obm8.aoscufe.com
 obm80.aoscufe.com
 obm81.aoscufe.com
+obm82.aoscufe.com
 obm83.aoscufe.com
 obm84.aoscufe.com
 obm85.aoscufe.com
@@ -225249,6 +225247,7 @@ obmmx39.aoscufe.com
 obmmx4.aoscufe.com
 obmmx40.aoscufe.com
 obmmx41.aoscufe.com
+obmmx42.aoscufe.com
 obmmx43.aoscufe.com
 obmmx44.aoscufe.com
 obmmx45.aoscufe.com
@@ -229583,7 +229582,6 @@ onfosi-twfion.n.teradatadmc.com
 onfosi-twfith.cncluster.net
 onfosi-twfith.n.teradatadmc.com
 onfosi-twfitw.cncluster.net
-onfosi-twfitw.n.teradatadmc.com
 onfosi-twfize.cncluster.net
 onfosi-twfize.n.teradatadmc.com
 onfosi-twfoei.cncluster.net
@@ -245528,6 +245526,7 @@ pmgqajmuge.duckdns.org
 pmha.duckdns.org
 pmhfxkmhye.duckdns.org
 pmi.flowplayer.com
+pmi.tt.omtrdc.net
 pmiller.duckdns.org
 pminstitute.iad1.qualtrics.com
 pmipc.eu.qualtrics.com
@@ -247046,15 +247045,20 @@ pp-co01.jp2.as.criteo.net
 pp-co01.nl3.eu.criteo.net
 pp-co01.sg1.as.criteo.net
 pp-co01.us5.us.criteo.net
+pp-co02.da1.us.criteo.net
 pp-co02.fr3.eu.criteo.net
+pp-co02.jp2.as.criteo.net
 pp-co02.nl3.eu.criteo.net
 pp-co02.sg1.as.criteo.net
 pp-co02.us5.us.criteo.net
+pp-re01.jp2.as.criteo.net
 pp-re01.sg1.as.criteo.net
+pp-re02.jp2.as.criteo.net
 pp-re02.sg1.as.criteo.net
 pp-recover-idaccount455166545.duckdns.org
 pp-stats.up.railway.app
 pp-ta01.jp2.as.criteo.net
+pp-ta01.sg1.as.criteo.net
 pp-ta02.jp2.as.criteo.net
 pp-ta02.sg1.as.criteo.net
 pp-za01.da1.us.criteo.net
@@ -256804,7 +256808,6 @@ report113.duckdns.org
 report12.webtrekk.com
 report13.webtrekk.com
 report14.webtrekk.com
-report15.webtrekk.com
 report16.webtrekk.com
 report17.webtrekk.com
 report18.webtrekk.com
@@ -264910,6 +264913,7 @@ saver.duckdns.org
 saver.mychair.shop
 savertraveller.com
 savesecure09.duckdns.org
+savethechildrenfeder.tt.omtrdc.net
 saveus.duckdns.org
 saveyourcart.io
 savics.duckdns.org
@@ -265076,6 +265080,7 @@ sblia16.duckdns.org
 sbliempde.duckdns.org
 sbm.eulerian.net
 sbm01.eulerian.net
+sbm02.eulerian.net
 sbm03.eulerian.net
 sbm04.eulerian.net
 sbmsbm20.duckdns.org

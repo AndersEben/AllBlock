@@ -1,7 +1,7 @@
 ! Title: AllBlock – Piraterie & Torrents
 ! Description: Warez-, Streaming- und Torrent-Seiten
-! Last modified: 2026-12-27 10:23 UTC
-! Entries: 68371
+! Last modified: 2026-12-27 19:52 UTC
+! Entries: 68351
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - HaGeZi Anti-Piracy (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/anti.piracy.txt)
@@ -1854,7 +1854,6 @@
 ||1trance.org^
 ||1tube.org^
 ||1vegamovie.com.in^
-||1vegamovies.asia^
 ||1vegamovies.baby^
 ||1vegamovies.beer^
 ||1vegamovies.buzz^
@@ -6151,7 +6150,6 @@
 ||bollyflix.casino^
 ||bollyflix.cat^
 ||bollyflix.christmas^
-||bollyflix.church^
 ||bollyflix.club^
 ||bollyflix.cool^
 ||bollyflix.courses^
@@ -8394,6 +8392,7 @@
 ||cinego.tv^
 ||cinehd.app^
 ||cinehdplus.biz^
+||cinehdplus.gratis^
 ||cinehdplus.surf^
 ||cinehub24.com^
 ||cinema-lordfilm.buzz^
@@ -9690,7 +9689,6 @@
 ||den-braun-lordfilme.ru^
 ||den-nezavisimosti-lordfilm.top^
 ||den-of-thieves-lordfilm.top^
-||den-pervyy-lordfilm.lol^
 ||den-perwyy-lordfilm.ru^
 ||den-razoblachenia-lordfilm.cfd^
 ||den-razoblachenia-lordfilm.cyou^
@@ -9836,7 +9834,6 @@
 ||deti-lesa-2-lordfilm.cfd^
 ||deti-lesa-film-lordfilm.ru^
 ||deti-lesa-lordfilm.sbs^
-||deti-peremen-lordfilm.lol^
 ||deti-peremen-lordfilm.rest^
 ||deti-peremen-lordfilm.ru^
 ||deti-peremen-lordfilm.top^
@@ -13994,7 +13991,6 @@
 ||filmy-western-klassika-lordfilm.cyou^
 ||filmy-yaponiya-samurai-lordfilm.cyou^
 ||filmy-zakrytaya-komnata-lordfilm.cyou^
-||filmy4kat.site^
 ||filmy4wap.de^
 ||filmybios.com^
 ||filmycab.club^
@@ -15497,7 +15493,6 @@
 ||french-stream.fr^
 ||french-stream.gg^
 ||french-stream.hair^
-||french-stream.homes^
 ||french-stream.icu^
 ||french-stream.ink^
 ||french-stream.io^
@@ -23292,7 +23287,6 @@
 ||landmenn-lordfilm.ru^
 ||landmman-lordfilm.ru^
 ||landyshi-lordfilm.ru^
-||landyshi-lordfilms.ru^
 ||landyshi-takaya-nezhnaya-lyubov-lordfilm.buzz^
 ||landyshi-takaya-nezhnaya-lyubov-lordfilm.rest^
 ||lanel-lordfilm.ru^
@@ -23678,7 +23672,6 @@
 ||les-freres-ainsworth.com^
 ||les-visiteurs-lordfilm.homes^
 ||les-visiteurse-lordfilm.ru^
-||lesa-reki-lordfilm.ru^
 ||lesbians4u.org^
 ||lesen.to^
 ||leshiiy-lordfilm.ru^
@@ -25353,7 +25346,6 @@
 ||lordfilm-ulnor.best^
 ||lordfilm-undor.ru^
 ||lordfilm-v68.top^
-||lordfilm-v76.lat^
 ||lordfilm-van-pis.club^
 ||lordfilm-vanta.best^
 ||lordfilm-varo.click^
@@ -25378,7 +25370,6 @@
 ||lordfilm-vse-serii1.buzz^
 ||lordfilm-vse-serii1.rest^
 ||lordfilm-vse.net^
-||lordfilm-w-a.lat^
 ||lordfilm-wg2.icu^
 ||lordfilm-winter.biz^
 ||lordfilm-wonderr.top^
@@ -25530,6 +25521,7 @@
 ||lordfilm1.show^
 ||lordfilm1.xn--6frz82g^
 ||lordfilm1.you^
+||lordfilm10.cyou^
 ||lordfilm10.digital^
 ||lordfilm10.live^
 ||lordfilm10.monster^
@@ -27240,7 +27232,6 @@
 ||lordfilmc30.lat^
 ||lordfilmc3v9k.icu^
 ||lordfilmc5e.lat^
-||lordfilmc5x.lat^
 ||lordfilmc75.lol^
 ||lordfilmc7b5x.icu^
 ||lordfilmc7f.biz^
@@ -29152,7 +29143,6 @@
 ||lordfilmfolt.lat^
 ||lordfilmforce.blog^
 ||lordfilmforest.blog^
-||lordfilmforgive.top^
 ||lordfilmformat.lat^
 ||lordfilmformatv.cyou^
 ||lordfilmformula.icu^
@@ -30855,7 +30845,6 @@
 ||lordfilmioau.one^
 ||lordfilmiob.lol^
 ||lordfilmiof.lat^
-||lordfilmiokd.lol^
 ||lordfilmion.lat^
 ||lordfilmioo.lol^
 ||lordfilmioofle97.icu^
@@ -31049,7 +31038,6 @@
 ||lordfilmj7b.lol^
 ||lordfilmj7k8l.icu^
 ||lordfilmj8k9m.icu^
-||lordfilmj9z.lol^
 ||lordfilmjaa.biz^
 ||lordfilmjaag.lol^
 ||lordfilmjabl.lol^
@@ -31824,7 +31812,6 @@
 ||lordfilmlatf.lol^
 ||lordfilmlatg.lat^
 ||lordfilmlaughter.lol^
-||lordfilmlaughter.sbs^
 ||lordfilmlavanda.top^
 ||lordfilmlax.lol^
 ||lordfilmlaxa.vu^
@@ -32598,7 +32585,6 @@
 ||lordfilmmvbx.vu^
 ||lordfilmmvcr.lat^
 ||lordfilmmvj.life^
-||lordfilmmvkug.lol^
 ||lordfilmmvl.lol^
 ||lordfilmmvm.icu^
 ||lordfilmmvr.cfd^
@@ -33507,6 +33493,7 @@
 ||lordfilmpao.lat^
 ||lordfilmpaq.lat^
 ||lordfilmparad.cfd^
+||lordfilmparadox.cfd^
 ||lordfilmparallel.lol^
 ||lordfilmparallel.sbs^
 ||lordfilmparcha.icu^
@@ -43509,7 +43496,6 @@
 ||multimovies.co.in^
 ||multimovies.com^
 ||multimovies.com.co^
-||multimovies.courses^
 ||multimovies.cyou^
 ||multimovies.fun^
 ||multimovies.garden^
@@ -44920,7 +44906,6 @@
 ||netmirror.buzz^
 ||netmirror.cam^
 ||netmirror.casa^
-||netmirror.center^
 ||netmirror.ceo^
 ||netmirror.cfd^
 ||netmirror.click^
@@ -45934,7 +45919,6 @@
 ||obu-wann-lordfilm.ru^
 ||obyatiya-nochyu-lordfilme.ru^
 ||obycchnoe-showw-lordfilm.ru^
-||obychnaya-zhenshchina-lordfilme.ru^
 ||obychnoe-shou-lordfilm3.ru^
 ||obychnoe-showw-lordfilm.ru^
 ||obychnoye-show-lordfilm.ru^
@@ -52741,6 +52725,7 @@
 ||skymovieshd.icu^
 ||skymovieshd.land^
 ||skymovieshd.lat^
+||skymovieshd.legal^
 ||skymovieshd.living^
 ||skymovieshd.london^
 ||skymovieshd.love^
@@ -54692,7 +54677,6 @@
 ||sportsurge.site^
 ||sportsurge.skin^
 ||sportsurge.social^
-||sportsurge.studio^
 ||sportsurge.study^
 ||sportsurge.support^
 ||sportsurge.tech^
@@ -59665,7 +59649,6 @@
 ||torrentsbay.com^
 ||torrentsbay.org^
 ||torrentsbay.to^
-||torrentsbox.com^
 ||torrentscale.com^
 ||torrentscan.com^
 ||torrentscan.xyz^
@@ -62193,7 +62176,6 @@
 ||v-glushi-neukrotimyy-lordfilm.cfd^
 ||v-glushii-lordfilm.ru^
 ||v-glyshi-lordfilms.ru^
-||v-gryazi-lordfilm.lol^
 ||v-h-sc-lordfilm.ru^
 ||v-h-si-lordfilm.ru^
 ||v-h-sr-lordfilm.ru^
@@ -62632,7 +62614,6 @@
 ||vegamovies.tr^
 ||vegamovies.tv^
 ||vegamovies.tw^
-||vegamovies.uno^
 ||vegamovies.ventures^
 ||vegamovies.vet^
 ||vegamovies.video^
@@ -62909,7 +62890,6 @@
 ||vegamoviesv.fit^
 ||vegamoviesv.space^
 ||vegamoviesv.xyz^
-||vegamoviesw.com.in^
 ||vegamoviesx.in^
 ||vegamoviesx.online^
 ||vegamoviesx.xyz^
