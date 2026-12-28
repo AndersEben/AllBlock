@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi DoH/VPN/TOR/Proxy Bypass
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt
-# Last modified: 2026-12-27 19:52 UTC
-# Entries: 15392
+# Last modified: 2026-12-28 11:39 UTC
+# Entries: 15384
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt
@@ -3290,6 +3290,7 @@ cors.x2u.in
 corsproxy.io
 cosmo.info.north-kazakhstan.su.cdn.cloudflare.net
 cosmohacker.space
+counttimes.online
 couplesow.com
 coverproxy.com
 covertproxy.com
@@ -5564,7 +5565,6 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
-doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -9625,7 +9625,6 @@ mathhomeworkplus.arpangautam.com.np
 mathhomeworkplus.chickenkiller.com
 mathisawesome.lol
 mathisl.ife.bostoncareercounselor.com
-mathisli.fe.bostoncareercounselor.com
 mathislif.e.bostoncareercounselor.com
 mathislife.bostoncareercounselor.com
 mathisveryfun.theworkpc.com
@@ -11020,8 +11019,6 @@ planetconfig.com
 planetfree-vpn.com
 planetvpn-cdn.xyz
 planetvpn-free.net
-planetvpn-rus.com
-planetvpn-rus.net
 planetvpn.app
 planetvpn.cloud
 planetvpn.club
@@ -11476,7 +11473,6 @@ prvd.shop
 prvd.world
 prxtg.top
 ps1.modr.club
-psecurly-by-void.bostoncareercounselor.com
 psifa.com
 psiphon.ca
 psiphon3.com
@@ -12131,7 +12127,6 @@ schoolwebproxy.com
 schoolwork.broomleigh.org
 schooxy.com
 schulhelfer-mathe-deutsch.de
-scien.ceislife.bostoncareercounselor.com
 scienc.eislife.bostoncareercounselor.com
 science.islife.bostoncareercounselor.com
 science.mathforkids.buzz.cdn.cloudflare.net
@@ -12761,6 +12756,7 @@ studioai.freeddns.org
 studioexpresstt.com
 study.englishpapers.online
 study.wiki-edu.xyz.cdn.cloudflare.net
+studystuff.bostoncareercounselor.com
 studysurf.com
 stufy.englishpapers.online
 stun.su
@@ -13040,7 +13036,6 @@ thakkali.teej.xyz
 thankvpn.com
 thanos.pleumkungz.com
 thanostheoldgrapeguy.lbry.ru
-thatswhattheywantyoutothink.bostoncareercounselor.com
 the-cloak.com
 the-social-proxy.com
 the.simplecharity.com
@@ -13206,7 +13201,6 @@ toliyvpnline.online
 tomasvpn.pro
 tommattinglyda.site
 tonvpn.com
-toocoolforschool.donhoo.com
 toolara.net
 toolcio.com
 tools.development.sanluix.org
@@ -13940,6 +13934,7 @@ vitalik.space
 viuapi.com
 vivaspeer.org
 vivid-bison.com
+vividbloomco.com
 vkrysk.space
 vladpro.ru
 vles.space
@@ -14383,7 +14378,6 @@ vps-11cf82ff.vps.ovh.ca
 vps-1a.rokian.net
 vps-1b.rokian.net
 vps-1f675aa1.vps.ovh.us
-vps-3183c6bd.vps.ovh.ca
 vps-33e5a7f3.vps.ovh.us
 vps-d38e82a1.vps.ovh.us
 vps-ovh.pb2004.pl
@@ -14746,7 +14740,6 @@ www-yy.in6.to
 wwwportal.app.dontdrinkthekoolaid.duckdns.org
 wwwportal.dontdrinkthekoolaid.duckdns.org
 wwww-mmmm-1424.easterndns.com
-wwww.o.bostoncareercounselor.com
 wxxs290.com
 wycloudjs.com
 wyrhub.xyz
@@ -15278,7 +15271,6 @@ zenfario.ru
 zenithgravity.com
 zenkk0cd.info
 zenmate.com
-zenmatevpn.help
 zenovus.space
 zenrows.com
 zenshield.com
