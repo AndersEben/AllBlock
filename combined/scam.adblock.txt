@@ -1,7 +1,7 @@
 ! Title: AllBlock – Scam & Betrug
 ! Description: Fake-Shops, Betrugsseiten, Spam, Redirect-Fallen
-! Last modified: 2026-12-29 00:15 UTC
-! Entries: 888380
+! Last modified: 2026-12-29 11:06 UTC
+! Entries: 888372
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - HaGeZi Fake (Fake-Shops, Scam) (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt)
@@ -82204,7 +82204,6 @@
 ||auraboutique-shop.com^
 ||auracargodelivery.com^
 ||auraceaccessori.it^
-||auradeals.shop^
 ||auradelunadao.com^
 ||auraestheticus.com^
 ||auraeu.com^
@@ -185259,7 +185258,6 @@
 ||depositplaza.com^
 ||depot-official-store.com^
 ||depot-outdoor.com^
-||depot-sale.top^
 ||depotbathlux.com^
 ||depotcenter.tk^
 ||depoter-550e0.firebaseapp.com^
@@ -194877,7 +194875,6 @@
 ||dogyampoodles.net^
 ||dogyoutube.com^
 ||dogzy.de^
-||doh-gov.ph^
 ||doh-site-afdb03.webflow.io^
 ||doh.priltrace.top^
 ||doh1.7-elevende.shop^
@@ -198727,7 +198724,6 @@
 ||drenhug.com^
 ||drenski.de^
 ||drentheonderneemthet.nl^
-||dreodeutschland-de.com^
 ||dreodeutschland.com^
 ||dreopp.dns-dynamic.net^
 ||dreoqu.shop^
@@ -272647,7 +272643,6 @@
 ||goodenough.tk^
 ||goodensolarenergylimited.com^
 ||goodenspecials.shop^
-||goodersatzteileshop.com^
 ||goodestpetstore.com^
 ||goodetr.com^
 ||goodeveningmine.tk^
@@ -331986,7 +331981,6 @@
 ||itechyservices.com^
 ||itecom.support^
 ||iteeke.store^
-||iteeus.com^
 ||itei.org.mx^
 ||itelegram.biz.id^
 ||itelegramer.ru^
@@ -350812,6 +350806,7 @@
 ||kiwi78.appspot.com^
 ||kiwia.co.in^
 ||kiwicddym.top^
+||kiwidrug.com^
 ||kiwiessentials.shop^
 ||kiwifunk.com^
 ||kiwilikes.com^
@@ -447183,7 +447178,6 @@
 ||onewofadozen.tk^
 ||oneworldfreight.com^
 ||onewould-new.tk^
-||onex-trade.com^
 ||onexal.com^
 ||onexchangetrade.co.cc^
 ||onexlogisticsservices.com^
@@ -453157,7 +453151,6 @@
 ||orderproxy.ga^
 ||orderquilt.com^
 ||orderrids482.eu.cc^
-||orderrxstore.com^
 ||orders-map.josera-petfood.com^
 ||orders247support.com^
 ||orderski.com^
@@ -498905,7 +498898,6 @@
 ||prozconisbselogin.gitbook.io^
 ||prozenvora-ai.live^
 ||prozenvora.live^
-||prozess-profi.de^
 ||prozi.info^
 ||prozii.com^
 ||prozoarasinergan.com^
@@ -548636,6 +548628,7 @@
 ||shop-oxfords.com^
 ||shop-pecuni.at^
 ||shop-pharmacie-france.com^
+||shop-pharmacie-france.net^
 ||shop-pierce.com^
 ||shop-plbags.com^
 ||shop-pulse.de^
@@ -574750,6 +574743,7 @@
 ||store.store25848025.company.site^
 ||store.storesp.com^
 ||store.streamvod.pl^
+||store.strefa-filmu.pl^
 ||store.suitablepartner.life^
 ||store.summersale.co^
 ||store.supercutestuff.com^
@@ -603802,6 +603796,7 @@
 ||techsupportcatlady.online^
 ||techsupportcenter.org^
 ||techsupportcenters.com^
+||techsupportchat.de^
 ||techsupportcomputersolutions.online^
 ||techsupportconnect.com^
 ||techsupportconsulting.com^
@@ -633338,7 +633333,6 @@
 ||transformgem.tk^
 ||transformice2013hack.com^
 ||transfox.tk^
-||transfsermarkt.de^
 ||transgender-nextdoor.com^
 ||transgloballeaders.com^
 ||transgloballineexpress.com^
@@ -637782,6 +637776,7 @@
 ||trusted-log.pages.dev^
 ||trusted-mewing-page.glitch.me^
 ||trusted-monitor.com^
+||trusted-online-generic.com^
 ||trusted-paysbtc.com^
 ||trusted-proxy.tk^
 ||trusted-specials.org^
@@ -692544,7 +692539,6 @@
 ||wikapi.info^
 ||wikeb.com^
 ||wikebygb.shop^
-||wikfinal.shop^
 ||wiki-bitcoin.ru^
 ||wiki-linkedin.com^
 ||wiki.147474.com^
@@ -733513,7 +733507,6 @@
 ||www.daum-login.net^
 ||www.daunenjackewiemoncler.co^
 ||www.dauphinvalorif-ai.com^
-||www.dautee.com^
 ||www.davades.com^
 ||www.davaykudacer.com^
 ||www.davayudacha.com^
@@ -758158,7 +758151,6 @@
 ||www.itechsupportonline.com^
 ||www.itechsupportuk.com^
 ||www.itecom.support^
-||www.iteeus.com^
 ||www.item9176010-71.cfd^
 ||www.itemailsupport.com^
 ||www.itemsmmo.com^

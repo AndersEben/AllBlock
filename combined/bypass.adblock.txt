@@ -1,7 +1,7 @@
 ! Title: AllBlock – DoH / VPN / Proxy-Bypass
 ! Description: Verhindert das Umgehen des DNS-Filters über DoH-Resolver, VPNs, Proxies
-! Last modified: 2026-12-29 00:15 UTC
-! Entries: 15792
+! Last modified: 2026-12-29 11:06 UTC
+! Entries: 15791
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - HaGeZi DoH/VPN/TOR/Proxy Bypass (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt)
@@ -168,6 +168,7 @@
 ||123proxy.biz^
 ||123proxy.me^
 ||123sumo.net^
+||123torr.com^
 ||123xhj.com^
 ||1243523605.rsc.cdn77.org^
 ||1257389168.rsc.cdn77.org^
@@ -2685,6 +2686,7 @@
 ||boowuu.com^
 ||borbgbfx.cc^
 ||borderlessvpn.io^
+||bore.pub^
 ||boredomarcade.xyz^
 ||boredomss.a.ssl.fastly.net^
 ||boredonasndkf.global.ssl.fastly.net^
@@ -2963,7 +2965,6 @@
 ||cavecn.com^
 ||caxc.atamanco.eu^
 ||caytitf.com^
-||cb.gripe^
 ||cc.075555.xyz^
 ||cc2.v8er.net^
 ||ccadguard.dynu.net^
@@ -3440,6 +3441,7 @@
 ||cvt-ic-us-adns-001.clearviewtechnology.net^
 ||cvt01.dnscry.pt^
 ||cxjxtnjdziinxq.xyz^
+||cxvklkjxcvlksfd.wkjlofdsfe.saahee.cn^
 ||cybear.website^
 ||cybearvpn.com^
 ||cyber-gateway.net^
@@ -5395,6 +5397,7 @@
 ||dns9.quad9.net^
 ||dns9999.duckdns.org^
 ||dnsadguard.destaafif.my.id^
+||dnsbaru.id^
 ||dnsbk.wns.watch^
 ||dnsblock.grisumedia.de^
 ||dnsbunker.org^
@@ -5713,6 +5716,7 @@
 ||doh.xfinity.com^
 ||doh.xorlet.ru^
 ||doh.xyz^
+||doh.yspv.ru^
 ||doh.ywhost.com^
 ||doh.zhongbr.uk^
 ||doh.zknt.org^
@@ -6302,6 +6306,7 @@
 ||efanapi.com^
 ||efanccyun.org^
 ||efcloudvpn.com^
+||effuz.cn^
 ||eglobaleducation.com^
 ||egorovna.su^
 ||egshe.myqnapcloud.com^
@@ -6801,7 +6806,6 @@
 ||fei.youtop.top^
 ||feiba.cyou^
 ||feihouyun.com^
-||feijicloud.info^
 ||feijijiasu.net^
 ||feijiyunvpn.org^
 ||feilunvpn.com^
@@ -7200,7 +7204,6 @@
 ||fyvp8joh.com^
 ||fzvip.cc^
 ||g-65j.pages.dev^
-||g.eometryislife.bostoncareercounselor.com^
 ||g01-cn.club^
 ||g01.info^
 ||g018fp82.com^
@@ -9887,8 +9890,6 @@
 ||mathhomeworkplus.chickenkiller.com^
 ||mathisawesome.lol^
 ||mathisl.ife.bostoncareercounselor.com^
-||mathislif.e.bostoncareercounselor.com^
-||mathislife.bostoncareercounselor.com^
 ||mathisveryfun.theworkpc.com^
 ||mathlearning.tech^
 ||mathnodes.com^
@@ -10010,7 +10011,6 @@
 ||mikatos.de^
 ||mikewaddick.com^
 ||mikrobill.dns-cloud.net^
-||mikrotikvpn.help^
 ||miku.hair^
 ||miku.hair.cdn.cloudflare.net^
 ||miku.lat^
@@ -10461,6 +10461,7 @@
 ||net4ebur.fra1.digitaloceanspaces.com^
 ||netaltr.com^
 ||netapult.net^
+||netaver.my.id^
 ||netbird.io^
 ||netcup.mismat.ch^
 ||netdefenderpro.com^
@@ -13405,7 +13406,6 @@
 ||thehoneyponger.org^
 ||thejungla.com^
 ||thelastempire.easterndns.com^
-||themathoffun.xyz^
 ||theme.basic.voomi.com^
 ||themebm.com^
 ||thenotionplus.top^
@@ -15200,7 +15200,6 @@
 ||xhj1314.com^
 ||xhj777.com^
 ||xhjpro.com^
-||xholgm.top^
 ||xianmfenglinktools.com^
 ||xianxinhn.xyz^
 ||xianyujsq.com^

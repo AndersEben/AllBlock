@@ -1,7 +1,7 @@
 # Title: AllBlock – dibdot DoH Domains
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/dibdot/DoH-IP-blocklists/master/doh-domains.txt
-# Last modified: 2026-12-29 00:15 UTC
-# Entries: 1996
+# Last modified: 2026-12-29 11:06 UTC
+# Entries: 1994
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/dibdot/DoH-IP-blocklists/master/doh-domains.txt
@@ -178,9 +178,7 @@ adguard.yuki2th.xyz
 adguard.zachitect.com
 adguard.zesi.org
 adguard01.apexhost.net
-adguard1.jsanagustin.net
 adguard1.leadmon.net
-adguard1.njy.jsanagustin.net
 adguard2.546413.xyz
 adguard2.ayrespace.cc
 adguard2.eoghan-net.com
@@ -706,6 +704,7 @@ dns.jkey.in
 dns.joey01245.nl
 dns.johndave.me
 dns.joindns4.in
+dns.jsd.web.id
 dns.jstockley.com
 dns.jucker.engineering
 dns.jundev.org
@@ -1491,7 +1490,6 @@ lax01.dnscry.pt
 lax02.dnscry.pt
 ledns.eu
 lelux.fi
-lesuo.top
 lewsha.lol
 lifeisa.live
 lindung.pp.ua
