@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Fake (Fake-Shops, Scam)
 # Description: Scam & Betrug – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt
-# Last modified: 2026-12-28 11:39 UTC
-# Entries: 9675
+# Last modified: 2026-12-29 00:15 UTC
+# Entries: 9676
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt
@@ -89,6 +89,7 @@ academiabeauty.online
 accbulk.com
 accessories-world.club
 accessorieschildren.com
+accompro.com
 accsmarket.net
 acdc-strom.de
 acheterdubitcoin.com
@@ -642,7 +643,6 @@ autohaus-ferkl.de
 autohaus-wustenberg.de
 autohauselsdorf.de
 autohausfuerst.de
-autohausvacha.de
 autoinnendesign.com
 autokaelte.com
 automatacompare.com
@@ -893,7 +893,6 @@ bemzqfd.shop
 benjamin-scheuer.de
 bennet-bock.de
 benzinkanistertrichter.com
-beratify.de
 bergcycle.com
 berger-seidle-shop.de
 bergexperten.de
@@ -1450,7 +1449,6 @@ cami-handel.de
 campenwelt.com
 camping-bewegung.com
 campingdebarf.com
-campingkuche.de
 campinglagea.com
 campinglagern.com
 campingpas.de
@@ -2546,6 +2544,7 @@ elevengk.com
 elffreundeshop.de
 elipolyse.de
 eliteautosalesia.com
+elitesafetrading.com
 ellameyer.de
 ellevory.com
 ellisaluna-handel24.de
@@ -4130,7 +4129,6 @@ home-saledeals.shop
 homeglownest.com
 homegymsupply.co.uk
 homehavnz.com
-homekitchensupplymart.com
 homeloomnest.com
 homemerchpro.com
 homenestlyauralab.com
@@ -4340,7 +4338,6 @@ info-euservice.com
 info-shop-online.com
 infodir.net
 infoscrypto.com
-infox24.de
 infraredsaunaspot.com
 ingbroker.com
 inglobaltrade.com
@@ -4482,7 +4479,6 @@ jeffspoolservice.com
 jeinn.com
 jelvruvozan-ie.com
 jerseyneu.com
-jerseyteamss.com
 jerusalem-project.org
 jetprofund.net
 jette-handel.de
@@ -4718,7 +4714,6 @@ kappasuomi.com
 karaffen-de.com
 karawane-handel24.de
 karedeutschland.com
-karger-agentur.de
 karhuskor.com
 karismalabel.de
 karlgarten.com
@@ -5235,7 +5230,6 @@ linzapotheke.com
 lion-universe.com
 lippenrot.com
 liqourdeals.online
-liquiddeathosterreich.at
 liquidpoolservice.com
 litflare.de
 littletikesdiscounts.com
@@ -5372,7 +5366,6 @@ luxeinvesting.com
 luxeshelf.com
 luxevibehub.com
 luxosmart.de
-luxtious.com
 luxurioserstil.com
 luxury-shop.at
 luxurydupes.co.uk
@@ -5412,6 +5405,8 @@ magicwandshop.de
 magiluxe-store.com
 magischepfoten.de
 magischesparfum.de
+magiskapk.net
+magiskzip.com
 magtechnik.de
 mahershop24.com
 mahertech24.com
@@ -5476,7 +5471,6 @@ marie-herbstkg.de
 mariela-beauty-studio.com
 mariemero-salestore.shop
 marien-apotheke-elstra.de
-marievonmallwitzverlag.de
 marinepartdepots.com
 marinerproworks.com
 marinesafetygear.com
@@ -5767,7 +5761,6 @@ miravoshop.de
 mirellavilla.com
 mirtarbeiterangebote.de
 miscota.de
-missmodaberlin.de
 misterhaushalt.de
 mitarbeiiterangebote.de
 mitchellandness-de.com
@@ -5983,6 +5976,7 @@ mstf.de
 msw-handel.de
 mt4invest.com
 mtbandroad.com
+mtbcapitals.com
 mto-service.com
 muckbootdanmark.com
 muckbootsosterreich.at
@@ -7189,6 +7183,7 @@ regio-treuhand.de
 regional-events.de
 regional.events
 rehaubrandstore.com
+reichwahl.de
 reifen-dreyer.com
 reifenaro.com
 reifencheck.net
@@ -7396,7 +7391,6 @@ royalpetmeds.com
 rpebike.online
 rpgmerchstore.com
 rqhtyztv.shop
-rs-remorque.com
 rtieej.buzz
 rtkgfggl.shop
 rubberweekly.com
@@ -7459,6 +7453,7 @@ sale-scape.de
 saleelectrical.com
 saleemrizwan.com
 salehasafdarglobalconsulting.com
+salehokasports.com
 salejcb.de
 salelcov.click
 salemeds24.com
@@ -7789,6 +7784,7 @@ shreedhaonlineparts.com
 shujuwang.de
 shutterlans.myshopify.com
 sicama.eu
+sideinstaller.com
 sidiaustria.com
 sieker-versand.de
 sieundihn.de
@@ -8266,6 +8262,7 @@ sundaynaturalshop.de
 sunkosmetikschule.de
 sunny-kids.de
 sunpaym1.world
+sunplux.com
 sunpowerprofi.de
 sunrisefundlimited.com
 sunshinedecorllc.com
@@ -8360,6 +8357,7 @@ talvurieks.online
 talvurieks.org
 tamarisdanmark.com
 tangobonn.de
+tanner-shoes.com
 tapetenweltde.com
 tapex-tapes.de
 tara-energy.de
@@ -8491,6 +8489,7 @@ thegentlemenstore.de
 thegoels.net
 thehealthyrituals.shop
 theheraldnewstoday.com
+thehickorygolfer.com
 theindependentnewstoday.com
 theirishtimestoday.com
 thejbweld.com
@@ -8585,7 +8584,6 @@ tktxkaufen.de
 tl-treuhand.de
 tlapka.cz
 tldecor.com
-tln-transport.de
 tmeama.com
 tmeamb.com
 tmeamc.com
@@ -8622,7 +8620,6 @@ tondeusediscount.com
 tondratex.com
 tonedo.de
 toni-greif.de
-tonies-de.com
 toniesrabattde.com
 toniesspielzeug.com
 tonmann.net
@@ -8918,6 +8915,7 @@ unternehmenbessermachen.de
 unternehmenstegister.de
 unzerfinanzpro.de
 up2sales.de
+upap-papu.post
 upysztxb.shop
 uqhpcgsq.shop
 urbanfurnicraft.com
@@ -9223,6 +9221,7 @@ warmeholz.com
 warmeholze.de
 warmeholzhaus.com
 warmeluxe.com
+warmthota.com
 warmwolle.com
 wascheparfume.de
 waschmaschinen-spezialist.de
@@ -9293,6 +9292,7 @@ weinbergmunchen.de
 weinekaufen.com
 weinemotionen.de
 weinesprituosen.com
+weinfreunoutlet.com
 weinfrisch.com
 weingartenamrotweinwanderweg.de
 weinlandhub.com
@@ -9552,6 +9552,7 @@ yes-pills.com
 yeti-southafrica.co.za
 yeti.com.de
 yguxodod.shop
+yinga-vital.de
 yinzmkt-sales.com
 yiqixiuba.com
 yiyang-solar.com

@@ -1,7 +1,7 @@
 ! Title: AllBlock – Scam & Betrug
 ! Description: Fake-Shops, Betrugsseiten, Spam, Redirect-Fallen
-! Last modified: 2026-12-28 11:39 UTC
-! Entries: 888379
+! Last modified: 2026-12-29 00:15 UTC
+! Entries: 888380
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - HaGeZi Fake (Fake-Shops, Scam) (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt)
@@ -40822,6 +40822,7 @@
 ||accommodative.space^
 ||accomnoyan.cyou^
 ||accompanyyou.tk^
+||accompro.com^
 ||accomstozz.cyou^
 ||acconfluid.cyou^
 ||acconlinesupport.biz^
@@ -84712,7 +84713,6 @@
 ||autohausmeister.com^
 ||autohausmeister.eu^
 ||autohausteckmann.com^
-||autohausvacha.de^
 ||autohide.hu.tl^
 ||autohide.info^
 ||autohistoryworld.ca^
@@ -96180,7 +96180,6 @@
 ||beranfamily.com^
 ||berater-vodafone.de^
 ||berateveng.ru^
-||beratify.de^
 ||berato.tk^
 ||berb.info^
 ||berbax.com^
@@ -209125,6 +209124,7 @@
 ||eliteresetsystems.com^
 ||elites-miners.org^
 ||elites.rowlandphama.com^
+||elitesafetrading.com^
 ||elitesavertbc.cc^
 ||elitescalp.online^
 ||elitescapitaltrade.com.firstalliancefinance.com^
@@ -305503,7 +305503,6 @@
 ||homekeeperdaily.eu^
 ||homeking.in^
 ||homekitchenpop.com^
-||homekitchensupplymart.com^
 ||homekoen.uswin.com.tr^
 ||homekomfrt.online^
 ||homelampssale.com^
@@ -322519,7 +322518,6 @@
 ||infowindows.com^
 ||infowire.info^
 ||infowww.webflow.io^
-||infox24.de^
 ||infoxdsl.icu^
 ||infoxiaomi.org^
 ||infoxtbai.xyz^
@@ -336637,7 +336635,6 @@
 ||jerseysvipmall.com^
 ||jerseyswholesalefactory.com.co^
 ||jerseyswholesalesite.com.co^
-||jerseyteamss.com^
 ||jerseyvibeshop.com^
 ||jerseyworld.com.co^
 ||jersport.com^
@@ -346093,7 +346090,6 @@
 ||karep.ru^
 ||karesiasansor.com^
 ||karfsfgxs-virus.bid^
-||karger-agentur.de^
 ||kargicakcicekci.com^
 ||kargo.ptt-gonderitakip.org^
 ||karhusklep.com^
@@ -368422,7 +368418,6 @@
 ||liquidbypass.com^
 ||liquidcotizadura-es.live^
 ||liquidcotizadura.live^
-||liquiddeathosterreich.at^
 ||liquiddiamonddisposable.com^
 ||liquiddogfood.com^
 ||liquidfuelproxy.tk^
@@ -379530,7 +379525,6 @@
 ||luxtick90.top^
 ||luxtick91.top^
 ||luxtick98.top^
-||luxtious.com^
 ||luxtrust-myaccount.com^
 ||luxtrustsecure.serv00.net^
 ||luxuforex.co.cc^
@@ -382389,6 +382383,8 @@
 ||magischepfoten.de^
 ||magischerschmuck.com^
 ||magischesparfum.de^
+||magiskapk.net^
+||magiskzip.com^
 ||magistella.co^
 ||magistr.ru^
 ||magistral6proxy2.tk^
@@ -386401,7 +386397,6 @@
 ||marietondut.shop^
 ||mariettascion.com^
 ||marieulloa.shop^
-||marievonmallwitzverlag.de^
 ||marigarrido.shop^
 ||marigo.ro^
 ||marigoldrow.eu^
@@ -405675,7 +405670,6 @@
 ||misslooks.shop^
 ||misslostore.shop^
 ||misslovedress.com^
-||missmodaberlin.de^
 ||missmore.tk^
 ||missninetqxu.shop^
 ||missnut.tk^
@@ -414336,6 +414330,7 @@
 ||mtbandroad.com^
 ||mtbank.79-110-49-229.cprapid.com^
 ||mtbbfoegtocp.shop^
+||mtbcapitals.com^
 ||mtbd0208.com^
 ||mtbdirect.shop^
 ||mtbeauty.shop^
@@ -526040,7 +526035,6 @@
 ||rs-accounts.uk^
 ||rs-audiovideo.com^
 ||rs-crypto.com^
-||rs-remorque.com^
 ||rs-samsung.ru^
 ||rs-scs-xmr-to-unlv.scsv.nevada.edu^
 ||rs-support.link^
@@ -530980,6 +530974,7 @@
 ||salehippiebags.com^
 ||salehockeyrelax.com^
 ||salehockeyshop.com^
+||salehokasports.com^
 ||saleholdingclips.com^
 ||salehomesofa.com^
 ||salehometime.com^
@@ -551044,6 +551039,7 @@
 ||sidefeelhfe.shop^
 ||sideifsiff.info^
 ||sideindexfollowragelrew.pw^
+||sideinstaller.com^
 ||sidekickforspotify.com^
 ||sidelmcelwreath.com^
 ||sidelnikov-pro-marketing.ru^
@@ -578677,6 +578673,7 @@
 ||sunpatiooutdoorcovers.shop^
 ||sunpaym1.world^
 ||sunplaypoolsupply.com^
+||sunplux.com^
 ||sunpoint-amazon.com^
 ||sunpool.to^
 ||sunpool.top^
@@ -594819,6 +594816,7 @@
 ||tannaone.us^
 ||tannednine.us^
 ||tannedxgirls.com^
+||tanner-shoes.com^
 ||tannercaslon.stream^
 ||tannerfield.eu^
 ||tannerfour.us^
@@ -616003,6 +616001,7 @@
 ||thehelpsupp.tk^
 ||thehempire.com^
 ||theheraldnewstoday.com^
+||thehickorygolfer.com^
 ||thehiddenland.com^
 ||thehiddentraffic.com^
 ||thehide.info^
@@ -626624,7 +626623,6 @@
 ||tllt-telegram.com^
 ||tlmacademy.com^
 ||tlmhl.com^
-||tln-transport.de^
 ||tlnk.wrkrfocz.shop^
 ||tlnmp.top^
 ||tlnoffpocjud.com^
@@ -628711,7 +628709,6 @@
 ||tonicsapp.xyz^
 ||tonicvee.shop^
 ||tonieboxsale.com^
-||tonies-de.com^
 ||tonies-sonderangebot.com^
 ||tonies-spezialangebot.com^
 ||toniespromotions.com^
@@ -652366,6 +652363,7 @@
 ||upahodlogin.gitbook.io^
 ||upaj.net^
 ||upandadownin.tk^
+||upap-papu.post^
 ||uparcelashipmenti.top^
 ||uparceleshipmenti.top^
 ||uparcelesshipmenti.top^
@@ -677542,6 +677540,7 @@
 ||warmthcreate.tk^
 ||warmthdecoration.com^
 ||warmthfriends.tk^
+||warmthota.com^
 ||warmtreeapv.shop^
 ||warmtreetu.shop^
 ||warmupwhatsapp.com^
@@ -686489,6 +686488,7 @@
 ||weinemotionen.de^
 ||weinesprituosen.com^
 ||weinfreundeout.shop^
+||weinfreunoutlet.com^
 ||weinfrisch.com^
 ||weingartenamrotweinwanderweg.de^
 ||weinhausexzellenz.de^
@@ -874636,6 +874636,7 @@
 ||yincrkvptefw.bid^
 ||yinebanagel.com^
 ||yinfo.info^
+||yinga-vital.de^
 ||yingbei.vip^
 ||yingetea.com^
 ||yinghaokeji.com^

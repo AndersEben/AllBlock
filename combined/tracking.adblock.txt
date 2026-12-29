@@ -1,7 +1,7 @@
 ! Title: AllBlock – Tracking & Telemetrie
 ! Description: Tracker, Analytics, Session-Replay, Geräte-/Betriebssystem-Telemetrie
-! Last modified: 2026-12-28 11:39 UTC
-! Entries: 379815
+! Last modified: 2026-12-29 00:15 UTC
+! Entries: 379870
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - EasyPrivacy (Firebog) (https://v.firebog.net/hosts/Easyprivacy.txt)
@@ -13967,6 +13967,7 @@
 ||ahainternational.net^
 ||ahalogy.com^
 ||ahana.io^
+||ahaphim.com^
 ||aharpi.duckdns.org^
 ||ahaus.duckdns.org^
 ||ahavas.duckdns.org^
@@ -16721,6 +16722,7 @@
 ||amrsnidsuz.duckdns.org^
 ||amrsuperhome.duckdns.org^
 ||amrutvault.duckdns.org^
+||ams-howl.api.intl.miui.com^
 ||ams-metech.duckdns.org^
 ||ams-pageview-public.s3.amazonaws.com^
 ||ams.atlashxm.com^
@@ -33127,6 +33129,7 @@
 ||api-ocm.spyfone.com^
 ||api-oversea1.byteair.volces.com^
 ||api-panelfianhost.duckdns.org^
+||api-partners.kindred.co^
 ||api-pedidosmobile.duckdns.org^
 ||api-phdos.duckdns.org^
 ||api-ping.intercom.io^
@@ -34081,6 +34084,7 @@
 ||api.nestict.com^
 ||api.net5gfibraoptica.com.br^
 ||api.news.glooum.com^
+||api.newsfeed.intl.miui.com^
 ||api.nexotia.com^
 ||api.nextoabroad.com^
 ||api.ngehlert.com^
@@ -36249,6 +36253,7 @@
 ||aptest.www.warz.duckdns.org^
 ||aptha.duckdns.org^
 ||apticmail.norrafinans.com^
+||aptimesi.cmsfly.com^
 ||aptmetrics.qualtrics.com^
 ||apto-claudios.duckdns.org^
 ||apto-majestic.duckdns.org^
@@ -37679,6 +37684,7 @@
 ||assistente.nacaorn.com^
 ||assistenza-carta-bcc.duckdns.org^
 ||assistenzaclienteweb.duckdns.org^
+||assistingauto.com^
 ||assjr.duckdns.org^
 ||assmarthome.duckdns.org^
 ||assoc-amazon.ca^
@@ -41446,6 +41452,7 @@
 ||batgsdglodeprod.112.2o7.net^
 ||batgsdglouaprod.112.2o7.net^
 ||bathandbody.tt.omtrdc.net^
+||bathchannel.com^
 ||bathit.duckdns.org^
 ||bathome-paris17.duckdns.org^
 ||baticasa.duckdns.org^
@@ -42320,6 +42327,7 @@
 ||beastbook.net^
 ||beastdatab.com^
 ||beastha.duckdns.org^
+||beasthabits.com^
 ||beastlol.duckdns.org^
 ||beastunraid.duckdns.org^
 ||beat.thedrum.com^
@@ -43915,6 +43923,7 @@
 ||bidder.eu.criteo.com^
 ||bidder.mediams.mb.softbank.jp^
 ||bideoak.alainperez.duckdns.org^
+||bidfall.com^
 ||bidgear.com^
 ||bidgx.com^
 ||bidkhdokqp.duckdns.org^
@@ -52517,6 +52526,7 @@
 ||carcacam.duckdns.org^
 ||carcap.duckdns.org^
 ||carcasa.duckdns.org^
+||carcheetah.com^
 ||carcodesms.com^
 ||card.getgifted.com^
 ||card.pay.360.cn^
@@ -52525,6 +52535,7 @@
 ||cardabelle.duckdns.org^
 ||cardapioocto.dgt.srv.br^
 ||cardboardshanty.duckdns.org^
+||cardcoyote.com^
 ||cardexchanges.carte-gr.total.fr^
 ||cardhu.etricky.duckdns.org^
 ||cardiff.qualtrics.com^
@@ -52551,6 +52562,7 @@
 ||cardlockedamazonaccount.duckdns.org^
 ||cardlytics.com^
 ||cardmakerkitclub-news.com^
+||cardmanor.com^
 ||cardmethod.com^
 ||cardosmarques.duckdns.org^
 ||cardproducer.com^
@@ -60298,6 +60310,7 @@
 ||cloudrig.duckdns.org^
 ||cloudrocinante.duckdns.org^
 ||cloudroman.duckdns.org^
+||cloudroute.net^
 ||cloudrserver.duckdns.org^
 ||cloudrumah.duckdns.org^
 ||clouds.stapepeople.com^
@@ -93538,6 +93551,7 @@
 ||draebing.duckdns.org^
 ||draexler.duckdns.org^
 ||drafteeed.duckdns.org^
+||draftsbox.com^
 ||dragan2.duckdns.org^
 ||draganddrop.duckdns.org^
 ||dragas.duckdns.org^
@@ -103694,6 +103708,7 @@
 ||events.ventureon.io^
 ||events.verifymy.io^
 ||events.verticurl.com^
+||events.viuing.io^
 ||events.vivago.ai^
 ||events.web.money^
 ||events.webnode.com^
@@ -111524,6 +111539,7 @@
 ||funtoshi.duckdns.org^
 ||funtoyplanet.com^
 ||funture.bjyuwan.com^
+||funwithamber.com^
 ||funzclbfaj.duckdns.org^
 ||funzo.duckdns.org^
 ||fuooms.aetrex.com^
@@ -121163,6 +121179,7 @@
 ||goldmund.duckdns.org^
 ||goldog.duckdns.org^
 ||goldothers.com^
+||goldrevue.com^
 ||goldstudies.com^
 ||goldwasp.duckdns.org^
 ||goldway.duckdns.org^
@@ -134696,6 +134713,7 @@
 ||hearthow.com^
 ||heartofthecustomer.qualtrics.com^
 ||heat-map.co^
+||heateon.com^
 ||heaterhome.duckdns.org^
 ||heatgone.duckdns.org^
 ||heatherhome.duckdns.org^
@@ -135437,6 +135455,7 @@
 ||heyadadapted.com^
 ||heyaxr.fashiondays.bg^
 ||heycomputers.com^
+||heycrate.com^
 ||heycustomerlabs.com^
 ||heyhalda.com^
 ||heyhelga.net^
@@ -136016,6 +136035,7 @@
 ||hitcounters.com^
 ||hitcpm.com^
 ||hitczofukj.duckdns.org^
+||hiteast.net^
 ||hitechwarmth.com^
 ||hitgraph.jp^
 ||hitmandmc.duckdns.org^
@@ -138567,6 +138587,7 @@
 ||hosts.poormanhome.duckdns.org^
 ||hostservice.duckdns.org^
 ||hosttfama.duckdns.org^
+||hostwaves.com^
 ||hosuonqgqv.duckdns.org^
 ||hosy.alexfo.duckdns.org^
 ||hot-189.duckdns.org^
@@ -140759,6 +140780,7 @@
 ||ice1.gosportmontagne.com^
 ||iceage.duckdns.org^
 ||icebergindigo.com^
+||icebinder.com^
 ||iceblackz.duckdns.org^
 ||icecake99.duckdns.org^
 ||icedrive.duckdns.org^
@@ -143504,6 +143526,7 @@
 ||incxcsaejn.duckdns.org^
 ||incyichen.duckdns.org^
 ||ind-aly-1.firsthive.com^
+||ind-howl.api.intl.miui.com^
 ||ind0nesia-punya.duckdns.org^
 ||ind40.duckdns.org^
 ||inda-cloud.duckdns.org^
@@ -143566,6 +143589,7 @@
 ||indonesia-ramadhanxx.duckdns.org^
 ||indonesia-viral-grub-bokep.duckdns.org^
 ||indonesiacentral-0.in.applicationinsights.azure.com^
+||indoorluxury.com^
 ||indoormk7.duckdns.org^
 ||indosexfullfilm.duckdns.org^
 ||indovideokiss.duckdns.org^
@@ -154141,6 +154165,8 @@
 ||kaiganhome.duckdns.org^
 ||kaijan57.duckdns.org^
 ||kaijukirahassio.duckdns.org^
+||kaikai-now.eu.cosmose.co^
+||kaikai-now.sg.cosmose.co^
 ||kaikala.duckdns.org^
 ||kaikok.duckdns.org^
 ||kail7.duckdns.org^
@@ -159681,6 +159707,7 @@
 ||lasgrnfxxo.duckdns.org^
 ||lasheen.duckdns.org^
 ||lashleynextcloud.duckdns.org^
+||lashparlor.com^
 ||lasiboy.duckdns.org^
 ||lasicka.hnutiduha.cz^
 ||lasiesta.duckdns.org^
@@ -160860,6 +160887,7 @@
 ||lessard.duckdns.org^
 ||lessius.qualtrics.com^
 ||lessmind.duckdns.org^
+||lessongoods.com^
 ||lessonreport.comnintendoofamerica.co1.qualtrics.com^
 ||lessonsnetwork.com^
 ||lestage.duckdns.org^
@@ -162654,6 +162682,7 @@
 ||linkort.insights.md^
 ||linkortdev.insights.md^
 ||linkou.duckdns.org^
+||linkpremiere.com^
 ||linkprod.sprive.com^
 ||linkpulse.com^
 ||links-analytics.com^
@@ -171585,6 +171614,7 @@
 ||log.lianamir.com^
 ||log.lib.chalmers.se^
 ||log.lo-f.at^
+||log.lscreenc.com^
 ||log.luyou.360.cn^
 ||log.m.sm.cn^
 ||log.magento.nasmann.duckdns.org^
@@ -172396,6 +172426,7 @@
 ||loopme.me^
 ||loopmintmania.duckdns.org^
 ||looprecycled.com^
+||loopsknitting.com^
 ||loopsx.duckdns.org^
 ||looret.com^
 ||loosecannon.duckdns.org^
@@ -174241,6 +174272,7 @@
 ||m-t.topya.com^
 ||m-t1.duckdns.org^
 ||m-t2.duckdns.org^
+||m-tag.tver.jp^
 ||m-tb.duckdns.org^
 ||m-tbank-support.duckdns.org^
 ||m-tdashboard.duckdns.org^
@@ -180989,6 +181021,7 @@
 ||mancingjaya.duckdns.org^
 ||mancyhome.duckdns.org^
 ||mancyhouse.duckdns.org^
+||mandalafairy.com^
 ||mandalay.duckdns.org^
 ||mandant.net.anwalt.de^
 ||mandaportal.com^
@@ -181135,6 +181168,7 @@
 ||mansilla.duckdns.org^
 ||mansion.copohass.duckdns.org^
 ||mansiones.duckdns.org^
+||mansionroar.com^
 ||manske.duckdns.org^
 ||manspeed.duckdns.org^
 ||mansu.duckdns.org^
@@ -183508,6 +183542,7 @@
 ||marsim.duckdns.org^
 ||marsmadmi.duckdns.org^
 ||marsnextdoor.com^
+||marsnextstop.com^
 ||marspetcare-na.ada.support^
 ||marspetcare-uk.ada.support^
 ||marspetcare2-na.ada.support^
@@ -210125,6 +210160,7 @@
 ||morvenpark.duckdns.org^
 ||morydd.duckdns.org^
 ||morytha.duckdns.org^
+||mos-howl.api.intl.miui.com^
 ||mos-ortb-api.ad.intl.xiaomi.com^
 ||mos.charge24.de^
 ||mos.charge24.fr^
@@ -214561,6 +214597,7 @@
 ||musica.rgarciag.duckdns.org^
 ||musica.tioluisgs.duckdns.org^
 ||musica2.alexmm119.duckdns.org^
+||musicactivists.com^
 ||musicamusica.duckdns.org^
 ||musicaways.duckdns.org^
 ||musicbyclis.duckdns.org^
@@ -216060,6 +216097,7 @@
 ||mysjhc.mommyyasmin.com^
 ||mysketchpad.com^
 ||myskhassio.duckdns.org^
+||myskinguru.com^
 ||myskvm.duckdns.org^
 ||myslimcloud.duckdns.org^
 ||mysmallhomeassistant.duckdns.org^
@@ -216568,6 +216606,7 @@
 ||naifn.duckdns.org^
 ||naii.duckdns.org^
 ||naiker.duckdns.org^
+||nailcal.com^
 ||nailk.duckdns.org^
 ||naillearn.com^
 ||nairbzjipq.duckdns.org^
@@ -218180,6 +218219,7 @@
 ||nerdtool.duckdns.org^
 ||nerdworldcon.com^
 ||nerdydata.com^
+||nerdyflair.com^
 ||nerdygala-dns.duckdns.org^
 ||nerdygala-homeassistant.duckdns.org^
 ||nerdygala-portainer.duckdns.org^
@@ -231828,6 +231868,7 @@
 ||ourcasa.duckdns.org^
 ||ourconnectedhome.duckdns.org^
 ||ourcountryhouse.duckdns.org^
+||ourcozycubbyhole.com^
 ||ourdreamersai.com^
 ||ourdreamersai1.com^
 ||ourdreamersai10.com^
@@ -236336,6 +236377,7 @@
 ||photos.nypoth.duckdns.org^
 ||photos.pbu.duckdns.org^
 ||photos.perseo.duckdns.org^
+||photos.pixlee.co^
 ||photos.pmsplayer.duckdns.org^
 ||photos.q1t1.duckdns.org^
 ||photos.quadragon.duckdns.org^
@@ -243052,6 +243094,7 @@
 ||pla.metatron-hk.duckdns.org^
 ||pla.pearlinsurance.com^
 ||pla.proximaparada.de^
+||pla.uqload.vc^
 ||pla.webenguk.com^
 ||pla.wigglepixel.nl^
 ||plaamwzznv.duckdns.org^
@@ -244668,6 +244711,7 @@
 ||playcog.co.ha-sha-nemart-in.duckdns.org^
 ||playdaili.com^
 ||playdnd2.duckdns.org^
+||playdynamo.com^
 ||player-feedback-v1.glomex.com^
 ||player-logs-service.us.screencloud.com^
 ||player-metrics.instaread.co^
@@ -249084,6 +249128,7 @@
 ||ps.ecosia.org^
 ||ps.gojunu.duckdns.org^
 ||ps.lgsmartad.com^
+||ps.log.rw^
 ||ps.mb.com.ph^
 ||ps.nesie.duckdns.org^
 ||ps.nextlgsdp.com^
@@ -268615,6 +268660,7 @@
 ||senonsonoacasa.duckdns.org^
 ||senpai99.duckdns.org^
 ||senpulse.com^
+||senscal.com^
 ||sense.cliexa.com^
 ||sense.wearerasa.com^
 ||sense360.com^
@@ -273317,6 +273363,7 @@
 ||sgov.rsmart-testsolutions.watchdogdns.duckdns.org^
 ||sgowal.duckdns.org^
 ||sgp-api.xmpush.global.xiaomi.com^
+||sgp-howl.api.intl.miui.com^
 ||sgpapi.ad.intl.xiaomi.com^
 ||sgphom3a.duckdns.org^
 ||sgphome.duckdns.org^
@@ -277276,6 +277323,7 @@
 ||shinta86.duckdns.org^
 ||shintas-dhanrhomas0394012.duckdns.org^
 ||shiny-squirrel.duckdns.org^
+||shinycreated.com^
 ||shinyounc.duckdns.org^
 ||shinypond.com^
 ||shinystat.com^
@@ -278138,6 +278186,7 @@
 ||sillukodu.duckdns.org^
 ||silly-morse.silmoon.duckdns.org^
 ||sillyblackhat.duckdns.org^
+||sillyconfusion.com^
 ||sillyhome.duckdns.org^
 ||sillyscrew.com^
 ||sillysot.duckdns.org^
@@ -290584,6 +290633,7 @@
 ||sptx1.duckdns.org^
 ||spu2so3kl.com^
 ||spud99.duckdns.org^
+||spudgap.com^
 ||spudshomeautomation.duckdns.org^
 ||spuhq.patriotsoftware.com^
 ||spuhsswm.smiletrain.ph^
@@ -305305,6 +305355,7 @@
 ||statad.ru^
 ||statanalyticscdn.com^
 ||statbrain.com^
+||statcatch.com^
 ||statchecker.yandex.ru^
 ||statclick.nate.com^
 ||statcloud.ru^
@@ -315400,6 +315451,7 @@
 ||stream.dayron.duckdns.org^
 ||stream.digitalhumans.com^
 ||stream.expressportables.com.au^
+||stream.feedcoopapi.com^
 ||stream.joe-nimble.com^
 ||stream.meyers95.duckdns.org^
 ||stream.mosguwoven.duckdns.org^
@@ -315648,6 +315700,7 @@
 ||studiomileex.duckdns.org^
 ||studioottaiano.duckdns.org^
 ||studiopiz.duckdns.org^
+||studioportray.com^
 ||studiosinclusion.qualtrics.com^
 ||study-platform.duckdns.org^
 ||study.360.cn^
@@ -333595,6 +333648,7 @@
 ||trailblazers.122.2o7.net^
 ||trailerservicescom.112.2o7.net^
 ||trailridge.duckdns.org^
+||trailsec.com^
 ||trailsidenet.duckdns.org^
 ||train.olark.com^
 ||traina.qualtrics.com^
@@ -347635,6 +347689,7 @@
 ||walkerparkryw.duckdns.org^
 ||walkietalkiereport.teams.microsoft.com^
 ||walkinginthemoon.com^
+||walkingsmiles.com^
 ||walkingthetalk-com.surveygizmo.com^
 ||walkingtogethersonarr.duckdns.org^
 ||walkme.com^
