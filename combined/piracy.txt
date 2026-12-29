@@ -1,7 +1,7 @@
 # Title: AllBlock – Piraterie & Torrents
 # Description: Warez-, Streaming- und Torrent-Seiten
-# Last modified: 2026-12-29 11:06 UTC
-# Entries: 68724
+# Last modified: 2026-12-29 21:53 UTC
+# Entries: 68716
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - HaGeZi Anti-Piracy (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/anti.piracy.txt)
@@ -5621,7 +5621,6 @@ bezdomniy-bogv-lordfilm.ru
 bezdomnyy-bog-lordfilme.ru
 bezgranichna-lyubov-lordfilm.ru
 bezmolvnoe-bratstvo-lordfilm.cfd
-bezmolvnyy-dom-lordfilm.lol
 bezmolwnoe-chtenie-lordfilm.ru
 bezmolwnyy-dom-lordfilm.ru
 bezumcu-serials-lordfilm.ru
@@ -8174,6 +8173,7 @@ cineblog01.delivery
 cineblog01.digital
 cineblog01.diy
 cineblog01.dog
+cineblog01.exchange
 cineblog01.farm
 cineblog01.forum
 cineblog01.fun
@@ -9315,6 +9315,7 @@ cuevana3io.site
 cuevana3k.lat
 cuevana3k.pro
 cuevana3n.pro
+cuevana3online.com
 cuevana3play.pro
 cuevana3r.pro
 cuevana3s.best
@@ -9326,6 +9327,7 @@ cuevana3v.pro
 cuevana3vip.com
 cuevana3w.pro
 cuevana3x.shop
+cuevana3y.one
 cuevana4.gratis
 cuevana4u.net
 cuevana5.bid
@@ -10653,6 +10655,7 @@ dizipal2165.com
 dizipal2166.com
 dizipal2167.com
 dizipal2168.com
+dizipal2170.com
 dizipal21800.com
 dizipal22.com
 dizipal2200.com
@@ -11426,7 +11429,6 @@ doktor-zhivago-serial-lordfilm.ru
 doktore-haus-lordfilm.ru
 doktorkto-lordfilme.ru
 doktorr-hause-lordfilm.ru
-dokumen.pub
 dokumentalne.net
 dolgaia-pesn-lordfilm.ru
 dolgaya-progulka-film-lordfilm.ru
@@ -12526,7 +12528,6 @@ ekspaty-lordfilm3.ru
 ekstrasens-smotret-lordfilm.ru
 ekstrasensi-lordfilme.ru
 ekstrasensy-bitva-silneyshikh-serial-lordfilm.ru
-ekstrasensy-rassledowanie-lordfilme.ru
 ekstrasensy-rewansh-lordfilme.ru
 ekstrasensy-silneyshih-lordfilme.ru
 ekstrasensy-smotret-lordfilm.ru
@@ -13059,7 +13060,6 @@ eurostreamings.surf
 eurostreamings.tattoo
 eurostreamings.top
 eurostreamings.uno
-eurostreamings.vip
 eurostreamings.website
 eurostreamings.wiki
 eurostreamings.work
@@ -13962,7 +13962,6 @@ filmsenzalimiti.help
 filmsenzalimiti.info
 filmsenzalimiti.io
 filmsenzalimiti.it
-filmsenzalimiti.me
 filmsenzalimiti.mom
 filmsenzalimiti.name
 filmsenzalimiti.online
@@ -19488,6 +19487,7 @@ hdrezka.ag
 hdroad.org
 hdrtorrents.net
 hdrush.cc
+hds.filmsenzalimiti.me
 hds.lc
 hdseans.pl
 hdserial-lordfilm.lol
@@ -22692,7 +22692,6 @@ klub-smotret-lordfilm.ru
 klub-vinks-shkola-volshebnic-lordfilm3.ru
 klub777.ru
 klubni4ki.net
-klubsports.fun
 kludd.com
 kluib-vinks-lordfilm.ru
 klukvennyy-shcherbet-lordfilm.ru
@@ -33562,7 +33561,6 @@ lordfilmora.lol
 lordfilmoracle.sbs
 lordfilmorbit.icu
 lordfilmordc.lol
-lordfilmordinary.sbs
 lordfilmore.lol
 lordfilmorehovka.icu
 lordfilmorel.top
@@ -33615,7 +33613,6 @@ lordfilmouqyx.lol
 lordfilmous.lat
 lordfilmousk.biz
 lordfilmout.lol
-lordfilmoutlive.lol
 lordfilmouttake.biz
 lordfilmouw.lat
 lordfilmov.net
@@ -37651,7 +37648,6 @@ lordfilmwdyn.lol
 lordfilmwdz.life
 lordfilmwe7.lol
 lordfilmweaving.top
-lordfilmweb.live
 lordfilmweb.shop
 lordfilmweb1.blog
 lordfilmwecv.lol
@@ -37795,7 +37791,6 @@ lordfilmworkout.cfd
 lordfilmworks.lol
 lordfilmworld.click
 lordfilmworld.lol
-lordfilmworship.lol
 lordfilmwou.one
 lordfilmwov.lat
 lordfilmwow.life
@@ -37978,9 +37973,12 @@ lordfilmx5ray.icu
 lordfilmx5v.lol
 lordfilmx6.ink
 lordfilmx7.ink
+lordfilmx7.life
 lordfilmx7k2a.icu
 lordfilmx8.ink
+lordfilmx8.life
 lordfilmx9.ink
+lordfilmx9.life
 lordfilmx9c1v.icu
 lordfilmx9v.lat
 lordfilmx9v2b.icu
@@ -48406,7 +48404,6 @@ planetdl.0fees.net
 planete-bd.org
 planete-lolo.com
 planete-lolo.su
-planetgames.fr
 planetorrent.org
 platform-lordfilm.cam
 platforma-film-lordfilm.ru
@@ -48944,7 +48941,6 @@ poslyedniy-dom-lordfilm.cfd
 postapokalipsis-filmy-lordfilm.cyou
 postapokalipsis-serialy-lordfilm.cyou
 postuchis-dver-lordfilm.ru
-postuchis-dwer-lordfilm.ru
 postuchis-moyu-dver-lordfilm.ru
 postuchis-v-moju-dver-lordfilm.art
 postuchis-v-moyu-dver-smotret-lordfilm2.ru
@@ -55991,7 +55987,6 @@ streamingcommunityz.online
 streamingcommunityz.ooo
 streamingcommunityz.org
 streamingcommunityz.organic
-streamingcommunityz.page
 streamingcommunityz.partners
 streamingcommunityz.parts
 streamingcommunityz.party
@@ -62270,7 +62265,6 @@ unesyonnye-vetrom-smotret-lordfilm.ru
 unfaithful-lordfilm.top
 unforgiven-lordfilm.homes
 uni-warez.xyz
-uniiver-lordfilme.ru
 unimay.media
 union-crax.xyz
 uniondht.org
@@ -64332,7 +64326,6 @@ warez-digital.xyz
 warez-dk.org
 warez-factory.xyz
 warez-fi.xyz
-warez-files.com
 warez-finance.xyz
 warez-fr.org
 warez-fusion.6x.to
@@ -64806,7 +64799,6 @@ wecat.help
 wechernyaya-shkola-lordfilme.ru
 wechnaya-molodost-lordfilme.ru
 wechnoe-siyanie-lordfilme.ru
-wechnye-lordfilme.ru
 wechnyy-zow-lordfilme.ru
 wedding-band-musician-lordfilm.top
 wedding-planner-lordfilm.cam

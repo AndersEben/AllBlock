@@ -1,7 +1,7 @@
 ! Title: AllBlock – Tracking & Telemetrie
 ! Description: Tracker, Analytics, Session-Replay, Geräte-/Betriebssystem-Telemetrie
-! Last modified: 2026-12-29 11:05 UTC
-! Entries: 379870
+! Last modified: 2026-12-29 21:53 UTC
+! Entries: 379871
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - EasyPrivacy (Firebog) (https://v.firebog.net/hosts/Easyprivacy.txt)
@@ -55260,6 +55260,7 @@
 ||centerstone.iad1.qualtrics.com^
 ||centerstoneex.qualtrics.com^
 ||centinel.duckdns.org^
+||centinelanalytica.com^
 ||centipede.davimug.com^
 ||centipede.roasted.dev^
 ||centlighsing.duckdns.org^

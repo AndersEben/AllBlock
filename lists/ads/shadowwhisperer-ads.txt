@@ -1,7 +1,7 @@
 # Title: AllBlock – ShadowWhisperer Ads
 # Description: Werbung – normalisierte Kopie von https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Ads
-# Last modified: 2026-12-29 11:05 UTC
-# Entries: 31892
+# Last modified: 2026-12-29 21:53 UTC
+# Entries: 31893
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Ads
@@ -17465,6 +17465,7 @@ handmadehit.com
 handsome-check.pro
 handy-beat.pro
 handy-spite.pro
+handymanta.com
 hankyu-ad.jp
 hannesadtech.com
 haobird.site
