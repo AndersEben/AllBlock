@@ -1,7 +1,7 @@
 ! Title: AllBlock – Scam & Betrug
 ! Description: Fake-Shops, Betrugsseiten, Spam, Redirect-Fallen
-! Last modified: 2026-12-30 10:51 UTC
-! Entries: 888388
+! Last modified: 2026-12-30 21:29 UTC
+! Entries: 888380
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - HaGeZi Fake (Fake-Shops, Scam) (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt)
@@ -119009,7 +119009,6 @@
 ||brennholz-pellets.com^
 ||brennholz-quelle.de^
 ||brennholz-wieslohn.de^
-||brennholz-world.at^
 ||brennholz4u.de^
 ||brennholzanhanger.de^
 ||brennholzauswahl.de^
@@ -237416,6 +237415,7 @@
 ||final-choice.co.cc^
 ||final-listening-746462.framer.app^
 ||final-topzone.tk^
+||finalatransports.com^
 ||finalclosingdocuments1.weebly.com^
 ||finalcutproxforwindows.com^
 ||finalexamgame.sharezips.info^
@@ -349812,7 +349812,6 @@
 ||kilotomic.com^
 ||kilovolt.tk^
 ||kilowattsr.ml^
-||kilowen.com^
 ||kiltandarvol.serv00.net^
 ||kiltonera.info^
 ||kiluazoldic-dcae0.firebaseapp.com^
@@ -382383,8 +382382,6 @@
 ||magischepfoten.de^
 ||magischerschmuck.com^
 ||magischesparfum.de^
-||magiskapk.net^
-||magiskzip.com^
 ||magistella.co^
 ||magistr.ru^
 ||magistral6proxy2.tk^
@@ -406296,6 +406293,7 @@
 ||mizunoq.top^
 ||mizunorh.top^
 ||mizunos.com.mx^
+||mizunos.de^
 ||mizunosa.top^
 ||mizunoschoen.com^
 ||mizunoschuh.com^
@@ -530979,7 +530977,6 @@
 ||salehippiebags.com^
 ||salehockeyrelax.com^
 ||salehockeyshop.com^
-||salehokasports.com^
 ||saleholdingclips.com^
 ||salehomesofa.com^
 ||salehometime.com^
@@ -551044,7 +551041,6 @@
 ||sidefeelhfe.shop^
 ||sideifsiff.info^
 ||sideindexfollowragelrew.pw^
-||sideinstaller.com^
 ||sidekickforspotify.com^
 ||sidelmcelwreath.com^
 ||sidelnikov-pro-marketing.ru^
@@ -594821,7 +594817,6 @@
 ||tannaone.us^
 ||tannednine.us^
 ||tannedxgirls.com^
-||tanner-shoes.com^
 ||tannercaslon.stream^
 ||tannerfield.eu^
 ||tannerfour.us^
@@ -616008,7 +616003,6 @@
 ||thehelpsupp.tk^
 ||thehempire.com^
 ||theheraldnewstoday.com^
-||thehickorygolfer.com^
 ||thehiddenland.com^
 ||thehiddentraffic.com^
 ||thehide.info^
@@ -652372,7 +652366,6 @@
 ||upahodlogin.gitbook.io^
 ||upaj.net^
 ||upandadownin.tk^
-||upap-papu.post^
 ||uparcelashipmenti.top^
 ||uparceleshipmenti.top^
 ||uparcelesshipmenti.top^
@@ -874644,7 +874637,6 @@
 ||yincrkvptefw.bid^
 ||yinebanagel.com^
 ||yinfo.info^
-||yinga-vital.de^
 ||yingbei.vip^
 ||yingetea.com^
 ||yinghaokeji.com^
