@@ -1,7 +1,7 @@
 ! Title: AllBlock – DoH / VPN / Proxy-Bypass
 ! Description: Verhindert das Umgehen des DNS-Filters über DoH-Resolver, VPNs, Proxies
-! Last modified: 2026-12-29 21:53 UTC
-! Entries: 15786
+! Last modified: 2026-12-30 10:51 UTC
+! Entries: 15785
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - HaGeZi DoH/VPN/TOR/Proxy Bypass (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt)
@@ -2845,7 +2845,6 @@
 ||bxvpn5.top^
 ||bydcs.ipv64.net^
 ||byebyedpivpn.help^
-||byevpn.help^
 ||byewall.com^
 ||bypassable.com^
 ||bypassed.wtf^
@@ -5300,6 +5299,7 @@
 ||dns03.almir1904.eu^
 ||dns1-secure.wifire.it^
 ||dns1.13evl.com^
+||dns1.adblox.net^
 ||dns1.api110.com^
 ||dns1.blackrandcrf.ru^
 ||dns1.conne.net^
@@ -5715,7 +5715,6 @@
 ||doh.xfinity.com^
 ||doh.xorlet.ru^
 ||doh.xyz^
-||doh.yspv.ru^
 ||doh.ywhost.com^
 ||doh.zhongbr.uk^
 ||doh.zknt.org^
@@ -7048,7 +7047,6 @@
 ||freeconnect.link^
 ||freeconnect.lol^
 ||freediddy.buzz.cdn.cloudflare.net^
-||freedih.bostoncareercounselor.com^
 ||freednet.org^
 ||freedns.controld.com^
 ||freedom.mydns.network^
@@ -8396,7 +8394,6 @@
 ||ieatmonsters.atamanco.eu^
 ||ieatwaffles.xyz^
 ||ieplcloud.net^
-||iev01.dnscry.pt^
 ||iev02.dnscry.pt^
 ||ifejwgt.com^
 ||ifyoublockthisurgay-ggnewo.vercel.app^
@@ -9339,6 +9336,7 @@
 ||kuailianfast.com^
 ||kuailiangf.com^
 ||kuailiangw.cyou^
+||kuailianivpn.com^
 ||kuailianjiasu.com^
 ||kuailianlets.com^
 ||kuailianletsvpn.com^
@@ -9484,6 +9482,7 @@
 ||learn.vcsa.superportret.ru^
 ||learnaboutbillclinton.barellagirl.com^
 ||learnaboutbillclinton.scrapitsoftware.com^
+||learnatschool.study^
 ||learnbiologyquiz.win^
 ||learnbla.org^
 ||learnbridge.institute^
@@ -9686,7 +9685,6 @@
 ||login-lawviewfile-krudyslaws.net^
 ||login-shareafile-ofelegant-additions.net^
 ||login.911s5.net^
-||login.bostoncareercounselor.com^
 ||login.cmnjl.com^
 ||login.quiz-me.org^
 ||login.vincenzodimaro.it^
@@ -10254,7 +10252,6 @@
 ||myadg.ru^
 ||myagh.claptrap.me^
 ||myapps.classlink.trelease.net^
-||myatris.sbs^
 ||myau-vpn.online^
 ||mycactus.duckdns.org^
 ||mycheapfqvpnlist.com^
@@ -10893,6 +10890,7 @@
 ||omr01.dnscry.pt^
 ||onards.am^
 ||onconnect.info^
+||ondevicevpn.xyz^
 ||one.one.one.one^
 ||onecat.cloud^
 ||onecat01-ltya8xek.top^
@@ -11181,12 +11179,12 @@
 ||peadg.com^
 ||peakandshutter.com^
 ||pebdbvi58gbc.absq.ch^
-||ped01.dnscry.pt^
 ||peekproxy.com^
 ||peekvpn.online^
 ||peer2profit.global^
 ||peer2profit.in^
 ||peets.pro^
+||peiqiangw.com^
 ||peiqianjc.com^
 ||pendrawer.com^
 ||penetrator.shurakenas.ru^
@@ -11719,6 +11717,7 @@
 ||proxyrepublic.com^
 ||proxyrise.com^
 ||proxyrola.learntechnologyapp.com^
+||proxyrooms.com^
 ||proxyroxy.net^
 ||proxys.io^
 ||proxysan.info^
@@ -12429,7 +12428,6 @@
 ||school-cool.f5.si^
 ||school-ilove.vercel.app^
 ||school-websites.us^
-||school.bostoncareercounselor.com^
 ||schoolcar1.camdvr.org^
 ||schoolcomminicate.com^
 ||schoolcool.ddnsfree.com^
@@ -14583,6 +14581,7 @@
 ||vpnid.lol^
 ||vpnifyapp.com^
 ||vpnifyultra.xyz^
+||vpnimus.com^
 ||vpnincloud.com^
 ||vpnindex.net^
 ||vpnindia.help^

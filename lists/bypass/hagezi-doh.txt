@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi Encrypted DNS Servers
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh.txt
-# Last modified: 2026-12-29 21:53 UTC
-# Entries: 3566
+# Last modified: 2026-12-30 10:51 UTC
+# Entries: 3564
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh.txt
@@ -47,6 +47,7 @@
 3.local-dns.noridev.moe
 315201.xyz
 388024.vm.spacecore.network
+3dcosas.xyz
 3dns.eu
 3jjxxl.tech
 45-33-113-218.ip.linodeusercontent.com
@@ -1808,6 +1809,7 @@ dns02.enginyring.com
 dns03.almir1904.eu
 dns1-secure.wifire.it
 dns1.13evl.com
+dns1.adblox.net
 dns1.api110.com
 dns1.blackrandcrf.ru
 dns1.conne.net
@@ -2125,7 +2127,6 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
-doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -2482,7 +2483,6 @@ iah01.dnscry.pt
 ib.systems
 ibksturm.synology.me
 ibuki.cgnat.net
-iev01.dnscry.pt
 iev02.dnscry.pt
 igor.vpn.i81.ru
 ihctw.synology.me
@@ -2745,7 +2745,6 @@ mx1.laoxiao789.com
 my.8484848.cn
 myadg.ru
 myagh.claptrap.me
-myatris.sbs
 mycactus.duckdns.org
 mycloud-dns.duckdns.org
 mydevpn.eu
@@ -2942,7 +2941,6 @@ pdnssrvagh.online
 pds.cfornas.casa
 pdx01.dnscry.pt
 pebdbvi58gbc.absq.ch
-ped01.dnscry.pt
 penetrator.shurakenas.ru
 pepetio.xyz
 per.adfilter.net

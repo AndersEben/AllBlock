@@ -1,7 +1,7 @@
 ! Title: AllBlock – Scam & Betrug
 ! Description: Fake-Shops, Betrugsseiten, Spam, Redirect-Fallen
-! Last modified: 2026-12-29 21:53 UTC
-! Entries: 888372
+! Last modified: 2026-12-30 10:51 UTC
+! Entries: 888388
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - HaGeZi Fake (Fake-Shops, Scam) (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt)
@@ -46521,6 +46521,7 @@
 ||agenttiktok.shop^
 ||agentur-tiktok.com^
 ||agentura-onlyfans.com^
+||agenturdienste-de.com^
 ||agenturl.info^
 ||agenturtiktok.com^
 ||agentusa.info^
@@ -47349,7 +47350,6 @@
 ||ai-cryptotrader.com^
 ||ai-cryptoweb3.com^
 ||ai-discord.app^
-||ai-energy.net^
 ||ai-energysolutions.com^
 ||ai-exccoin.com^
 ||ai-figure.com^
@@ -59905,6 +59905,7 @@
 ||allerhand-md.de^
 ||allerleys.shop^
 ||allert-account-disabled.com^
+||alles-material.com^
 ||allesblock.nz.gs^
 ||alleseliot.cyou^
 ||allesescooter.de^
@@ -85061,7 +85062,6 @@
 ||autoteileanton.de^
 ||autoteilefachmarkt.de^
 ||autoteileonlineshop.com^
-||autoteilepilotpluss.de^
 ||autoteilepreisvergleich.org^
 ||autoteileweltde.com^
 ||autotexfp.shop^
@@ -96080,7 +96080,6 @@
 ||benwords.tk^
 ||benwork.tk^
 ||benx828nwbq.shop^
-||benxi.info^
 ||benyh.xyz^
 ||benyoutube.com.tr^
 ||benz-tec.com^
@@ -107784,7 +107783,6 @@
 ||bitcoiner.pl^
 ||bitcoiner.win^
 ||bitcoinera-official.net^
-||bitcoinera.app^
 ||bitcoinera.com^
 ||bitcoinera.digital^
 ||bitcoinera.org^
@@ -113104,6 +113102,7 @@
 ||blum2000.com^
 ||blumarines.com^
 ||blumatwateringsystemdepot.shop^
+||blumchemie.com^
 ||blumclaim.ru^
 ||blumeheat.shop^
 ||blumelife.co^
@@ -114243,8 +114242,10 @@
 ||boischauffage.shop^
 ||boiscolomb.fr^
 ||boisdepin.com^
+||boisdirect24.fr^
 ||boisecitywire.com^
 ||boiseeugene.shop^
+||boisenergiecentre.com^
 ||boiseu.shop^
 ||boisewilda.shop^
 ||boissonsalccoolisees.com^
@@ -114527,7 +114528,6 @@
 ||bometok.shop^
 ||bomgarbitcoin.com^
 ||bomhttp.ml^
-||bomiafx.com^
 ||bomitiyibekeferunog.shop^
 ||bomm.uk.to^
 ||bommaxtech.com^
@@ -169713,7 +169713,6 @@
 ||crocsfr.fr^
 ||crocshock.com^
 ||crocsmarket.com.ua^
-||crocsoutlet.co.at^
 ||crocsoutletes.shop^
 ||crocsoutletinmx.com^
 ||crocsparadiseshop.shop^
@@ -194872,6 +194871,7 @@
 ||dogyampoodles.net^
 ||dogyoutube.com^
 ||dogzy.de^
+||doh-gov.ph^
 ||doh-site-afdb03.webflow.io^
 ||doh.priltrace.top^
 ||doh1.7-elevende.shop^
@@ -208513,7 +208513,6 @@
 ||elektrikcidarica.com^
 ||elektriker-hilfe.at^
 ||elektriker-hoffmeyer.de^
-||elektriker-koc.at^
 ||elektriker.lindens.at^
 ||elektro-bau.com^
 ||elektro-bechtle.de^
@@ -208532,6 +208531,7 @@
 ||elektro.aktiv24.at^
 ||elektro24h.pl^
 ||elektrobohrwerkstatt.com^
+||elektrocenters.de^
 ||elektrodomus.de^
 ||elektroelsalvador.com^
 ||elektroexpress24.com^
@@ -210547,6 +210547,7 @@
 ||emlratesnbd-account.icu^
 ||emlratesnbd-bank.icu^
 ||emlratesnbd-upgrade.icu^
+||emma-keller.de^
 ||emmaarruda.shop^
 ||emmabet168.info^
 ||emmabet168.org^
@@ -212143,6 +212144,7 @@
 ||ennonly281.com^
 ||ennpassage.tirtawr.com^
 ||ennqp.run^
+||ennsbrunn.at^
 ||ennturepermanen.z5.web.core.windows.net^
 ||ennuojd.com^
 ||ennuyerffile.com^
@@ -247577,7 +247579,6 @@
 ||frankclassic.shop^
 ||frankdepositvale.live^
 ||frankdoc.site^
-||franke-kaufhaus.de^
 ||frankefahrrad.de^
 ||frankemail.tk^
 ||frankencamping.de^
@@ -272642,6 +272643,7 @@
 ||goodenough.tk^
 ||goodensolarenergylimited.com^
 ||goodenspecials.shop^
+||goodersatzteileshop.com^
 ||goodestpetstore.com^
 ||goodetr.com^
 ||goodeveningmine.tk^
@@ -303814,6 +303816,7 @@
 ||holzglut24.de^
 ||holzgutexpress.de^
 ||holzhack-schnitzel.de^
+||holzhandelpolen.de^
 ||holzhausenug.de^
 ||holzheiz.com^
 ||holzjosh.de^
@@ -306751,6 +306754,7 @@
 ||horsiest.us^
 ||horst-becker.shop^
 ||horsterbiopharma.com^
+||hortapalo.com^
 ||hortenkids.shop^
 ||hortiplantdelivery.com^
 ||hortool.com^
@@ -332938,6 +332942,7 @@
 ||iverifypof.info^
 ||iverifyprocess.com^
 ||iverme.store^
+||ivermectin-apotheke.com^
 ||ivermectin4all.com^
 ||ivermectinkaufen.com^
 ||ivermectinkoupit.com^
@@ -352821,6 +352826,7 @@
 ||konbzgasyhubavrezalo.blogspot.ba^
 ||konbzgasyhubavrezalo.blogspot.li^
 ||koncapitavest.com^
+||koncepta-shop.live^
 ||konchap.com^
 ||konczy.wiki^
 ||kondarsa.tk^
@@ -364142,7 +364148,6 @@
 ||leonneo.com^
 ||leonohome.com^
 ||leonoraking.shop^
-||leonoremanry.sa.com^
 ||leonorsiney.shop^
 ||leontineboom.shop^
 ||leonyo.shop^
@@ -364318,7 +364323,6 @@
 ||lesliehall.shop^
 ||lesliekillian.shop^
 ||leslies-supercool-site-85eb75.webflow.io^
-||lesliespracklen.sa.com^
 ||lesly.info^
 ||lesm.asia^
 ||lesmassacresdelarepubliqueromaine.com^
@@ -369825,6 +369829,7 @@
 ||livnests.com^
 ||livohaus.com^
 ||livonia.finance^
+||livorelle.shop^
 ||livoro-deutschland.com^
 ||livpm.com^
 ||livraison-colis.com^
@@ -378062,6 +378067,7 @@
 ||luckfishingman.com^
 ||luckforhide.tk^
 ||luckhu.com^
+||lucki-elektro.com^
 ||luckienine.stream^
 ||luckiersix.stream^
 ||luckiest.pw^
@@ -385229,6 +385235,7 @@
 ||mancried.tk^
 ||mancrooutdoors.shop^
 ||manda-marketing.de^
+||manda24.com^
 ||mandala77-bitcoin.com^
 ||mandalas.pw^
 ||mandalawangi.co.cc^
@@ -386176,6 +386183,7 @@
 ||mardihiggler.host^
 ||mardinotoekspertiz.com^
 ||mardjoko.co.cc^
+||marduenal.net^
 ||marduk2222.github.io^
 ||marea-fortencia-ai.com^
 ||mareabeauty.shop^
@@ -387062,6 +387070,7 @@
 ||markt.life^
 ||marktemusik.shop^
 ||marktexpress.com^
+||marktfundus.com^
 ||markthal.vip^
 ||marktina.shop^
 ||marktkarree-langenfeld.de^
@@ -391762,6 +391771,7 @@
 ||medikamenterezeptfrei2014.com^
 ||medikone.com^
 ||medimallvpj.shop^
+||medimax-kiel.de^
 ||medimax-servicede.de^
 ||medimaxstore.de^
 ||medinabravocubiertasyestructuras.com^
@@ -409001,6 +409011,7 @@
 ||modellfigurenwelt.com^
 ||modelliermassestore.com^
 ||modellismoindivisa.com^
+||modelllok.com^
 ||modello.co.il^
 ||modellsupplystore.com^
 ||modellzubehor.com^
@@ -409340,7 +409351,6 @@
 ||moebelquelle.com^
 ||moebelstil.com^
 ||moebeluber.de^
-||moebelundgarten.com^
 ||moebelundzubehoer.com^
 ||moebelverlosung.de^
 ||moebelwunerland.de^
@@ -424149,6 +424159,7 @@
 ||navi38.ru^
 ||navi39.ru^
 ||navi42.ru^
+||navi45.com^
 ||navi5.com^
 ||navi52.com^
 ||navi53.com^
@@ -484522,7 +484533,6 @@
 ||premiumhacks.info^
 ||premiumheating.shop^
 ||premiumholdingsltd.site^
-||premiumholzhandel.pl^
 ||premiumhome.demowebsiteclient.com^
 ||premiumhome.shop^
 ||premiumhookupclubs.com^
@@ -488578,6 +488588,7 @@
 ||proo88.com^
 ||proo99.net^
 ||proobleadgen.info^
+||proodesca-sas.com^
 ||proods.info^
 ||proof-that.tk^
 ||proof.majesticbank.sc^
@@ -510514,6 +510525,7 @@
 ||rasenmotor.com^
 ||rasenpro.com^
 ||rasenrobo.com^
+||rasenrobot.com^
 ||rasenshop24.com^
 ||rasenstolz.com^
 ||rasetrade.cfd^
@@ -515385,6 +515397,7 @@
 ||reinforcefly.tk^
 ||reinftcoin.com^
 ||reinglueck.com^
+||reinhard-hofegger.at^
 ||reinhardplank.shop^
 ||reinholdjunghof.shop^
 ||reinholdrasenmaher.com^
@@ -520850,7 +520863,6 @@
 ||ritualseu.shop^
 ||ritualsgleam.com^
 ||ritualshopper.com^
-||ritualsnectar.shop^
 ||ritualsofficial.shop^
 ||ritualsofself.shop^
 ||ritualsonline.shop^
@@ -545974,7 +545986,6 @@
 ||sgedghrrhgr.blogspot.ca^
 ||sgedghrrhgr.blogspot.com^
 ||sgegedwf.weebly.com^
-||sgelectrics24.com^
 ||sgeljulyua.duckdns.org^
 ||sgenerateproxydeas.tk^
 ||sgeorgeproxies123.tk^
@@ -551619,6 +551630,7 @@
 ||silametic.work^
 ||silap.lomboktengahkab.go.id^
 ||silaxnesgoo.firebaseapp.com^
+||silbarkrift.com^
 ||silber-anlagheim.live^
 ||silberanlagheim-de.live^
 ||silberpreisineuro.de^
@@ -561142,7 +561154,6 @@
 ||soloustores.com^
 ||solovair-deutschland.de^
 ||solovair-france.fr^
-||solovair.at^
 ||solovairbelgium.net^
 ||solovairboots-greece.com^
 ||solovairbrasil.com^
@@ -570482,6 +570493,7 @@
 ||stammer.stream^
 ||stammeskleidung.de^
 ||stammholz.com^
+||stammholzhandel.pl^
 ||stamp24.biz^
 ||stampbozo.stream^
 ||stamperia.shop^
@@ -574409,7 +574421,6 @@
 ||store.balticpipe.wordpress.com^
 ||store.beautyt.shop^
 ||store.benecharm.com^
-||store.benxi.info^
 ||store.best-torrents.com^
 ||store.bestvod.pl^
 ||store.bigappboi.com^
@@ -574575,8 +574586,6 @@
 ||store.klasykavod.pl^
 ||store.kmspicoofficial.com^
 ||store.legabitid.com^
-||store.leonoremanry.sa.com^
-||store.lesliespracklen.sa.com^
 ||store.levelupstore.xyz^
 ||store.lifewonderland.com^
 ||store.litcomplex.com^
@@ -574662,6 +574671,7 @@
 ||store.notify-user-adjustments.vercel.app^
 ||store.nowefilmyonline.pl^
 ||store.obejrzyj-to.pl^
+||store.ocycling.com^
 ||store.oeswerkqi.workers.dev^
 ||store.oflike.com^
 ||store.oldcube.com^
@@ -599008,6 +599018,7 @@
 ||tavrenik-pl.com^
 ||tavrenik.com^
 ||tavrenikai.com^
+||tavreskol.cloud^
 ||tavsanbadem.com^
 ||tavsproxy.info^
 ||tawakulstore.com^
@@ -637951,6 +637962,7 @@
 ||trustpharm7pills.com^
 ||trustpharmacie.com^
 ||trustpharmacys.com^
+||trustpharmsonline.com^
 ||trustphin.com^
 ||trustpillsonline.com^
 ||trustpilotinfo.com^
@@ -638266,6 +638278,7 @@
 ||tryandroid.us^
 ||tryanua.co^
 ||tryattractjobsnow.com^
+||trybal.net^
 ||trybetterpaynow.com^
 ||trybikowo.pl^
 ||trybitcoin-millonario.com^
@@ -663456,6 +663469,7 @@
 ||veltrixbank.com.escosbakery.com^
 ||veltron-axis.live^
 ||veltron-ziskvexon.live^
+||veltronprime24.com^
 ||veltrounako.info^
 ||veluflex.com^
 ||velunn.com^
@@ -713333,6 +713347,7 @@
 ||www.allenkarrmeds.com^
 ||www.allenkatherine.shop^
 ||www.allergyfl.com^
+||www.alles-material.com^
 ||www.alleseliot.cyou^
 ||www.allexamalerts.com^
 ||www.allexsega.ru^
@@ -718119,7 +718134,6 @@
 ||www.benvenutishoes.store^
 ||www.benwalkley.shop^
 ||www.benx828nwbq.shop^
-||www.benxi.info^
 ||www.benzkartel.duckdns.org^
 ||www.beooshadowed.info^
 ||www.beosdirwekaiweorlfd.com^
@@ -719778,6 +719792,7 @@
 ||www.bmfreepdf.site^
 ||www.bmgpolicyinitiative.com^
 ||www.bmiverify2.com^
+||www.bmkprofisolar-de.com^
 ||www.bmpro.tech^
 ||www.bms-prosupport.com^
 ||www.bmsendverify1.com^
@@ -737094,6 +737109,7 @@
 ||www.edel.com.tr^
 ||www.edelog-dev.conclurer.cloud^
 ||www.edenlovers.com^
+||www.edentech-handel.com^
 ||www.edge-fintralis.live^
 ||www.edgeblox.site^
 ||www.edgebuzz.org^
@@ -761564,7 +761580,6 @@
 ||www.leonard-paris.fr^
 ||www.leonaworld.net^
 ||www.leonbergery.com.pl^
-||www.leonoremanry.sa.com^
 ||www.leopardfinance.biz^
 ||www.leorskincareblog.com^
 ||www.leovak.com^
@@ -761591,7 +761606,6 @@
 ||www.lesjovens.com^
 ||www.lesleymark.shop^
 ||www.lesleywickhamretreats.info^
-||www.lesliespracklen.sa.com^
 ||www.lesnomades.ca^
 ||www.lessiland.it^
 ||www.lesterusa.com^
@@ -771806,6 +771820,7 @@
 ||www.navi38.ru^
 ||www.navi39.ru^
 ||www.navi42.ru^
+||www.navi45.com^
 ||www.navi5.com^
 ||www.navi53.com^
 ||www.navi56.com^
@@ -786803,6 +786818,7 @@
 ||www.prontomercavita-it.com^
 ||www.pronumagna.cyou^
 ||www.pronuspess.cyou^
+||www.proodesca-sas.com^
 ||www.proofferz.com^
 ||www.proofgenerator.bid^
 ||www.prooks.com^
@@ -883481,7 +883497,6 @@
 ||zenitudehealth.shop^
 ||zenixcapitecbank.com^
 ||zenixoption.net^
-||zeniya.pro^
 ||zenjardin.doteakrgold.com^
 ||zenjardin.gotaconshopping.com^
 ||zenjett.com^
@@ -887293,6 +887308,7 @@
 ||zulfemkoariky.xyz^
 ||zulicwroclawia.xyz^
 ||zulifosefi.dns.army^
+||zuljacek.pl^
 ||zulmartuss.com^
 ||zulmr.info^
 ||zulp.tk^

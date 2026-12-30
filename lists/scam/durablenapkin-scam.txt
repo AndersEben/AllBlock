@@ -1,7 +1,7 @@
 # Title: AllBlock – durablenapkin Scam Blocklist
 # Description: Scam & Betrug – normalisierte Kopie von https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
-# Last modified: 2026-12-29 21:53 UTC
-# Entries: 2151
+# Last modified: 2026-12-30 10:51 UTC
+# Entries: 2154
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
@@ -39,6 +39,7 @@ alindflepkaty14.pages.dev
 aliyaoberbrunnergreg21.myshopify.com
 allcars.cn
 allergyfl.com
+alles-material.com
 allstarshirt.com
 allupdatenow.com
 altruetech.com
@@ -77,7 +78,6 @@ beautysolution24.com
 beeaar.com
 beecrave.com
 benecharm.com
-benxi.info
 best-torrents.com
 bestpriceonline.store
 bestvod.pl
@@ -104,6 +104,7 @@ bitiiy.com
 bitsoft360.com
 blackabdo.company.site
 blsindiavisa.kr
+bmkprofisolar-de.com
 bmpro.tech
 bncentertainment.com
 bnidigital.com
@@ -188,6 +189,7 @@ dezpez.com
 distrochooser.snehit.dev
 dkfodboldstore.com
 dleggere.com
+doh-gov.ph
 dolomiteoutlet.com
 dolystore.com
 drakternorge.com
@@ -208,6 +210,7 @@ earnpets.com
 easypayment.me
 ecomicrolab.com
 ecs-online.ffm.to
+edentech-handel.com
 edgeupgrade.com
 edwardjhutley107375938786edwardjrhutley70205433153583usps.com
 eksofy.com
@@ -425,9 +428,7 @@ kuyhaa.cc
 lasercutjewelry.net
 lds.xyz
 lemstore.com
-leonoremanry.sa.com
 lericettedifrancy74.com
-lesliespracklen.sa.com
 letteringift.com
 levath.com
 levelbash.com
@@ -519,6 +520,7 @@ navi36.ru
 navi38.ru
 navi39.ru
 navi42.ru
+navi45.com
 navi5.com
 navi52.com
 navi53.com
@@ -639,6 +641,7 @@ premiumqualityblanket.com
 primeleech.com
 promo-offer.com
 promotion40-form.com
+proodesca-sas.com
 prpages.com
 pslcpdfhjmxpldvfrhttxxdqzgr2.godaddysites.com
 pumb.easypayment.me
@@ -759,7 +762,6 @@ store.baltic79.wordpress.com
 store.balticpipe.wordpress.com
 store.beautyt.shop
 store.benecharm.com
-store.benxi.info
 store.best-torrents.com
 store.bestvod.pl
 store.bigappboi.com
@@ -878,8 +880,6 @@ store.kesug.com
 store.kinomaniak.cc
 store.klasykavod.pl
 store.kmspicoofficial.com
-store.leonoremanry.sa.com
-store.lesliespracklen.sa.com
 store.levelupstore.xyz
 store.litcomplex.com
 store.load.365analytics.xyz
@@ -950,6 +950,7 @@ store.norgeshoes.com
 store.notify-user-adjustments.vercel.app
 store.nowefilmyonline.pl
 store.obejrzyj-to.pl
+store.ocycling.com
 store.oflike.com
 store.oldcube.com
 store.olive121407.studio.site
@@ -1287,6 +1288,7 @@ www.alindflepkaty14.pages.dev
 www.aliyaoberbrunnergreg21.myshopify.com
 www.allcars.cn
 www.allergyfl.com
+www.alles-material.com
 www.allstarshirt.com
 www.allupdatenow.com
 www.altruetech.com
@@ -1324,7 +1326,6 @@ www.beautyt.shop
 www.beeaar.com
 www.beecrave.com
 www.benecharm.com
-www.benxi.info
 www.best-torrents.com
 www.bestpriceonline.store
 www.bestvod.pl
@@ -1350,6 +1351,7 @@ www.bite-life.com
 www.bitsoft360.com
 www.blackabdo.company.site
 www.blsindiavisa.kr
+www.bmkprofisolar-de.com
 www.bmpro.tech
 www.bncentertainment.com
 www.bnidigital.com
@@ -1449,6 +1451,7 @@ www.e-visaindiaonline.com
 www.easypayment.me
 www.ecomicrolab.com
 www.ecs-online.ffm.to
+www.edentech-handel.com
 www.edgeupgrade.com
 www.edwardjhutley107375938786edwardjrhutley70205433153583usps.com
 www.eksofy.com
@@ -1654,9 +1657,7 @@ www.kra18.com
 www.kuyhaa.cc
 www.lasercutjewelry.net
 www.lemstore.com
-www.leonoremanry.sa.com
 www.lericettedifrancy74.com
-www.lesliespracklen.sa.com
 www.levath.com
 www.levelbash.com
 www.levelupstore.xyz
@@ -1741,6 +1742,7 @@ www.navi36.ru
 www.navi38.ru
 www.navi39.ru
 www.navi42.ru
+www.navi45.com
 www.navi5.com
 www.navi53.com
 www.navi56.com
@@ -1853,6 +1855,7 @@ www.premiumqualityblanket.com
 www.primeleech.com
 www.promo-offer.com
 www.promotion40-form.com
+www.proodesca-sas.com
 www.prpages.com
 www.pslcpdfhjmxpldvfrhttxxdqzgr2.godaddysites.com
 www.pumb.easypayment.me

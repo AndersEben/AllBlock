@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi DoH/VPN/TOR/Proxy Bypass
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt
-# Last modified: 2026-12-29 21:53 UTC
-# Entries: 15375
+# Last modified: 2026-12-30 10:51 UTC
+# Entries: 15377
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt
@@ -595,6 +595,7 @@
 3aa22b13965a8588910d26b8f12d6cf1dc10f0c3.com
 3b5216f351080d69e9421f5b80e2260294e2f87f.com
 3d7a187615fbbf3385d3a18a71d2bcc1.top
+3dcosas.xyz
 3dns.eu
 3dphototwitch.com
 3e3c.org
@@ -2797,7 +2798,6 @@ bxvpn2.top
 bxvpn5.top
 bydcs.ipv64.net
 byebyedpivpn.help
-byevpn.help
 byewall.com
 bypassable.com
 bypassed.wtf
@@ -5194,6 +5194,7 @@ dns02.enginyring.com
 dns03.almir1904.eu
 dns1-secure.wifire.it
 dns1.13evl.com
+dns1.adblox.net
 dns1.api110.com
 dns1.blackrandcrf.ru
 dns1.conne.net
@@ -5561,7 +5562,6 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
-doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -6836,7 +6836,6 @@ freecityvpn.com
 freeconnect.link
 freeconnect.lol
 freediddy.buzz.cdn.cloudflare.net
-freedih.bostoncareercounselor.com
 freednet.org
 freedns.controld.com
 freedom.mydns.network
@@ -9086,6 +9085,7 @@ kuailianccn.com.cn
 kuailianfast.com
 kuailiangf.com
 kuailiangw.cyou
+kuailianivpn.com
 kuailianjiasu.com
 kuailianlets.com
 kuailianletsvpn.com
@@ -9228,6 +9228,7 @@ learn.myclarevision.com
 learn.vcsa.superportret.ru
 learnaboutbillclinton.barellagirl.com
 learnaboutbillclinton.scrapitsoftware.com
+learnatschool.study
 learnbiologyquiz.win
 learnbla.org
 learnbridge.institute
@@ -9427,7 +9428,6 @@ logcraft.shop
 login-lawviewfile-krudyslaws.net
 login-shareafile-ofelegant-additions.net
 login.911s5.net
-login.bostoncareercounselor.com
 login.cmnjl.com
 login.quiz-me.org
 login.vincenzodimaro.it
@@ -9977,7 +9977,6 @@ my9f7732e9a.webhop.me
 myadg.ru
 myagh.claptrap.me
 myapps.classlink.trelease.net
-myatris.sbs
 myau-vpn.online
 mycactus.duckdns.org
 mycheapfqvpnlist.com
@@ -10602,6 +10601,7 @@ omorkovka.ru
 omqpguha.com
 onards.am
 onconnect.info
+ondevicevpn.xyz
 one.one.one.one
 onecat.cloud
 onecat01-ltya8xek.top
@@ -10884,6 +10884,7 @@ peekvpn.online
 peer2profit.global
 peer2profit.in
 peets.pro
+peiqiangw.com
 peiqianjc.com
 pendrawer.com
 penetrator.shurakenas.ru
@@ -11410,6 +11411,7 @@ proxyrack.com
 proxyrepublic.com
 proxyrise.com
 proxyrola.learntechnologyapp.com
+proxyrooms.com
 proxyroxy.net
 proxys.io
 proxysan.info
@@ -12098,7 +12100,6 @@ schimtar.com
 school-cool.f5.si
 school-ilove.vercel.app
 school-websites.us
-school.bostoncareercounselor.com
 schoolcar1.camdvr.org
 schoolcomminicate.com
 schoolcool.ddnsfree.com
@@ -14195,6 +14196,7 @@ vpni.lol
 vpnid.lol
 vpnifyapp.com
 vpnifyultra.xyz
+vpnimus.com
 vpnincloud.com
 vpnindex.net
 vpnindia.help
