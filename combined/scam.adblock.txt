@@ -1,7 +1,7 @@
 ! Title: AllBlock – Scam & Betrug
 ! Description: Fake-Shops, Betrugsseiten, Spam, Redirect-Fallen
-! Last modified: 2026-12-31 11:02 UTC
-! Entries: 888377
+! Last modified: 2026-12-31 21:28 UTC
+! Entries: 888387
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - HaGeZi Fake (Fake-Shops, Scam) (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt)
@@ -119026,6 +119026,7 @@
 ||brennholzhof-marktzeuln.de^
 ||brennholzkamin.de^
 ||brennholzkaufende.shop^
+||brennholzlager.com^
 ||brennholzmeister.de^
 ||brennholzmuscheid.com^
 ||brennholzrupp.de^
@@ -124429,6 +124430,7 @@
 ||buildingwealth-portfolio.pro^
 ||buildingxhighlights.com^
 ||buildlife.shop^
+||buildmaterialstore.com^
 ||buildmorechemical.com^
 ||buildmydownloads.org^
 ||buildmyfollowers.org^
@@ -140284,6 +140286,7 @@
 ||chalet-datcha.fr^
 ||chalet-tofane.net^
 ||chaletfiat.eu^
+||chaletwelt.com^
 ||chaliits.net^
 ||chalk-feline-zebu.glitch.me^
 ||chalk-onsale.com^
@@ -289568,6 +289571,7 @@
 ||hardwaretrezor---wlleth.webflow.io^
 ||hardwaretrzorwallet.webflow.io^
 ||hardwarewalletreor.webflow.io^
+||hardwarewelt.com^
 ||hardwarewerkzeugshop.com^
 ||hardwarewlletstrezorr.webflow.io^
 ||hardwarie-leddge.webflow.io^
@@ -382380,6 +382384,8 @@
 ||magischepfoten.de^
 ||magischerschmuck.com^
 ||magischesparfum.de^
+||magiskapk.net^
+||magiskzip.com^
 ||magistella.co^
 ||magistr.ru^
 ||magistral6proxy2.tk^
@@ -387085,6 +387091,7 @@
 ||markusrohe.shop^
 ||markvexo-ai-de.com^
 ||markvexo-ai.com^
+||markvexoki.at^
 ||markvikingshop.shop^
 ||markwellpinballs.com^
 ||markwhatsapp.com^
@@ -414797,7 +414804,6 @@
 ||muckbootsnl.shop^
 ||muckbootsnz.net^
 ||muckbootsnz.org^
-||muckbootsosterreich.at^
 ||muckbootsoutletstore.de^
 ||muckbootsspain.com^
 ||muckbootssuomi.com^
@@ -523071,7 +523077,6 @@
 ||roboproxy.com^
 ||roboproxy.info^
 ||roborockebe.shop^
-||roborockosterreich.at^
 ||roborocks.de^
 ||robos-m.clicketcloud.com^
 ||robosurf.info^
@@ -530975,6 +530980,7 @@
 ||salehippiebags.com^
 ||salehockeyrelax.com^
 ||salehockeyshop.com^
+||salehokasports.com^
 ||saleholdingclips.com^
 ||salehomesofa.com^
 ||salehometime.com^
@@ -551039,6 +551045,7 @@
 ||sidefeelhfe.shop^
 ||sideifsiff.info^
 ||sideindexfollowragelrew.pw^
+||sideinstaller.com^
 ||sidekickforspotify.com^
 ||sidelmcelwreath.com^
 ||sidelnikov-pro-marketing.ru^
@@ -588337,7 +588344,6 @@
 ||suvakin.com^
 ||suvariefeoglumetal.com^
 ||suvdaazorigt.shop^
-||suveneoutlet.com^
 ||suvenish.github.io^
 ||suvfotty.com^
 ||suvhvp6yy.xyz^
@@ -594815,6 +594821,7 @@
 ||tannaone.us^
 ||tannednine.us^
 ||tannedxgirls.com^
+||tanner-shoes.com^
 ||tannercaslon.stream^
 ||tannerfield.eu^
 ||tannerfour.us^
@@ -616001,6 +616008,7 @@
 ||thehelpsupp.tk^
 ||thehempire.com^
 ||theheraldnewstoday.com^
+||thehickorygolfer.com^
 ||thehiddenland.com^
 ||thehiddentraffic.com^
 ||thehide.info^
@@ -652364,6 +652372,7 @@
 ||upahodlogin.gitbook.io^
 ||upaj.net^
 ||upandadownin.tk^
+||upap-papu.post^
 ||uparcelashipmenti.top^
 ||uparceleshipmenti.top^
 ||uparcelesshipmenti.top^
@@ -874634,6 +874643,7 @@
 ||yincrkvptefw.bid^
 ||yinebanagel.com^
 ||yinfo.info^
+||yinga-vital.de^
 ||yingbei.vip^
 ||yingetea.com^
 ||yinghaokeji.com^

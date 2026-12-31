@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi DoH/VPN/TOR/Proxy Bypass
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt
-# Last modified: 2026-12-31 11:02 UTC
-# Entries: 15421
+# Last modified: 2026-12-31 21:28 UTC
+# Entries: 15419
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt
@@ -810,7 +810,6 @@
 7vpn.com
 8.89-bar.ir
 80.theartieschaffer.com
-800vpns.com
 81.brudnowski.eu
 81i5s2ct.com
 81xyz.brudnowski.eu
@@ -7141,6 +7140,7 @@ getoutline.org
 getoutunblock.com
 getproton.me
 getproxylist.com
+getriseupvpn.com
 getssid.com
 getstash.org
 getsurfboard.org
@@ -7972,7 +7972,6 @@ homevpn.eu
 homevpn.info
 homevpn.org
 homeworkhelp.cc
-homeworkhelp.click
 homeworkhelper.uk
 homeworkvpn.xyz
 homita.id.vn
@@ -10585,7 +10584,6 @@ ogxjmzsp.com
 oh.zjhmz.cn
 ohapil.eu
 ohgodplease.help
-ohttp-relay-android-dev-verification.google.fastly-edge.com
 ohttp.prod.via.google
 oie1nrlo.com
 ointernet.ru
