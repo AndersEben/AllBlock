@@ -1,7 +1,7 @@
 # Title: AllBlock – durablenapkin Scam Blocklist
 # Description: Scam & Betrug – normalisierte Kopie von https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
-# Last modified: 2026-12-30 21:29 UTC
-# Entries: 2154
+# Last modified: 2026-12-31 11:02 UTC
+# Entries: 2151
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
@@ -166,7 +166,6 @@ crackedpc.org
 cracksway.com
 cryptot.net
 customizerbox.com
-cutty.app
 cycle100percent.com
 czasnakino.pl
 czwcvfbc.page.link
@@ -400,7 +399,6 @@ ivisa.com
 j-natural.com
 jasper-lilac-van.glitch.me
 jellystores.com
-jne-express.my.id
 jorvanda.com
 jsdimmigration.com
 jsdimmigrations.com
@@ -1629,7 +1627,6 @@ www.ivisa.com
 www.j-natural.com
 www.jasper-lilac-van.glitch.me
 www.jellystores.com
-www.jne-express.my.id
 www.jorvanda.com
 www.jsdimmigration.com
 www.jsdimmigrations.com

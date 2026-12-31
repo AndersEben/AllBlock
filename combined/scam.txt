@@ -1,7 +1,7 @@
 # Title: AllBlock – Scam & Betrug
 # Description: Fake-Shops, Betrugsseiten, Spam, Redirect-Fallen
-# Last modified: 2026-12-30 21:29 UTC
-# Entries: 888380
+# Last modified: 2026-12-31 11:02 UTC
+# Entries: 888377
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - HaGeZi Fake (Fake-Shops, Scam) (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt)
@@ -175724,7 +175724,6 @@ cuttlefishreset.com
 cuttles.stream
 cuttrispupshome.com
 cuttsjoan.shop
-cutty.app
 cutuergriff.shop
 cutvqfact.life
 cutworm.stream
@@ -339331,7 +339330,6 @@ jndahan.com
 jndclagxkvpn.com
 jndhy.com
 jndl.net
-jne-express.my.id
 jne138login.com
 jne138login.net
 jneno.shop
@@ -758883,7 +758881,6 @@ www.jmmsafeguarding.com
 www.jmpcapitals.io
 www.jmshop24.pl
 www.jndhy.com
-www.jne-express.my.id
 www.jnercdwemla.com
 www.jnews5.com
 www.jnlcd.com
