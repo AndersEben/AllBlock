@@ -1,7 +1,7 @@
 # Title: AllBlock – HaGeZi DoH/VPN/TOR/Proxy Bypass
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt
-# Last modified: 2027-01-01 11:12 UTC
-# Entries: 15425
+# Last modified: 2027-01-01 21:45 UTC
+# Entries: 15426
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt
@@ -650,7 +650,6 @@
 5.188.124.13.nip.io
 5.188.124.13.sslip.io
 5.188.124.13.traefik.me
-5.thetravelingtourguide.com
 502cloud.top
 502jsq.cc
 502jsq.com
@@ -6165,7 +6164,6 @@ emmett.ydns.eu
 emmmmm.me
 emnzda.com
 emuby.com
-en-proxy.com
 enclosr.co
 enclypt.com
 encrypt-panicnitro.me
@@ -9384,6 +9382,7 @@ lipcomedy.com
 liquidvpn.com
 lisproxy.com
 list.proxyloom.com
+listening.chinapoem.org
 listvpn.net
 lite.xdp.es
 litebrowser.net
@@ -10509,7 +10508,6 @@ nsocks.net
 nsown.com
 nstabiology.org
 nsv4w.com
-ntdll.xyz
 nthelead.com
 nthlink.com
 nthu.cc
@@ -11475,6 +11473,7 @@ proxyvpn.top
 proxyvpnserver.com
 proxyway.com
 proxyweb.com.es
+proxywebsite.co.uk
 proxywindow.com
 proxywing.com
 proxywizz.com
@@ -13241,6 +13240,7 @@ topsun.pw
 toptip.cc
 topvpn-fr.com
 topvpn.cc
+topvpn.cn
 topvpnapp.me.uk
 topvpnguides.com
 tor.bravesoftware.com
@@ -14837,6 +14837,7 @@ xfxssr.me
 xfxvpn.life
 xg8tw7gfox.site
 xgndgeyn.com
+xhcvjesjdfhdjs.iocijkwedsf.saahee.cn
 xhj123.xyz
 xhj1314.com
 xhj777.com

@@ -1,6 +1,6 @@
 # Title: AllBlock – Peter Lowe's Ad and tracking server list
 # Description: Werbung – normalisierte Kopie von https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext
-# Last modified: 2027-01-01 11:12 UTC
+# Last modified: 2027-01-01 21:45 UTC
 # Entries: 3571
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
@@ -1483,6 +1483,7 @@ direct-promo.pro
 directaclick.com
 directorym.com
 discountclick.com
+discover-tech.io
 discreetfield.com
 displayvertising.com
 disqusads.com
@@ -2091,7 +2092,6 @@ links.zoopla.co.uk
 linksoutside.com
 linkstable.com
 linkstorms.com
-linkswaper.com
 linksynergy.com
 linktarget.com
 linkvertise.com

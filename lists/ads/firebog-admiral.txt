@@ -1,7 +1,7 @@
 # Title: AllBlock – Admiral anti-adblock (Firebog)
 # Description: Werbung – normalisierte Kopie von https://v.firebog.net/hosts/Admiral.txt
-# Last modified: 2027-01-01 11:12 UTC
-# Entries: 1622
+# Last modified: 2027-01-01 21:45 UTC
+# Entries: 1618
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://v.firebog.net/hosts/Admiral.txt
@@ -30,7 +30,6 @@ acidpigs.com
 acridtwist.com
 actuallysheep.com
 actuallysnake.com
-adamantsnail.com
 addictedattention.com
 admiral.help
 admiral.network
@@ -63,7 +62,6 @@ ambiguousdinosaurs.com
 ambiguousincome.com
 ambrosialsummit.com
 amethystzenith.com
-amusedbucket.com
 analyzecorona.com
 ancientact.com
 annoyedairport.com
@@ -92,7 +90,6 @@ automaticside.com
 automaticturkey.com
 availablerest.com
 avalonalbum.com
-averageactivity.com
 awakebird.com
 awarealley.com
 awzbijw.com
@@ -163,7 +160,6 @@ boringberry.com
 bouncyproperty.com
 boundarybusiness.com
 boundlessargument.com
-boundlessbrake.com
 boundlessveil.com
 brainybasin.com
 branchborder.com
@@ -280,6 +276,7 @@ cobaltoverture.com
 coffeesidehustle.com
 coldbalance.com
 coldcallpro.com
+coldcreatives.com
 coloradoserves.com
 colorandnoise.com
 colossalclouds.com
@@ -400,7 +397,6 @@ designsgrid.com
 desirebucket.com
 desiredirt.com
 detailedgovernment.com
-detailedkitten.com
 detectdinner.com
 detectdiscovery.com
 detourgame.com

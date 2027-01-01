@@ -1,7 +1,7 @@
 # Title: AllBlock – DoH / VPN / Proxy-Bypass
 # Description: Verhindert das Umgehen des DNS-Filters über DoH-Resolver, VPNs, Proxies
-# Last modified: 2027-01-01 11:12 UTC
-# Entries: 15833
+# Last modified: 2027-01-01 21:45 UTC
+# Entries: 15835
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - HaGeZi DoH/VPN/TOR/Proxy Bypass (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt)
@@ -660,7 +660,6 @@
 5.188.124.13.nip.io
 5.188.124.13.sslip.io
 5.188.124.13.traefik.me
-5.thetravelingtourguide.com
 502cloud.top
 502jsq.cc
 502jsq.com
@@ -6352,7 +6351,6 @@ emmett.ydns.eu
 emmmmm.me
 emnzda.com
 emuby.com
-en-proxy.com
 enclosr.co
 enclypt.com
 encrypt-panicnitro.me
@@ -9640,6 +9638,7 @@ liquidvpn.com
 lis01.dnscry.pt
 lisproxy.com
 list.proxyloom.com
+listening.chinapoem.org
 listvpn.net
 lite.xdp.es
 litebrowser.net
@@ -9748,6 +9747,7 @@ ltyrqg.com
 luba.vpn.i81.ru
 lubricaonline.com
 luca21.com
+lukscasino-479-tr.xyz
 lukscasino-542-tr.xyz
 lumaay.ru
 lumenroutevpnsite.com
@@ -10790,7 +10790,6 @@ nsocks.net
 nsown.com
 nstabiology.org
 nsv4w.com
-ntdll.xyz
 nthelead.com
 nthlink.com
 nthu.cc
@@ -11781,6 +11780,7 @@ proxyvpn.top
 proxyvpnserver.com
 proxyway.com
 proxyweb.com.es
+proxywebsite.co.uk
 proxywindow.com
 proxywing.com
 proxywizz.com
@@ -13596,6 +13596,7 @@ topsun.pw
 toptip.cc
 topvpn-fr.com
 topvpn.cc
+topvpn.cn
 topvpnapp.me.uk
 topvpnguides.com
 tor.bravesoftware.com
@@ -15238,6 +15239,7 @@ xfxssr.me
 xfxvpn.life
 xg8tw7gfox.site
 xgndgeyn.com
+xhcvjesjdfhdjs.iocijkwedsf.saahee.cn
 xhj123.xyz
 xhj1314.com
 xhj777.com

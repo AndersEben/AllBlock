@@ -1,7 +1,7 @@
 # Title: AllBlock – dibdot DoH Domains
 # Description: DoH / VPN / Proxy-Bypass – normalisierte Kopie von https://raw.githubusercontent.com/dibdot/DoH-IP-blocklists/master/doh-domains.txt
-# Last modified: 2027-01-01 11:12 UTC
-# Entries: 1992
+# Last modified: 2027-01-01 21:45 UTC
+# Entries: 1991
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - https://raw.githubusercontent.com/dibdot/DoH-IP-blocklists/master/doh-domains.txt
@@ -957,7 +957,6 @@ dns.technologycage.com
 dns.technostriker.com
 dns.telekom.de
 dns.tesem.dog
-dns.theazizi.ir
 dns.thebuckners.org
 dns.therifleman.name
 dns.thinkbluedata.com
@@ -1200,7 +1199,6 @@ doh.mmmalia.com
 doh.morpheion.space
 doh.mullvad.net
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.northeu.pi-dns.com
 doh.ntu.ssooss.win
@@ -1503,6 +1501,7 @@ lorc17-dns.komeho.info
 lordsalty.com
 los02.dnscry.pt
 lothuscorp.com.br
+lukscasino-479-tr.xyz
 lukscasino-542-tr.xyz
 lunar-dns.de
 luxembourg.privacy-dns.pw
