@@ -1,7 +1,7 @@
 # Title: AllBlock – DoH / VPN / Proxy-Bypass
 # Description: Verhindert das Umgehen des DNS-Filters über DoH-Resolver, VPNs, Proxies
-# Last modified: 2026-12-31 21:28 UTC
-# Entries: 15827
+# Last modified: 2027-01-01 11:12 UTC
+# Entries: 15833
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
 #   - HaGeZi DoH/VPN/TOR/Proxy Bypass (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass.txt)
@@ -1975,6 +1975,7 @@ askdasjas.online
 askordom.ru
 askproxygpt.com
 aslamovnl.duckdns.org
+asleep.zhangmuru.com
 aspheric-zombies.club
 aspiringvpn.xyz
 assets-prod-a230.s3.serverwild.com
@@ -2065,7 +2066,6 @@ avovpn.live
 avovpn.lol
 avovpn.net
 avovpn.quest
-avovpn.site
 avovpnbot.info
 avpn.online
 avpn.win
@@ -2645,6 +2645,7 @@ blujaysbots.com
 blurpath.com
 bmetrics.org
 bmext1static.b-cdn.net
+bmjwk.cn
 bmksmmb.cn
 bmqan2static.b-cdn.net
 bn0dghrx.com
@@ -3352,6 +3353,7 @@ coverproxy.com
 covertproxy.com
 covpn.mom
 cph01.dnscry.pt
+cppcoding.site
 cpru.dolbankoinc.lol
 cpt01.dnscry.pt
 cpt02.dnscry.pt
@@ -4940,6 +4942,7 @@ dns.nhtsky.com
 dns.nic.in
 dns.niccoli.cc
 dns.nick-slowinski.de
+dns.nicolas-dorriere.fr
 dns.nicolas.vip
 dns.nieto.app
 dns.niffelen.com
@@ -5392,7 +5395,6 @@ dns4.home-albrecht.com
 dns4all.eu
 dns4me.net
 dns5.home-albrecht.com
-dns6.web.id
 dns64.cloudflare-dns.com
 dns64.dns.google
 dns64.dns.yunzheng.space
@@ -7358,7 +7360,6 @@ getstash.org
 getsurfboard.org
 gettwifi.com
 getuserapp.net
-getusvpn.com
 getvpn.name
 getvpngn.com
 getvpnx.com
@@ -7381,6 +7382,7 @@ ghost-town.partedu.club.cdn.cloudflare.net
 ghostbrowser.com
 ghostpath.com
 ghostproxies.net
+ghproxy.io
 ghyust.baodacn.cn
 giantproxy.xyz
 gifttrees.us
@@ -7691,6 +7693,7 @@ haha-no.one-knows.how.to.make-links.baumgardner.us
 hahwugqe.com
 hai913.com
 hai915.com
+haidecihang.cn
 haihu-purokisi-2.easterndns.com
 haioujiasu.com
 haita.io
@@ -7755,6 +7758,7 @@ hdyun.cc
 hdyun.icu
 headproxy.com
 headsdns.yurigamma.org
+heala.cn
 heavenorhell.ru
 hebe.freedynamicdns.org
 hedongjsd.com
@@ -8436,6 +8440,7 @@ ikuuu.nl
 ikuuu.one
 ikuuu.pw
 ikuuu.top
+ilikehomework.ftp.sh
 ilink-a.com
 ilove-asians.global.ssl.fastly.net
 iloveandroiddlvpn.com
@@ -8931,7 +8936,6 @@ justmysockss3.net
 justmysorks.com
 justmysorks.vip
 justvpn.net
-jutblnlp.com
 juuri.hagezi.org
 juzi66.com
 juzi69.com
@@ -9040,7 +9044,6 @@ kilabit.info
 kilimandco.com
 kilo.ddns.net
 kimjikononikinikikomonomini-76huki.easterndns.com
-kingdomhearts.me
 kingyt6761.cc
 kino.ipcon9886546.space
 kintoun.alves.cc
@@ -9366,7 +9369,6 @@ kuailianvpn123.com
 kuailianvsvpn.com
 kuailianvv.com
 kuailianworld.org.cn
-kuailianx.com
 kuailiian.com
 kuailkian.com
 kuaimiaojiasu.com
@@ -9895,7 +9897,6 @@ mathgamesarefun.duckdns.org
 mathhelp123.pages.dev
 mathhomeworkplus.arpangautam.com.np
 mathhomeworkplus.chickenkiller.com
-mathisawesome.lol
 mathisveryfun.theworkpc.com
 mathlearning.tech
 mathnodes.com
@@ -10448,6 +10449,7 @@ nebulaproxy.io
 nebularubyrealm.online.cdn.cloudflare.net
 nebulo.surge.sh
 nectar39.quest
+neelproxy.com
 neibu.911s5.net
 neiroproxy.com
 nekobox.tools
@@ -10933,6 +10935,7 @@ onlineproxy.io
 onlineproxy.org
 onlineproxy.us
 onlinevpn.app
+onlinevpn.org
 only8.asia
 onlyforschool123.smarter-homes.com
 onyc-smallpp.global.ssl.fastly.net
@@ -12254,6 +12257,7 @@ robovpn-windows-default-rtdb.firebaseio.com
 robovpn.com
 rock1314.com
 rocketjiasu.net
+rocketprox.com
 rocketube.online
 rocketvpn.net
 rocketxvpn.online
@@ -12312,6 +12316,7 @@ run-away.run.place
 rungame20.com
 runnervamp.net
 runnigga.run.cdn.cloudflare.net
+runvpn.org
 rusa.loan
 rushproxy.com
 rushproxy.io
@@ -12900,6 +12905,7 @@ soundproxy.com
 sourceproxy.com
 south.clean.abrdns.com
 southpo.lo.aar.apolinarski.pl
+sova-vpn.info
 sova-vpn.lat
 sovavpn.biz
 soverin.shop
@@ -14835,7 +14841,6 @@ vsphone.com
 vsrv15195.customer.xenway.de
 vst-sh-se.mooo.com
 vstkp.click
-vtbimdkh.com
 vtcuong.site
 vte01.dnscry.pt
 vthiawvu.com
@@ -15059,6 +15064,7 @@ witopia.com
 witopia.net
 witopiavpn.com
 wivpn.help
+wizardgain.com
 wjpiwixm.com
 wkor3yiac4.com
 wlvpn.com

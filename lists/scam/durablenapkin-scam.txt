@@ -1,6 +1,6 @@
 # Title: AllBlock – durablenapkin Scam Blocklist
 # Description: Scam & Betrug – normalisierte Kopie von https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
-# Last modified: 2026-12-31 21:28 UTC
+# Last modified: 2027-01-01 11:12 UTC
 # Entries: 2151
 # Homepage: https://github.com/AndersEben/AllBlock
 # Sources:
@@ -166,6 +166,7 @@ crackedpc.org
 cracksway.com
 cryptot.net
 customizerbox.com
+cutty.app
 cycle100percent.com
 czasnakino.pl
 czwcvfbc.page.link
@@ -1944,7 +1945,6 @@ www.storesp.com
 www.streamboo.com
 www.streamvod.pl
 www.strefa-filmu.pl
-www.sugarandpearl.com
 www.suitablepartner.life
 www.summersale.co
 www.summersale.online
