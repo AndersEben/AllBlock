@@ -1,7 +1,7 @@
 ! Title: AllBlock – Scam & Betrug
 ! Description: Fake-Shops, Betrugsseiten, Spam, Redirect-Fallen
-! Last modified: 2027-01-01 21:45 UTC
-! Entries: 888375
+! Last modified: 2027-01-02 10:30 UTC
+! Entries: 888393
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - HaGeZi Fake (Fake-Shops, Scam) (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake.txt)
@@ -118995,6 +118995,7 @@
 ||brennerwoodboats.com^
 ||brennholz-anhaenger.de^
 ||brennholz-brennstoff.com^
+||brennholz-cazenave.com^
 ||brennholz-forstservice-gilbert.de^
 ||brennholz-friedrich.com^
 ||brennholz-hans.de^
@@ -125223,6 +125224,7 @@
 ||buschperio.cyou^
 ||buschprigi.cyou^
 ||buscm.com^
+||busdorf-handel.com^
 ||busdtrades.com^
 ||busen-welt.com^
 ||busenshop.de^
@@ -130912,6 +130914,7 @@
 ||calorically.us^
 ||caloriecounttab.com^
 ||calorific.us^
+||calorlenastore.com^
 ||calorpracticomo.zau.world^
 ||calorracka.cyou^
 ||caloubois.com^
@@ -153585,6 +153588,7 @@
 ||coin-trader.org^
 ||coin-trusted.com^
 ||coin-tub.com^
+||coin-uniswap.com^
 ||coin-update.biz^
 ||coin-ut.com^
 ||coin-vaults.netlify.app^
@@ -157938,7 +157942,6 @@
 ||comfyshoe.shop^
 ||comfyth.com^
 ||comfytrends.shop^
-||comfyure.com^
 ||comgsafarinerrotheneositecom.ru^
 ||comhoma.top^
 ||comhomagstu.shop^
@@ -175724,7 +175727,6 @@
 ||cuttles.stream^
 ||cuttrispupshome.com^
 ||cuttsjoan.shop^
-||cutty.app^
 ||cutuergriff.shop^
 ||cutvqfact.life^
 ||cutworm.stream^
@@ -178391,6 +178393,7 @@
 ||dach-remscheid.de^
 ||dacha-assetmanagement.com^
 ||dachbet-casino-online.de^
+||dachcamp.shop^
 ||dachengmen.com^
 ||dachfensterwartung.de^
 ||dachpavillon.com^
@@ -185270,6 +185273,7 @@
 ||depowerslide.com^
 ||depoxtra.com^
 ||depoz.company^
+||deppe-brennholz.com^
 ||depplaza.com^
 ||depreciateape.com^
 ||depremiata.com^
@@ -185486,7 +185490,6 @@
 ||dertyuiojerjpowew-yuiewhiojqrpoq.pages.dev^
 ||derussellandbromley.com^
 ||dervisbildik.com^
-||dervixline.com^
 ||derw-me.web.app^
 ||derw.info^
 ||derwaset.ru^
@@ -202499,6 +202502,7 @@
 ||e-bet858.com^
 ||e-bgpostbnk-srv.surge.sh^
 ||e-bikehandel.de^
+||e-bikeholding.com^
 ||e-bikeholding.de^
 ||e-bikeonsale.com^
 ||e-bikermarkt.de^
@@ -205561,6 +205565,7 @@
 ||ecooflow.shop^
 ||ecool.group^
 ||ecoooc.com^
+||ecopellets-dimerte.com^
 ||ecopils.com^
 ||ecoplaceorganicdelivery.com^
 ||ecopool.group^
@@ -208551,6 +208556,7 @@
 ||elektronik-artikel24.com^
 ||elektronik-muhur.net^
 ||elektronikdesigner.de^
+||elektronikgmbh.de^
 ||elektronikoutlet.com^
 ||elektronikrabatt.com^
 ||elektronikshopping.com^
@@ -212444,6 +212450,7 @@
 ||entregasoficialbx.com^
 ||entremisecreditpro.fr^
 ||entrenafitness.com^
+||entrepotservajean.com^
 ||entreprenantes.tk^
 ||entreprendre-au-feminin.net^
 ||entrepreneurfutureshares.com^
@@ -303821,6 +303828,7 @@
 ||holzhausenug.de^
 ||holzheiz.com^
 ||holzjosh.de^
+||holzkaminor.de^
 ||holzkerssenbrock.de^
 ||holzklima.de^
 ||holzkohler.com^
@@ -323018,6 +323026,7 @@
 ||innogearjo.shop^
 ||innolover.com^
 ||innomake.net^
+||innomediacreate.com^
 ||innomodelcar.com^
 ||innonation.tk^
 ||innopaypal.com^
@@ -334305,6 +334314,7 @@
 ||jado9fypkbw143mxhj8qt2.z19.web.core.windows.net^
 ||jadobet.com^
 ||jadrel.pt^
+||jadrelzena.com^
 ||jadwal3.co.cc^
 ||jaebbed.us^
 ||jaek-support-305-dum02.web.app^
@@ -345226,6 +345236,7 @@
 ||kaimanaliving.shop^
 ||kaimoonlogistics.com^
 ||kain240.github.io^
+||kainachtal.com^
 ||kainites.us^
 ||kaintek.com^
 ||kaio-ken.com^
@@ -351960,7 +351971,6 @@
 ||kmsinn.com^
 ||kmslihn.sunsummary.shop^
 ||kmspi.co^
-||kmspico-official.org^
 ||kmspico.io^
 ||kmspicoofficial.com^
 ||kmspicowindows10.com^
@@ -384293,7 +384303,6 @@
 ||malepowers.com^
 ||maler-donaubauer.de^
 ||malerbedarf-sales.com^
-||malergeschaft.com^
 ||malesome.top^
 ||malestrength.vip^
 ||maletoday.cf^
@@ -408155,6 +408164,7 @@
 ||mobile2017.science^
 ||mobile2verified.com^
 ||mobile7976.repteam41.live^
+||mobileakku.com^
 ||mobilealertboa.com^
 ||mobilealertsnd.com^
 ||mobileandroidproxy.info^
@@ -423916,6 +423926,7 @@
 ||naturalworldshoes.us.com^
 ||naturalworldshoescanada.com^
 ||naturavivasnc.it^
+||naturboischauffage.fr^
 ||naturbummler.top^
 ||nature-et-beaute.net^
 ||nature-lovers.tk^
@@ -437452,7 +437463,6 @@
 ||novatrustfunds.com^
 ||novavip.ir^
 ||novavisa-ec.pro^
-||novavitalia.de^
 ||novawealthmanagements.com^
 ||novax-profit-app.com^
 ||novaxmetals.com^
@@ -453160,6 +453170,7 @@
 ||orderproxy.ga^
 ||orderquilt.com^
 ||orderrids482.eu.cc^
+||orderrxstore.com^
 ||orders-map.josera-petfood.com^
 ||orders247support.com^
 ||orderski.com^
@@ -480057,6 +480068,7 @@
 ||polygon.tn^
 ||polygonlido.pages.dev^
 ||polygons.tk^
+||polygor.de^
 ||polygrah.com^
 ||polyhymnia-mar.com^
 ||polymer-80.com^
@@ -500723,6 +500735,7 @@
 ||punchddd.weebly.com^
 ||puncher.tk^
 ||punchfirewall.info^
+||punchfitco.store^
 ||punchhboowll.com^
 ||punchitsolutions.com^
 ||punchkins.shop^
@@ -504125,7 +504138,6 @@
 ||qidiands.com^
 ||qidibehogucabocuwaho.shop^
 ||qiditbez.lol^
-||qidjrsgroup.shop^
 ||qidnve.com^
 ||qidtjujkejbaal.bid^
 ||qiduataobao.com^
@@ -530240,6 +530252,7 @@
 ||safetytrade.net^
 ||safetytraffick.tk^
 ||safetyunblocked.info^
+||safetyundwork.com^
 ||safetyweb.co.cc^
 ||safeunblock.com^
 ||safeunblock.info^
@@ -534211,6 +534224,7 @@
 ||sauditech.link^
 ||saudivisadc.com^
 ||saufawxnas.shop^
+||saugerauto.com^
 ||saughtly.com^
 ||sauispjbeisl.com^
 ||saukwhojosfskb.shop^
@@ -536343,6 +536357,7 @@
 ||schrank-shop.com^
 ||schrankede.com^
 ||schraubenhub.de^
+||schrauberp.com^
 ||schrebergarten-finden.de^
 ||schregain-hk.com^
 ||schreibtischestore.com^
@@ -554278,6 +554293,7 @@
 ||skimseurope.com^
 ||skimsfrancefr.fr^
 ||skimspl.com^
+||skimspolska.pl^
 ||skimsromania.com^
 ||skimss.at^
 ||skimsslovensko.sk^
@@ -567665,7 +567681,6 @@
 ||sry89gjx4b4k.net^
 ||sryhehchzbsgcdzknzu.shop^
 ||sryksejbowgke.shop^
-||srylab.bio^
 ||srymeneedsomecash.site^
 ||sryptoswap.com^
 ||sryyashika.rocks^
@@ -574444,6 +574459,7 @@
 ||store.celebtoysshop.com^
 ||store.cheat-on.com^
 ||store.chesssorrydescend.com^
+||store.chipcy.com^
 ||store.cibtvisas.com^
 ||store.cinemak.pl^
 ||store.ckkebt.shop^
@@ -574471,7 +574487,6 @@
 ||store.crossfiterada.com^
 ||store.cryptot.net^
 ||store.customizerbox.com^
-||store.cutty.app^
 ||store.czwcvfbc.page.link^
 ||store.d.slowmitter.top^
 ||store.danainstan.xyz^
@@ -574563,6 +574578,7 @@
 ||store.india.travisa.com^
 ||store.indianetouristvisacoin.wordpress.com^
 ||store.indiavisa.org^
+||store.innomediacreate.com^
 ||store.instant-e-app-for-campaign.github.io^
 ||store.iphone.quiztionnaire.biz^
 ||store.jaimerico.net^
@@ -615987,7 +616003,6 @@
 ||thehealthsshop.shop^
 ||thehealthstoreorganics.shop^
 ||thehealthyhomebooks.com^
-||thehealthyrituals.shop^
 ||theheartfx.com.postoptionfx.com^
 ||thehearth.tk^
 ||theheartlandselfrelianceconference.com^
@@ -629592,6 +629607,7 @@
 ||topgartenservice.de^
 ||topgastronomie.com^
 ||topgaugebase.com^
+||topgear.to^
 ||topgeartrade.shop^
 ||topgeeksupport.com^
 ||topghain.co.cc^
@@ -634862,6 +634878,7 @@
 ||tretrezerrlogen.webflow.io^
 ||tretszrlogin.gitbook.io^
 ||tretuzz.site^
+||treubiss.shop^
 ||treudupz.shop^
 ||treuhand-cologne.de^
 ||treuhand-consulta.de^
@@ -650774,6 +650791,7 @@
 ||unitednationsmed.com^
 ||unitednationsvacation.org^
 ||unitednetsolutions.com^
+||unitednudesale.com^
 ||unitedpatriotcoa.shop^
 ||unitedpharmacysupport.net^
 ||unitedproductsllc.net^
@@ -727835,6 +727853,7 @@
 ||www.coin-support.com^
 ||www.coin-trade-invest.com^
 ||www.coin-trusted.com^
+||www.coin-uniswap.com^
 ||www.coin-update.biz^
 ||www.coin.team^
 ||www.coinalert.cloud^
@@ -732960,7 +732979,6 @@
 ||www.cutguru.com^
 ||www.cuttforcongress.com^
 ||www.cuttlefishandcorals.com^
-||www.cutty.app^
 ||www.cuvera-group.com^
 ||www.cuwixae.com^
 ||www.cuztomerssupports.info^
@@ -754824,6 +754842,7 @@
 ||www.innerverify.com^
 ||www.innfinitehospitality.com^
 ||www.inno-enable.com^
+||www.innomediacreate.com^
 ||www.innotec-alert.com^
 ||www.innova-trading-tech.com^
 ||www.innovaationledger.com^
@@ -760428,7 +760447,6 @@
 ||www.kmsauto.info^
 ||www.kmsinn.com^
 ||www.kmspi.co^
-||www.kmspico-official.org^
 ||www.kmspico.io^
 ||www.kmspicoofficial.com^
 ||www.kmspicowindows10.com^

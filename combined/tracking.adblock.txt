@@ -1,7 +1,7 @@
 ! Title: AllBlock – Tracking & Telemetrie
 ! Description: Tracker, Analytics, Session-Replay, Geräte-/Betriebssystem-Telemetrie
-! Last modified: 2027-01-01 21:45 UTC
-! Entries: 379925
+! Last modified: 2027-01-02 10:29 UTC
+! Entries: 379922
 ! Homepage: https://github.com/AndersEben/AllBlock
 ! Sources:
 !   - EasyPrivacy (Firebog) (https://v.firebog.net/hosts/Easyprivacy.txt)
@@ -37901,12 +37901,10 @@
 ||at-cddc.actu-juridique.fr^
 ||at-cdn.swisscom.ch^
 ||at-ecomm.levi.com^
-||at-gamma-us-east.amazon-adsystem.com^
 ||at-go.experian.com^
 ||at-info-lgsmartad-com.aws-prd.net^
 ||at-o.net^
 ||at-rdx2-lgtvsdp-com.aws-prd.net^
-||at-us-east.amazon-adsystem.com^
 ||at.360.audion.fm^
 ||at.3d-college.com^
 ||at.acutrack.com^
@@ -171827,7 +171825,6 @@
 ||log19-applog-useast2a.tiktokv.com^
 ||log19-applog-useast5.us.tiktokv.com^
 ||log19-normal-alisg.tiktokv.com^
-||log19-normal-alisg.tiktokv.com.www.sterenwifi.com^
 ||log19-normal-no1a.tiktokv.eu^
 ||log19-normal-useast1a.tiktokv.com^
 ||log19-normal-useast2a.tiktokv.com^
